@@ -1,0 +1,6204 @@
+{
+  "drug_name": "Lidocaine Hydrochloride Injection",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction",
+    "Anesthesia",
+    "Cardiovascular",
+    "Pediatric"
+  ],
+  "record_count": 63,
+  "distinct_statuses": [
+    "Current",
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+  ],
+  "marketed_products": [
+    "LIDOCAINE HYDROCHLORIDE AND DEXTROSE [B. Braun Medical Inc.]",
+    "LIDOCAINE HYDROCHLORIDE AND DEXTROSE [Baxter Healthcare]",
+    "LIDOCAINE HYDROCHLORIDE [Amphastar Pharmaceuticals, Inc.]",
+    "LIDOCAINE HYDROCHLORIDE [Eugia US LLC]",
+    "LIDOCAINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
+    "LIDOCAINE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
+    "LIDOCAINE HYDROCHLORIDE [Huons Co., Ltd. (South Korea)]",
+    "LIDOCAINE HYDROCHLORIDE [Spectra Medical Devices, LLC]",
+    "LIDOCAINE [Fresenius Kabi USA, LLC]",
+    "LIDOCAINE [Hikma Pharmaceuticals USA, Inc.]",
+    "XYLOCAINE MPF [Fresenius Kabi USA, LLC]",
+    "XYLOCAINE [Fresenius Kabi USA, LLC]",
+    "[Hospira, Inc., a Pfizer Company]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-491-57",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-491",
+          "63323-492",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 5 mg/1 mL (NDC 63323-491-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "76329-3390-1",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-423-4136",
+      "availability": "Limited Availability",
+      "related_info": "Available on allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA083173"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "International Medication Systems, Limited"
+        ],
+        "product_ndc": [
+          "76329-3390"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012068"
+        ],
+        "spl_id": [
+          "3d910bb6-792f-41f3-8b28-b33bcbec5ccb"
+        ],
+        "spl_set_id": [
+          "5d3e9984-cef9-46f2-a6c9-3be8b26f45b3"
+        ],
+        "package_ndc": [
+          "76329-3390-1"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/1 mL (NDC 76329-3390-1)",
+      "company_name": "Amphastar Pharmaceuticals, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-9137-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA040302"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9137",
+          "0409-4903",
+          "0409-4904",
+          "0409-1323"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012066",
+          "1012068"
+        ],
+        "spl_id": [
+          "b20c5f2b-0f72-46c9-9fc4-d6a045df544c"
+        ],
+        "spl_set_id": [
+          "ad1ef0a8-88db-4648-c098-d009eaeb4e5b"
+        ],
+        "package_ndc": [
+          "0409-4903-11",
+          "0409-4903-34",
+          "0409-4904-11",
+          "0409-4904-34",
+          "0409-1323-15",
+          "0409-1323-05",
+          "0409-9137-11",
+          "0409-9137-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free In Plastic Container, Injection, 50 mg/5mL (1%, 10 mg/1 mL) Syringes (NDC 0409-9137-05)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-201-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release July 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "ANDA088586"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-201",
+          "63323-202"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1737757"
+        ],
+        "spl_id": [
+          "d19c26f4-1214-40f7-9680-43c885613306"
+        ],
+        "spl_set_id": [
+          "cddb2b22-fce3-8967-6e54-dca3df5ac4b3"
+        ],
+        "package_ndc": [
+          "63323-201-01",
+          "63323-201-02",
+          "63323-201-03",
+          "63323-201-10",
+          "63323-202-01",
+          "63323-202-02"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 63323-201-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-493-91",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-493",
+          "63323-492",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 15 mg/1 mL (NDC 63323-493-91)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-202-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA088586"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-202",
+          "63323-201"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1737757"
+        ],
+        "spl_id": [
+          "d19c26f4-1214-40f7-9680-43c885613306"
+        ],
+        "spl_set_id": [
+          "cddb2b22-fce3-8967-6e54-dca3df5ac4b3"
+        ],
+        "package_ndc": [
+          "63323-201-01",
+          "63323-201-02",
+          "63323-201-03",
+          "63323-201-10",
+          "63323-202-01",
+          "63323-202-02"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/1 mL (NDC 63323-202-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-492-31",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487",
+          "63323-493",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33",
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74",
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26",
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-492-31)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-163-30",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203082"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-163",
+          "55150-161",
+          "55150-162",
+          "55150-164",
+          "55150-165"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737757",
+          "1737761"
+        ],
+        "spl_id": [
+          "bab2ea79-0aed-4f48-8b4e-f864f8b82fb8",
+          "d95a0a28-804f-44d2-aa31-01df376a3154"
+        ],
+        "spl_set_id": [
+          "9916b09d-a116-469d-92d5-60e50ea9782b",
+          "89701fac-7536-4f16-87fb-f4cc121e74ee"
+        ],
+        "package_ndc": [
+          "55150-161-09",
+          "55150-162-09",
+          "55150-163-00",
+          "55150-163-24",
+          "55150-164-09",
+          "55150-165-09",
+          "55150-161-02",
+          "55150-162-05",
+          "55150-163-30",
+          "55150-163-25",
+          "55150-164-02",
+          "55150-165-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 55150-163-30)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4713-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA080408"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free, Injection, 50 mg/5 mL (1%; 10 mg/mL) (NDC 0409-4713-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "0143-9595-25",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA084625"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9595",
+          "0143-9594"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737566",
+          "1737761"
+        ],
+        "spl_id": [
+          "a7da0a25-5efb-48fa-9063-f7c0423f820f"
+        ],
+        "spl_set_id": [
+          "1631e5ca-03d0-4d3b-91e3-2dc14f4eb0e1"
+        ],
+        "package_ndc": [
+          "0143-9595-01",
+          "0143-9595-25",
+          "0143-9594-01",
+          "0143-9594-25"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Preservative Free, Injection, 10 mg/1 mL (NDC 0143-9595-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4903-34",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lidocaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 100 mg/5mL (2%, 20 mg/1 mL) Syringes (NDC 0409-4903-34)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-495-27",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-495",
+          "63323-492",
+          "63323-491",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-495-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2018",
+      "package_ndc": "73293-0001-2",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "intbiz@huons.com",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA212821"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Huons Co., Ltd."
+        ],
+        "product_ndc": [
+          "73293-0001",
+          "73293-0004",
+          "73293-0005",
+          "73293-0003"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1737566",
+          "1737761"
+        ],
+        "spl_id": [
+          "4711fd53-dad3-f117-e063-6394a90a8d3d"
+        ],
+        "spl_set_id": [
+          "8ec2d256-fc4f-44f6-bee2-eef2bf3bf580"
+        ],
+        "package_ndc": [
+          "73293-0004-1",
+          "73293-0004-2",
+          "73293-0005-1",
+          "73293-0005-2",
+          "73293-0001-1",
+          "73293-0001-2",
+          "73293-0003-1",
+          "73293-0003-2"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 73293-0001-2)",
+      "company_name": "Huons Co., Ltd. (South Korea)",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/25/2017",
+      "package_ndc": "0338-0409-03",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018461"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND DEXTROSE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0409",
+          "0338-0411"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737723",
+          "1737742",
+          "1737744"
+        ],
+        "spl_id": [
+          "9e9121a0-25dd-46ba-a2b7-6f71fc3ff9cd"
+        ],
+        "spl_set_id": [
+          "f21512ea-c7c3-4766-b976-b2c0b5616bf0"
+        ],
+        "package_ndc": [
+          "0338-0409-03",
+          "0338-0409-02",
+          "0338-0411-02"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Dextrose, Injection, 4 mg/1 mL (NDC 0338-0409-03)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "0143-9577-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA080407"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9577",
+          "0143-9579",
+          "0143-9578",
+          "0143-9576",
+          "0143-9575",
+          "0143-9172",
+          "0143-9173"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "e9b92d4d-8944-4235-8d77-3218f82f00a9"
+        ],
+        "spl_set_id": [
+          "5523fdfe-69fd-49a5-b51f-73e2223d49a9"
+        ],
+        "package_ndc": [
+          "0143-9579-01",
+          "0143-9579-25",
+          "0143-9578-01",
+          "0143-9578-10",
+          "0143-9577-01",
+          "0143-9577-10",
+          "0143-9576-01",
+          "0143-9576-25",
+          "0143-9575-01",
+          "0143-9575-10",
+          "0143-9172-01",
+          "0143-9172-10",
+          "0143-9173-01",
+          "0143-9173-10"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 0143-9577-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "06/14/2018",
+      "package_ndc": "65282-1605-1",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "978-657-0889 ext. 5231",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA208017"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "manufacturer_name": [
+          "Spectra Medical Devices, LLC"
+        ],
+        "product_ndc": [
+          "65282-1605"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737566"
+        ],
+        "spl_id": [
+          "447bfde4-fff3-32a6-e063-6394a90a667e"
+        ],
+        "spl_set_id": [
+          "e8ba012a-08a9-4f67-9f88-3284377e80be"
+        ],
+        "package_ndc": [
+          "65282-1605-1"
+        ],
+        "unii": [
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "05/15/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 65282-1605-1)",
+      "company_name": "Spectra Medical Devices, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "11/07/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/07/2025",
+      "package_ndc": "0409-4904-34",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "11/07/2025",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 1%, USP (For Cardiac Use Only) 50 mg/5 mL (10 mg/mL) LifeShield™ ABBOJECT® Glass Syringe (20 G x 1 1/2) (NDC 0409-4904-34)\"",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/25/2017",
+      "package_ndc": "0338-0411-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018461"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND DEXTROSE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0411",
+          "0338-0409"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737723",
+          "1737742",
+          "1737744"
+        ],
+        "spl_id": [
+          "9e9121a0-25dd-46ba-a2b7-6f71fc3ff9cd"
+        ],
+        "spl_set_id": [
+          "f21512ea-c7c3-4766-b976-b2c0b5616bf0"
+        ],
+        "package_ndc": [
+          "0338-0409-03",
+          "0338-0409-02",
+          "0338-0411-02"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Dextrose, Injection, 8 mg/1 mL (NDC 0338-0411-02)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4713-32",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA080408"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free, Injection, 200 mg/2 mL (1%; 10 mg/mL) (NDC 0409-4713-32)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-485-57",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-485",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-485-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4278-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088328"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4278",
+          "0409-4713",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 250 mg/50 mL (0.5%; 5 mg/mL) (NDC 0409-4278-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-164-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203082"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-164",
+          "55150-161",
+          "55150-162",
+          "55150-163",
+          "55150-165"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737757",
+          "1737761"
+        ],
+        "spl_id": [
+          "bab2ea79-0aed-4f48-8b4e-f864f8b82fb8",
+          "d95a0a28-804f-44d2-aa31-01df376a3154"
+        ],
+        "spl_set_id": [
+          "9916b09d-a116-469d-92d5-60e50ea9782b",
+          "89701fac-7536-4f16-87fb-f4cc121e74ee"
+        ],
+        "package_ndc": [
+          "55150-161-09",
+          "55150-162-09",
+          "55150-163-00",
+          "55150-163-24",
+          "55150-164-09",
+          "55150-165-09",
+          "55150-161-02",
+          "55150-162-05",
+          "55150-163-30",
+          "55150-163-25",
+          "55150-164-02",
+          "55150-165-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/mL (NDC 55150-164-02)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-486-17",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-486",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-486-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-208-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA017584"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-208"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737761"
+        ],
+        "spl_id": [
+          "289524c2-d0be-443d-aedf-39d621f217a5"
+        ],
+        "spl_set_id": [
+          "f1b26274-a55e-4321-b96c-ce0df830f205"
+        ],
+        "package_ndc": [
+          "63323-208-01",
+          "63323-208-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free, Injection, 20 mg/1 mL (NDC 63323-208-05)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-165-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203082"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-165",
+          "55150-161",
+          "55150-162",
+          "55150-163",
+          "55150-164"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737757",
+          "1737761"
+        ],
+        "spl_id": [
+          "bab2ea79-0aed-4f48-8b4e-f864f8b82fb8",
+          "d95a0a28-804f-44d2-aa31-01df376a3154"
+        ],
+        "spl_set_id": [
+          "9916b09d-a116-469d-92d5-60e50ea9782b",
+          "89701fac-7536-4f16-87fb-f4cc121e74ee"
+        ],
+        "package_ndc": [
+          "55150-161-09",
+          "55150-162-09",
+          "55150-163-00",
+          "55150-163-24",
+          "55150-164-09",
+          "55150-165-09",
+          "55150-161-02",
+          "55150-162-05",
+          "55150-163-30",
+          "55150-163-25",
+          "55150-164-02",
+          "55150-165-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/1 mL (NDC 55150-165-05)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-492-27",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487",
+          "63323-493",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33",
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74",
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26",
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-492-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-201-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release July 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "ANDA088586"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-201",
+          "63323-202"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1737757"
+        ],
+        "spl_id": [
+          "d19c26f4-1214-40f7-9680-43c885613306"
+        ],
+        "spl_set_id": [
+          "cddb2b22-fce3-8967-6e54-dca3df5ac4b3"
+        ],
+        "package_ndc": [
+          "63323-201-01",
+          "63323-201-02",
+          "63323-201-03",
+          "63323-201-10",
+          "63323-202-01",
+          "63323-202-02"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 10 mg/1 mL (NDC 63323-201-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4277-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088327"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4277",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 1,000 mg/50 mL (2%; 20 mg/mL) (NDC 0409-4277-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-486-27",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-486",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-486-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "0143-9594-25",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled to be manufactured.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA084625"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9594",
+          "0143-9595"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737566",
+          "1737761"
+        ],
+        "spl_id": [
+          "a7da0a25-5efb-48fa-9063-f7c0423f820f"
+        ],
+        "spl_set_id": [
+          "1631e5ca-03d0-4d3b-91e3-2dc14f4eb0e1"
+        ],
+        "package_ndc": [
+          "0143-9595-01",
+          "0143-9595-25",
+          "0143-9594-01",
+          "0143-9594-25"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Preservative Free, Injection, 20 mg/1 mL (NDC 0143-9594-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-159-74",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA203040"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-159",
+          "55150-158",
+          "55150-160"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737566",
+          "1737568",
+          "1737757"
+        ],
+        "spl_id": [
+          "cc439f66-fdd6-41f9-8a08-3f623898f20c"
+        ],
+        "spl_set_id": [
+          "5524cbfd-d6e6-42eb-aaa5-22495e0a86b6"
+        ],
+        "package_ndc": [
+          "55150-158-72",
+          "55150-159-74",
+          "55150-160-72"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 55150-159-74)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "55150-256-50",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207182"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-256",
+          "55150-251",
+          "55150-252",
+          "55150-253",
+          "55150-254",
+          "55150-255"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "0b1f03c2-db2f-4f90-acc0-d73abd731bf6"
+        ],
+        "spl_set_id": [
+          "ef782e5e-e2d7-465a-99c6-b12611f3158c"
+        ],
+        "package_ndc": [
+          "55150-251-10",
+          "55150-252-20",
+          "55150-253-50",
+          "55150-254-10",
+          "55150-255-20",
+          "55150-256-50"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/mL (NDC 55150-256-50)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-2066-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA040078"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-2066"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737761"
+        ],
+        "spl_id": [
+          "e52668d6-f2c2-4c1c-be26-413742e1a8d2"
+        ],
+        "spl_set_id": [
+          "9c18eaf1-4a0b-4916-70b2-88a827494711"
+        ],
+        "package_ndc": [
+          "0409-2066-10",
+          "0409-2066-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 100 mg/5 mL (2%; 20 mg/mL) (NDC 0409-2066-05)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-484-57",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-484",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 5 mg/1 mL (NDC 63323-484-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-162-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203082"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-162",
+          "55150-161",
+          "55150-163",
+          "55150-164",
+          "55150-165"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737757",
+          "1737761"
+        ],
+        "spl_id": [
+          "bab2ea79-0aed-4f48-8b4e-f864f8b82fb8",
+          "d95a0a28-804f-44d2-aa31-01df376a3154"
+        ],
+        "spl_set_id": [
+          "9916b09d-a116-469d-92d5-60e50ea9782b",
+          "89701fac-7536-4f16-87fb-f4cc121e74ee"
+        ],
+        "package_ndc": [
+          "55150-161-09",
+          "55150-162-09",
+          "55150-163-00",
+          "55150-163-24",
+          "55150-164-09",
+          "55150-165-09",
+          "55150-161-02",
+          "55150-162-05",
+          "55150-163-30",
+          "55150-163-25",
+          "55150-164-02",
+          "55150-165-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 55150-162-05)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-495-07",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-495",
+          "63323-492",
+          "63323-491",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-495-07)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "55150-254-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207182"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-254",
+          "55150-251",
+          "55150-252",
+          "55150-255",
+          "55150-253",
+          "55150-256"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "0b1f03c2-db2f-4f90-acc0-d73abd731bf6"
+        ],
+        "spl_set_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "ef782e5e-e2d7-465a-99c6-b12611f3158c"
+        ],
+        "package_ndc": [
+          "55150-251-24",
+          "55150-252-24",
+          "55150-254-24",
+          "55150-255-24",
+          "55150-251-10",
+          "55150-252-20",
+          "55150-253-50",
+          "55150-254-10",
+          "55150-255-20",
+          "55150-256-50"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/mL (NDC 55150-254-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4282-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088294"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4282",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 200 mg/10 mL (2%; 20 mg/mL) (NDC 0409-4282-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4279-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088329"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4279",
+          "0409-4713",
+          "0409-4278",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 300 mg/30 mL (1%; 10 mg/mL) (NDC 0409-4279-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4776-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA080408"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4776",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free, Injection, 300 mg/20 mL (1.5%; 15 mg/mL) (NDC 0409-4776-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/25/2017",
+      "package_ndc": "0264-9594-20",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019830"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND DEXTROSE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS AND DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-9594",
+          "0264-9598"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737723",
+          "1737742",
+          "1737744"
+        ],
+        "spl_id": [
+          "9e352802-107c-4f90-babe-4f69c7dc892e"
+        ],
+        "spl_set_id": [
+          "7dff29d9-522d-40eb-a9d9-42377912d640"
+        ],
+        "package_ndc": [
+          "0264-9598-20",
+          "0264-9594-20",
+          "0264-9594-10"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Dextrose, Injection, 5 g/100 mL; .4 g/100 mL (NDC 0264-9594-20)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4277-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088327"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4277",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 400 mg/20 mL (2%; 20 mg/mL) (NDC 0409-4277-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-496-97",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-496",
+          "63323-492",
+          "63323-493"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-496-97)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "55150-251-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207182"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-251",
+          "55150-252",
+          "55150-254",
+          "55150-255",
+          "55150-253",
+          "55150-256"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "0b1f03c2-db2f-4f90-acc0-d73abd731bf6"
+        ],
+        "spl_set_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "ef782e5e-e2d7-465a-99c6-b12611f3158c"
+        ],
+        "package_ndc": [
+          "55150-251-24",
+          "55150-252-24",
+          "55150-254-24",
+          "55150-255-24",
+          "55150-251-10",
+          "55150-252-20",
+          "55150-253-50",
+          "55150-254-10",
+          "55150-255-20",
+          "55150-256-50"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/mL (NDC 55150-251-10)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/25/2017",
+      "package_ndc": "0264-9594-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019830"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND DEXTROSE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS AND DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-9594",
+          "0264-9598"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737723",
+          "1737742",
+          "1737744"
+        ],
+        "spl_id": [
+          "9e352802-107c-4f90-babe-4f69c7dc892e"
+        ],
+        "spl_set_id": [
+          "7dff29d9-522d-40eb-a9d9-42377912d640"
+        ],
+        "package_ndc": [
+          "0264-9598-20",
+          "0264-9594-20",
+          "0264-9594-10"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Dextrose, Injection, 5 g/100 mL; .4 g/100 mL (NDC 0264-9594-10)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-161-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203082"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-161",
+          "55150-162",
+          "55150-163",
+          "55150-164",
+          "55150-165"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737757",
+          "1737761"
+        ],
+        "spl_id": [
+          "bab2ea79-0aed-4f48-8b4e-f864f8b82fb8",
+          "d95a0a28-804f-44d2-aa31-01df376a3154"
+        ],
+        "spl_set_id": [
+          "9916b09d-a116-469d-92d5-60e50ea9782b",
+          "89701fac-7536-4f16-87fb-f4cc121e74ee"
+        ],
+        "package_ndc": [
+          "55150-161-09",
+          "55150-162-09",
+          "55150-163-00",
+          "55150-163-24",
+          "55150-164-09",
+          "55150-165-09",
+          "55150-161-02",
+          "55150-162-05",
+          "55150-163-30",
+          "55150-163-25",
+          "55150-164-02",
+          "55150-165-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/1 mL (NDC 55150-161-02)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4276-02",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088299"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4276",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 500 mg/50 mL (1%; 10 mg/mL) (NDC 0409-4276-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "55150-252-20",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207182"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-252",
+          "55150-251",
+          "55150-254",
+          "55150-255",
+          "55150-253",
+          "55150-256"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "0b1f03c2-db2f-4f90-acc0-d73abd731bf6"
+        ],
+        "spl_set_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "ef782e5e-e2d7-465a-99c6-b12611f3158c"
+        ],
+        "package_ndc": [
+          "55150-251-24",
+          "55150-252-24",
+          "55150-254-24",
+          "55150-255-24",
+          "55150-251-10",
+          "55150-252-20",
+          "55150-253-50",
+          "55150-254-10",
+          "55150-255-20",
+          "55150-256-50"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 10 mg/mL (NDC 55150-252-20)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4275-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA088325"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4275",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4276"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 250 mg/50 mL (0.5%; 5 mg/mL) (NDC 0409-4275-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4282-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088294"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4282",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4277",
+          "0409-4276",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 40 mg/2 mL (2%; 20 mg/mL) (NDC 0409-4282-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-493-97",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-493",
+          "63323-492",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 15 mg/1 mL (NDC 63323-493-97)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4904-34",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lidocaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 50 mg/5mL (1%,10 mg/1 mL) Syringes (NDC 0409-4904-34)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/25/2017",
+      "package_ndc": "0264-9598-20",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019830"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND DEXTROSE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS AND DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-9598",
+          "0264-9594"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1737723",
+          "1737742",
+          "1737744"
+        ],
+        "spl_id": [
+          "9e352802-107c-4f90-babe-4f69c7dc892e"
+        ],
+        "spl_set_id": [
+          "7dff29d9-522d-40eb-a9d9-42377912d640"
+        ],
+        "package_ndc": [
+          "0264-9598-20",
+          "0264-9594-20",
+          "0264-9594-10"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Dextrose, Injection, 5 g/100 mL; .8 g/100 mL (NDC 0264-9598-20)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "55150-255-20",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207182"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-255",
+          "55150-251",
+          "55150-252",
+          "55150-254",
+          "55150-253",
+          "55150-256"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "0b1f03c2-db2f-4f90-acc0-d73abd731bf6"
+        ],
+        "spl_set_id": [
+          "ccc38d8a-43fd-44c0-985e-32af9ed956ab",
+          "ef782e5e-e2d7-465a-99c6-b12611f3158c"
+        ],
+        "package_ndc": [
+          "55150-251-24",
+          "55150-252-24",
+          "55150-254-24",
+          "55150-255-24",
+          "55150-251-10",
+          "55150-252-20",
+          "55150-253-50",
+          "55150-254-10",
+          "55150-255-20",
+          "55150-256-50"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/mL (NDC 55150-255-20)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4276-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088299"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4276",
+          "0409-4713",
+          "0409-4278",
+          "0409-4279",
+          "0409-4776",
+          "0409-4282",
+          "0409-4277",
+          "0409-4275"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671",
+          "1010900",
+          "1737343",
+          "1737562",
+          "1737566",
+          "1737568",
+          "1737636",
+          "1737757",
+          "1737763"
+        ],
+        "spl_id": [
+          "78818553-f818-42a1-81b9-e5a5a5da5a27"
+        ],
+        "spl_set_id": [
+          "3b2dd84e-cee8-4e58-d494-395a65a353a0"
+        ],
+        "package_ndc": [
+          "0409-4713-12",
+          "0409-4713-26",
+          "0409-4713-02",
+          "0409-4713-72",
+          "0409-4713-62",
+          "0409-4713-75",
+          "0409-4713-65",
+          "0409-4713-42",
+          "0409-4713-25",
+          "0409-4713-32",
+          "0409-4278-16",
+          "0409-4278-01",
+          "0409-4279-16",
+          "0409-4279-02",
+          "0409-4776-10",
+          "0409-4776-01",
+          "0409-4282-11",
+          "0409-4282-25",
+          "0409-4282-01",
+          "0409-4282-12",
+          "0409-4282-02",
+          "0409-4277-16",
+          "0409-4277-01",
+          "0409-4277-17",
+          "0409-4277-02",
+          "0409-4276-16",
+          "0409-4276-01",
+          "0409-4276-17",
+          "0409-4276-02",
+          "0409-4275-16",
+          "0409-4275-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride In Plastic Container, Injection, 200 mg/20 mL (1%; 10 mg/mL) (NDC 0409-4276-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-486-57",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-486",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 20 mg/1 mL (NDC 63323-486-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "11/07/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/07/2025",
+      "package_ndc": "0409-4903-34",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "11/07/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 2%, USP (For Cardiac Use Only)  100 mg/5 mL (20 mg/mL) LifeShield® ABBOJECT® Glass Syringe (20 G x 1 1/2) (NDC 0409-4903-34)\"",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/13/2018",
+      "package_ndc": "0143-9575-10",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA080407"
+        ],
+        "brand_name": [
+          "LIDOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9575",
+          "0143-9579",
+          "0143-9578",
+          "0143-9577",
+          "0143-9576",
+          "0143-9172",
+          "0143-9173"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010671"
+        ],
+        "spl_id": [
+          "e9b92d4d-8944-4235-8d77-3218f82f00a9"
+        ],
+        "spl_set_id": [
+          "5523fdfe-69fd-49a5-b51f-73e2223d49a9"
+        ],
+        "package_ndc": [
+          "0143-9579-01",
+          "0143-9579-25",
+          "0143-9578-01",
+          "0143-9578-10",
+          "0143-9577-01",
+          "0143-9577-10",
+          "0143-9576-01",
+          "0143-9576-25",
+          "0143-9575-01",
+          "0143-9575-10",
+          "0143-9172-01",
+          "0143-9172-10",
+          "0143-9173-01",
+          "0143-9173-10"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride, Injection, 20 mg/1 mL (NDC 0143-9575-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-492-37",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487",
+          "63323-493",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33",
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74",
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26",
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-492-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-1323-05",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery: June 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA040302"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1323",
+          "0409-4903",
+          "0409-4904",
+          "0409-9137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012066",
+          "1012068"
+        ],
+        "spl_id": [
+          "b20c5f2b-0f72-46c9-9fc4-d6a045df544c"
+        ],
+        "spl_set_id": [
+          "ad1ef0a8-88db-4648-c098-d009eaeb4e5b"
+        ],
+        "package_ndc": [
+          "0409-4903-11",
+          "0409-4903-34",
+          "0409-4904-11",
+          "0409-4904-34",
+          "0409-1323-15",
+          "0409-1323-05",
+          "0409-9137-11",
+          "0409-9137-05"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free In Plastic Container, Injection, 100 mg/5mL (2%,20 mg/1 mL) Syringes (NDC 0409-1323-05)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-485-27",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-485",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-485-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "63323-492-57",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487",
+          "63323-493",
+          "63323-496"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029",
+          "1737636",
+          "1737637",
+          "1737640",
+          "1737641",
+          "1737763",
+          "1737764"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33",
+          "fa12a8e8-09fd-496f-8cc6-ffe0eb02e2df"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74",
+          "d5e0d06f-ba1e-44d4-aa89-39d6c146dc23"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26",
+          "63323-492-08",
+          "63323-492-97",
+          "63323-493-03",
+          "63323-493-97",
+          "63323-493-01",
+          "63323-493-91",
+          "63323-496-03",
+          "63323-496-97"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, 10 mg/1 mL (NDC 63323-492-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-4283-01",
+      "generic_name": "Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA088295"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4283"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "RETROBULBAR",
+          "TOPICAL"
+        ],
+        "substance_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010844"
+        ],
+        "spl_id": [
+          "3681d241-f269-4d2d-b614-f87fc30aeecb"
+        ],
+        "spl_set_id": [
+          "89a4bd73-89f4-4fd7-2c9f-921e1da8f96b"
+        ],
+        "package_ndc": [
+          "0409-4283-11",
+          "0409-4283-25",
+          "0409-4283-01"
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride Preservative Free, Injection, 200 mg/5 mL (4%; 40 mg/mL) (NDC 0409-4283-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    }
+  ]
+}

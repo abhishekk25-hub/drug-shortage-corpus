@@ -1,0 +1,2344 @@
+{
+  "drug_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+  "clinical_class": "Anesthesia",
+  "therapeutic_category": [
+    "Anesthesia"
+  ],
+  "record_count": 20,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "BUPIVACAINE HYDROCHLORIDE",
+    "EPINEPHRINE BITARTRATE"
+  ],
+  "marketed_products": [
+    "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
+    "MARCAINE WITH EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
+    "SENSORCAINE MPF [Fresenius Kabi USA, LLC]",
+    "SENSORCAINE [Fresenius Kabi USA, LLC]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1746-30",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1746",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1749",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 75 mg/30 mL (2.5 mg/mL 1:200,000) (NDC 0409-1746-30)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-462-37",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "1, 4, 5, & 8 month expiry available upon request. Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-462",
+          "63323-464",
+          "63323-466",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL; .005 mg/1 mL (NDC 63323-462-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-461-57",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070967"
+        ],
+        "brand_name": [
+          "SENSORCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-461",
+          "63323-472",
+          "63323-463",
+          "63323-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810",
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620"
+        ],
+        "spl_id": [
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL; .005 mg/1 mL (NDC 63323-461-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-462-17",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-462",
+          "63323-464",
+          "63323-466",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL; .005 mg/1 mL (NDC 63323-462-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1749-10",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1749",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 50 mg/10 mL (5 mg/mL 1:200,000) (NDC 0409-1749-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1749-29",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1749",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 150 mg/30 mL (5 mg/mL 1:200,000) (NDC 0409-1749-29)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1752-50",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1752",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1749",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 125 mg/50 mL (2.5 mg/mL 1:200,000) (NDC 0409-1752-50)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-462-31",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-462",
+          "63323-464",
+          "63323-466",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL; .005 mg/1 mL (NDC 63323-462-31)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-463-57",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070968"
+        ],
+        "brand_name": [
+          "SENSORCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-463",
+          "63323-472",
+          "63323-461",
+          "63323-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810",
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620"
+        ],
+        "spl_id": [
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL; .005 mg/1 mL (NDC 63323-463-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9042-01",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071165"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9042",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride And Epinephrine, Injection, 25 mg/10 mL (2.5 mg/mL) (NDC 0409-9042-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-468-17",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "8 month expiry available upon request. Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070966"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-468",
+          "63323-472",
+          "63323-463",
+          "63323-461"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620",
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810"
+        ],
+        "spl_id": [
+          "b671015d-f620-4930-a890-5e27a40ae42f",
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "b671015d-f620-4930-a890-5e27a40ae42f",
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-468-08",
+          "63323-468-38",
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL; .005 mg/1 mL (NDC 63323-468-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1755-50",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1755",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1749",
+          "0409-1752",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 250 mg/50 mL (5 mg/mL 1:200,000) (NDC 0409-1755-50)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-460-37",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesaler for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-460",
+          "63323-465",
+          "63323-467",
+          "63323-464",
+          "63323-466",
+          "63323-462"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177"
+        ],
+        "spl_id": [
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 7.5 mg/1 mL; .005 mg/1 mL (NDC 63323-460-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9042-17",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071165"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9042",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride And Epinephrine, Injection, 75 mg/30 mL (2.5 mg/mL) (NDC 0409-9042-17)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-468-37",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release July 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "ANDA070966"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-468",
+          "63323-472",
+          "63323-463",
+          "63323-461"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620",
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810"
+        ],
+        "spl_id": [
+          "b671015d-f620-4930-a890-5e27a40ae42f",
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "b671015d-f620-4930-a890-5e27a40ae42f",
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-468-08",
+          "63323-468-38",
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL; .005 mg/1 mL (NDC 63323-468-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9046-01",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071170"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9046",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride And Epinephrine, Injection, 250 mg/50 mL (5 mg/mL) (NDC 0409-9046-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9045-01",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071168"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9045",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride And Epinephrine, Injection, 50 mg/10 mL (5 mg/mL) (NDC 0409-9045-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9043-01",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071167"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9043",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride and Epinephrine, Injection, 125 mg/50 mL (2.5 mg/mL) (NDC 0409-9043-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-9045-17",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA071168"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9045",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride and Epinephrine, Injection, 150 mg/30 mL (5 mg/mL) (NDC 0409-9045-17)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1746-10",
+      "generic_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE WITH EPINEPHRINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1746",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1587",
+          "0409-1610",
+          "0409-1749",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE",
+          "EPINEPHRINE BITARTRATE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine With Epinephrine, Injection, Marcaine with Epinephrine 1:200,000 as the bitartrate 25 mg/10 mL (2.5 mg/mL 1:200,000) (NDC 0409-1746-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    }
+  ]
+}

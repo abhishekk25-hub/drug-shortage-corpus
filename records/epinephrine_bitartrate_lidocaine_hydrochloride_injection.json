@@ -1,0 +1,3266 @@
+{
+  "drug_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+  "clinical_class": "Anesthesia",
+  "therapeutic_category": [
+    "Anesthesia",
+    "Pediatric"
+  ],
+  "record_count": 22,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [
+    "alpha-Adrenergic Agonist [EPC]",
+    "beta-Adrenergic Agonist [EPC]",
+    "Catecholamine [EPC]"
+  ],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "EPINEPHRINE",
+    "LIDOCAINE HYDROCHLORIDE"
+  ],
+  "marketed_products": [
+    "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
+    "XYLOCAINE MPF [Fresenius Kabi USA, LLC]",
+    "XYLOCAINE [Fresenius Kabi USA, LLC]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3182-03",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA089646"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3182",
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3181",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 1 g/50 mL (2%; 1:100,000) (NDC 0409-3182-03)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3178-02",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery: June 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089644"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3178",
+          "0409-1209",
+          "0409-3177",
+          "0409-3181",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 300 mg/30 mL (1%; 1:100,000) (NDC 0409-3178-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3178-03",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089644"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3178",
+          "0409-1209",
+          "0409-3177",
+          "0409-3181",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 500 mg/50 mL (1%; 1:100,000) (NDC 0409-3178-03)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-482-17",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-482",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .01 mg/1 mL; 10 mg/1 mL (NDC 63323-482-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-1209-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery: August 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA088571"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3181",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 75 mg/5 mL (1.5%; 1:200,000) (NDC 0409-1209-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-487-17",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-487",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 10 mg/1 mL (NDC 63323-487-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3182-02",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA089646"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3182",
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3181",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride and Epinephrine, Injection, 600 mg/30 mL (2%; 1:100,000) (NDC 0409-3182-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3181-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089645"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3181",
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 450 mg/30 mL (1.5%; 1:200,000) (NDC 0409-3181-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-488-37",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-488",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 15 mg/1 mL (NDC 63323-488-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-483-57",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-483",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .01 mg/1 mL; 20 mg/1 mL (NDC 63323-483-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-482-27",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-482",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .01 mg/1 mL; 10 mg/1 mL (NDC 63323-482-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-482-57",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release July 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-482",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428",
+          "0ff12fe1-0ad7-4ae0-83bf-30f11e3adb33"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17",
+          "4dd52202-8eef-4136-92dd-ada573b7cf74"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31",
+          "63323-492-41",
+          "63323-492-16",
+          "63323-492-43",
+          "63323-492-36",
+          "63323-492-45",
+          "63323-492-26",
+          "63323-485-41",
+          "63323-485-26",
+          "63323-486-41",
+          "63323-486-26",
+          "63323-482-41",
+          "63323-482-26",
+          "63323-495-41",
+          "63323-495-26"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .01 mg/1 mL; 10 mg/1 mL (NDC 63323-482-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-483-27",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-483",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .01 mg/1 mL; 20 mg/1 mL (NDC 63323-483-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3178-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA089644"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3178",
+          "0409-1209",
+          "0409-3177",
+          "0409-3181",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 200 mg/20 mL (1%; 1:100,000) (NDC 0409-3178-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-481-57",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-481",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 5 mg/1 mL (NDC 63323-481-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-487-37",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-487",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 10 mg/1 mL (NDC 63323-487-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-489-17",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-489",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 20 mg/1 mL (NDC 63323-489-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-488-17",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-488",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-489",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 15 mg/1 mL (NDC 63323-488-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/14/2016",
+      "package_ndc": "63323-489-27",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA006488"
+        ],
+        "brand_name": [
+          "XYLOCAINE MPF"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE,EPINEPHRINE BITARTRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-489",
+          "63323-492",
+          "63323-491",
+          "63323-495",
+          "63323-485",
+          "63323-486",
+          "63323-484",
+          "63323-488",
+          "63323-481",
+          "63323-483",
+          "63323-482",
+          "63323-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE BITARTRATE",
+          "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+        ],
+        "rxcui": [
+          "1010033",
+          "1010035",
+          "1010671",
+          "1010673",
+          "1010688",
+          "1010692",
+          "1010745",
+          "1010749",
+          "1010751",
+          "1010755",
+          "1010759",
+          "1010763",
+          "1010900",
+          "1010902",
+          "1737343",
+          "1737345",
+          "1737562",
+          "1737563",
+          "1737566",
+          "1737567",
+          "1737568",
+          "1737569",
+          "1737570",
+          "1737571",
+          "1737757",
+          "1737758",
+          "1737761",
+          "1737762",
+          "1867938",
+          "1867940",
+          "1867943",
+          "1867944",
+          "1867992",
+          "1867993",
+          "1867996",
+          "1867997",
+          "1868028",
+          "1868029"
+        ],
+        "spl_id": [
+          "ea480a68-5927-4278-9deb-2956961da428"
+        ],
+        "spl_set_id": [
+          "ba082c2f-64f4-419d-9c88-74f203316e17"
+        ],
+        "package_ndc": [
+          "63323-492-04",
+          "63323-492-27",
+          "63323-492-09",
+          "63323-492-57",
+          "63323-492-07",
+          "63323-492-37",
+          "63323-492-03",
+          "63323-492-31",
+          "63323-491-01",
+          "63323-491-57",
+          "63323-495-09",
+          "63323-495-27",
+          "63323-495-04",
+          "63323-495-07",
+          "63323-485-01",
+          "63323-485-27",
+          "63323-485-03",
+          "63323-485-57",
+          "63323-486-01",
+          "63323-486-17",
+          "63323-486-02",
+          "63323-486-27",
+          "63323-486-05",
+          "63323-486-57",
+          "63323-484-57",
+          "63323-489-02",
+          "63323-489-27",
+          "63323-489-03",
+          "63323-489-21",
+          "63323-489-01",
+          "63323-489-17",
+          "63323-488-07",
+          "63323-488-37",
+          "63323-488-03",
+          "63323-488-31",
+          "63323-488-01",
+          "63323-488-17",
+          "63323-481-01",
+          "63323-481-57",
+          "63323-483-03",
+          "63323-483-27",
+          "63323-483-01",
+          "63323-483-57",
+          "63323-482-01",
+          "63323-482-17",
+          "63323-482-03",
+          "63323-482-27",
+          "63323-482-05",
+          "63323-482-57",
+          "63323-487-01",
+          "63323-487-17",
+          "63323-487-07",
+          "63323-487-37",
+          "63323-487-03",
+          "63323-487-31"
+        ],
+        "unii": [
+          "30Q7KI53AK",
+          "EC2CNF7XFP"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Xylocaine, Injection, .005 mg/1 mL; 20 mg/1 mL (NDC 63323-489-27)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3183-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery: June 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089651"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3183",
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3181",
+          "0409-3182",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 400 mg/20 mL (2%; 1:200,000) (NDC 0409-3183-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "package_ndc": "0409-3182-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089646"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3182",
+          "0409-1209",
+          "0409-3177",
+          "0409-3178",
+          "0409-3181",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 400 mg/20 mL (2%; 1:100,000) (NDC 0409-3182-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/22/2012",
+      "change_date": "12/19/2024",
+      "package_ndc": "0409-3177-01",
+      "generic_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: August 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA089635"
+        ],
+        "brand_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "generic_name": [
+          "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3177",
+          "0409-1209",
+          "0409-3178",
+          "0409-3181",
+          "0409-3182",
+          "0409-3183",
+          "0409-0007",
+          "0409-0147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "EPINEPHRINE",
+          "LIDOCAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1010688",
+          "1010745",
+          "1010751",
+          "1010759",
+          "1867996",
+          "1867998"
+        ],
+        "spl_id": [
+          "c8636a3b-5a45-4584-a9ea-85f506901337"
+        ],
+        "spl_set_id": [
+          "2f94f711-14c4-48ec-c5a3-c5ec4b8e8729"
+        ],
+        "package_ndc": [
+          "0409-1209-10",
+          "0409-1209-01",
+          "0409-1209-05",
+          "0409-1209-70",
+          "0409-1209-65",
+          "0409-3177-16",
+          "0409-3177-01",
+          "0409-3178-16",
+          "0409-3178-01",
+          "0409-3178-17",
+          "0409-3178-02",
+          "0409-3178-18",
+          "0409-3178-03",
+          "0409-3181-11",
+          "0409-3181-01",
+          "0409-3182-11",
+          "0409-3182-01",
+          "0409-3182-21",
+          "0409-3182-02",
+          "0409-3182-31",
+          "0409-3182-03",
+          "0409-3183-11",
+          "0409-3183-01",
+          "0409-0007-01",
+          "0409-0007-10",
+          "0409-0147-01",
+          "0409-0147-10"
+        ],
+        "nui": [
+          "N0000000209",
+          "N0000000245",
+          "N0000175552",
+          "N0000175555",
+          "N0000175570",
+          "M0003647"
+        ],
+        "pharm_class_moa": [
+          "Adrenergic alpha-Agonists [MoA]",
+          "Adrenergic beta-Agonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "alpha-Adrenergic Agonist [EPC]",
+          "beta-Adrenergic Agonist [EPC]",
+          "Catecholamine [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Catecholamines [CS]"
+        ],
+        "unii": [
+          "V13007Z41A",
+          "YKH834O4BH"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lidocaine Hydrochloride And Epinephrine, Injection, 2.5 g/50 mL (0.5%; 1:200,000) (NDC 0409-3177-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    }
+  ]
+}

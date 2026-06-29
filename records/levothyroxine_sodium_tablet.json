@@ -1,0 +1,2070 @@
+{
+  "drug_name": "Levothyroxine Sodium Tablet",
+  "clinical_class": "Endocrinology/Metabolism",
+  "therapeutic_category": [
+    "Endocrinology/Metabolism"
+  ],
+  "record_count": 22,
+  "distinct_statuses": [
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "LEVOTHYROXINE SODIUM"
+  ],
+  "marketed_products": [
+    "EUTHYROX [EMD Serono, Inc.]",
+    "[EMD Serono, Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-112-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-112",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 112 ug (NDC 72305-112-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-125-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-125",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 125 ug (NDC 72305-125-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-075-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-075",
+          "72305-025",
+          "72305-050",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 75 ug (NDC 72305-075-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-175-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-175",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 175 ug (NDC 72305-175-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-175-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-175",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 175 ug (NDC 72305-175-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-075-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-075",
+          "72305-025",
+          "72305-050",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 75 ug (NDC 72305-075-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-025-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 25 ug (NDC 72305-025-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-088-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-088",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 88 ug (NDC 72305-088-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-050-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-050",
+          "72305-025",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 50 ug (NDC 72305-050-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-200-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 200 ug (NDC 72305-200-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-137-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-137",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 137 ug (NDC 72305-137-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-150-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-150",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 150 ug (NDC 72305-150-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-125-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-125",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 125 ug (NDC 72305-125-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-025-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 25 ug (NDC 72305-025-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-100-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 100 ug (NDC 72305-100-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-112-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-112",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 112 ug (NDC 72305-112-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-100-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 100 ug (NDC 72305-100-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-088-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-088",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 88 ug (NDC 72305-088-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-200-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 200 ug (NDC 72305-200-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-050-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-050",
+          "72305-025",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 50 ug (NDC 72305-050-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-137-30",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-137",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-150",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 137 ug (NDC 72305-137-30)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/10/2025",
+      "package_ndc": "72305-150-90",
+      "generic_name": "Levothyroxine Sodium Tablet",
+      "contact_info": "888-899-7041",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA021292"
+        ],
+        "brand_name": [
+          "EUTHYROX"
+        ],
+        "generic_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "manufacturer_name": [
+          "Provell Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "72305-150",
+          "72305-025",
+          "72305-050",
+          "72305-075",
+          "72305-088",
+          "72305-100",
+          "72305-112",
+          "72305-125",
+          "72305-137",
+          "72305-175",
+          "72305-200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LEVOTHYROXINE SODIUM"
+        ],
+        "rxcui": [
+          "892246",
+          "892251",
+          "966153",
+          "966160",
+          "966166",
+          "966173",
+          "966177",
+          "966182",
+          "966187",
+          "966196",
+          "966202",
+          "966207",
+          "966220",
+          "966221",
+          "966222",
+          "966224",
+          "966225",
+          "966248",
+          "966249",
+          "966253",
+          "966270",
+          "2104866"
+        ],
+        "spl_id": [
+          "8b98dc0b-b9fa-42eb-81a0-07b4679d9332"
+        ],
+        "spl_set_id": [
+          "bc3c6830-ba68-4ba3-9896-a12d0ad0b275"
+        ],
+        "package_ndc": [
+          "72305-025-30",
+          "72305-025-90",
+          "72305-050-30",
+          "72305-050-90",
+          "72305-075-30",
+          "72305-075-90",
+          "72305-088-30",
+          "72305-088-90",
+          "72305-100-30",
+          "72305-100-90",
+          "72305-112-30",
+          "72305-112-90",
+          "72305-125-30",
+          "72305-125-90",
+          "72305-137-30",
+          "72305-137-90",
+          "72305-150-30",
+          "72305-150-90",
+          "72305-175-30",
+          "72305-175-90",
+          "72305-200-30",
+          "72305-200-90"
+        ],
+        "unii": [
+          "9J765S329G"
+        ]
+      },
+      "update_date": "07/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Euthyrox, Tablet, 150 ug (NDC 72305-150-90)",
+      "company_name": "EMD Serono, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "drug_name": "Bumetanide Injection",
+  "clinical_class": "Cardiovascular",
+  "therapeutic_category": [
+    "Cardiovascular"
+  ],
+  "record_count": 12,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [
+    "Loop Diuretic [EPC]"
+  ],
+  "pharm_class_pe": [
+    "Increased Diuresis at Loop of Henle [PE]"
+  ],
+  "substance_name": [
+    "BUMETANIDE"
+  ],
+  "marketed_products": [
+    "BUMETANIDE [Fresenius Kabi USA, LLC]",
+    "BUMETANIDE [Hikma Pharmaceuticals USA, Inc.]",
+    "BUMETANIDE [MSN Laboratories Private Limited]",
+    "BUMETANIDE [Mullan Pharmaceutical Inc.]",
+    "BUMETANIDE [Sagent Pharmaceuticals]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "0641-6008-10",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA079196"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6008",
+          "0641-6007"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "99d2fc38-7e1e-4209-aa57-089794eda8a6"
+        ],
+        "spl_set_id": [
+          "681b5e9d-e2c7-4f29-aaad-e06d4a528c11"
+        ],
+        "package_ndc": [
+          "0641-6007-01",
+          "0641-6007-10",
+          "0641-6008-01",
+          "0641-6008-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 0641-6008-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "72205-101-01",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "855-668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Distributed by: Novadoz Pharmaceuticals LLC",
+      "openfda": {
+        "application_number": [
+          "ANDA215364"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-101",
+          "72205-102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "spl_set_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "package_ndc": [
+          "72205-101-01",
+          "72205-101-07",
+          "72205-102-01",
+          "72205-102-07"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/08/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 0.25 mg/mL, 4mL (NDC 72205-101-01)",
+      "company_name": "MSN Laboratories Private Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "72205-102-07",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "855-668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Distributed by: Novadoz Pharmaceuticals LLC",
+      "openfda": {
+        "application_number": [
+          "ANDA215364"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-102",
+          "72205-101"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "spl_set_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "package_ndc": [
+          "72205-101-01",
+          "72205-101-07",
+          "72205-102-01",
+          "72205-102-07"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/08/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 0.25 mg/1 mL (NDC 72205-102-07)",
+      "company_name": "MSN Laboratories Private Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "72205-102-01",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "855-668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Distributed by: Novadoz Pharmaceuticals LLC",
+      "openfda": {
+        "application_number": [
+          "ANDA215364"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-102",
+          "72205-101"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "spl_set_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "package_ndc": [
+          "72205-101-01",
+          "72205-101-07",
+          "72205-102-01",
+          "72205-102-07"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/08/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 0.25 mg/mL, 10 mL (NDC 72205-102-01)",
+      "company_name": "MSN Laboratories Private Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "0641-6007-10",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA079196"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6007",
+          "0641-6008"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "99d2fc38-7e1e-4209-aa57-089794eda8a6"
+        ],
+        "spl_set_id": [
+          "681b5e9d-e2c7-4f29-aaad-e06d4a528c11"
+        ],
+        "package_ndc": [
+          "0641-6007-01",
+          "0641-6007-10",
+          "0641-6008-01",
+          "0641-6008-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 0641-6007-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "65219-570-04",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA216434"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-570",
+          "65219-572"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "aaff61c4-203b-4905-9138-0f98959ad013"
+        ],
+        "spl_set_id": [
+          "a007f3aa-3977-4be3-a9a2-db3d458bca58"
+        ],
+        "package_ndc": [
+          "65219-570-01",
+          "65219-570-04",
+          "65219-572-01",
+          "65219-572-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 65219-570-04)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "25021-321-10",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA074441"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-321"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "befc1cf3-b71c-4228-bc42-3495b1d4b00d"
+        ],
+        "spl_set_id": [
+          "c38a404d-a919-4a2c-9fbb-d0655dee9516"
+        ],
+        "package_ndc": [
+          "25021-321-04",
+          "25021-321-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 25021-321-10)",
+      "company_name": "Sagent Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "65219-572-10",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA216434"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-572",
+          "65219-570"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "aaff61c4-203b-4905-9138-0f98959ad013"
+        ],
+        "spl_set_id": [
+          "a007f3aa-3977-4be3-a9a2-db3d458bca58"
+        ],
+        "package_ndc": [
+          "65219-570-01",
+          "65219-570-04",
+          "65219-572-01",
+          "65219-572-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 65219-572-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "83301-0081-2",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "800-673-9839",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA219116"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Mullan Pharmaceutical Inc."
+        ],
+        "product_ndc": [
+          "83301-0081",
+          "83301-0080"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "4c241a3e-649b-4414-e063-6294a90a3a32"
+        ],
+        "spl_set_id": [
+          "b7cd724b-817b-4b45-8133-1ebf505867e7"
+        ],
+        "package_ndc": [
+          "83301-0080-1",
+          "83301-0080-2",
+          "83301-0081-1",
+          "83301-0081-2"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/04/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 2.5 mg/10 mL (0.25 mg/mL) (NDC 83301-0081-2)",
+      "company_name": "Mullan Pharmaceutical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "83301-0080-2",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "800-673-9839",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA219116"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Mullan Pharmaceutical Inc."
+        ],
+        "product_ndc": [
+          "83301-0080",
+          "83301-0081"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "4c241a3e-649b-4414-e063-6294a90a3a32"
+        ],
+        "spl_set_id": [
+          "b7cd724b-817b-4b45-8133-1ebf505867e7"
+        ],
+        "package_ndc": [
+          "83301-0080-1",
+          "83301-0080-2",
+          "83301-0081-1",
+          "83301-0081-2"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/04/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 1 mg/4 mL (0.25 mg/mL) (NDC 83301-0080-2)",
+      "company_name": "Mullan Pharmaceutical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/13/2017",
+      "package_ndc": "72205-101-07",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "855-668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Distributed by: Novadoz Pharmaceuticals LLC",
+      "openfda": {
+        "application_number": [
+          "ANDA215364"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-101",
+          "72205-102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "spl_set_id": [
+          "387edfd4-be85-41cd-8a6d-14e6a022b5a9"
+        ],
+        "package_ndc": [
+          "72205-101-01",
+          "72205-101-07",
+          "72205-102-01",
+          "72205-102-07"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "06/08/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, 0.25 mg/1 mL (NDC 72205-101-07)",
+      "company_name": "MSN Laboratories Private Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/31/2018",
+      "package_ndc": "25021-321-04",
+      "generic_name": "Bumetanide Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Limited Availability",
+      "related_info": "Expected recovery: Mid-July 2026",
+      "openfda": {
+        "application_number": [
+          "ANDA074441"
+        ],
+        "brand_name": [
+          "BUMETANIDE"
+        ],
+        "generic_name": [
+          "BUMETANIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-321"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "BUMETANIDE"
+        ],
+        "rxcui": [
+          "282486",
+          "1727569"
+        ],
+        "spl_id": [
+          "befc1cf3-b71c-4228-bc42-3495b1d4b00d"
+        ],
+        "spl_set_id": [
+          "c38a404d-a919-4a2c-9fbb-d0655dee9516"
+        ],
+        "package_ndc": [
+          "25021-321-04",
+          "25021-321-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bumetanide, Injection, .25 mg/1 mL (NDC 25021-321-04)",
+      "company_name": "Sagent Pharmaceuticals",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    }
+  ]
+}

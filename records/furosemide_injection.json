@@ -1,0 +1,2399 @@
+{
+  "drug_name": "Furosemide Injection",
+  "clinical_class": "Cardiovascular",
+  "therapeutic_category": [
+    "Cardiovascular"
+  ],
+  "record_count": 30,
+  "distinct_statuses": [
+    "Current",
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [
+    "Loop Diuretic [EPC]"
+  ],
+  "pharm_class_pe": [
+    "Increased Diuresis at Loop of Henle [PE]"
+  ],
+  "substance_name": [
+    "FUROSEMIDE"
+  ],
+  "marketed_products": [
+    "FUROSEMIDE [Accord Healthcare Inc.]",
+    "FUROSEMIDE [Avet Pharmaceuticals, Inc.]",
+    "FUROSEMIDE [Baxter Healthcare]",
+    "FUROSEMIDE [Eugia US LLC]",
+    "FUROSEMIDE [Fresenius Kabi USA, LLC]",
+    "FUROSEMIDE [Gland Pharma Limited]",
+    "FUROSEMIDE [Hospira, Inc., a Pfizer Company]",
+    "FUROSEMIDE [Meitheal Pharmaceuticals, Inc.]",
+    "HYDRALAZINE HYDROCHLORIDE [Meitheal Pharmaceuticals, Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-26",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 40 mg/4 mL (10 mg/1 mL) (NDC 0409-6102-26)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "04/28/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/28/2026",
+      "package_ndc": "25021-311-04",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "Sagent Pharmaceuticals: 866-625-1618",
+      "related_info": "Distributed by Sagent Pharmaceuticals; Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "04/28/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-04)",
+      "company_name": "Gland Pharma Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "55150-322-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212174"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-322",
+          "55150-323",
+          "55150-324"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9bb2ffa4-0891-4197-a970-90b178bbfad9"
+        ],
+        "spl_set_id": [
+          "421aa6d5-623b-4dc2-abd5-bb9e7765bf37"
+        ],
+        "package_ndc": [
+          "55150-322-01",
+          "55150-322-25",
+          "55150-323-01",
+          "55150-323-25",
+          "55150-324-01",
+          "55150-324-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 20 mg/2 mL (NDC 55150-322-25)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "04/28/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/28/2026",
+      "package_ndc": "25021-311-10",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "866-625-1618",
+      "related_info": "Distributed by Sagent Pharmaceuticals; Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "04/28/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-10)",
+      "company_name": "Gland Pharma Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "16729-501-43",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "866-941-7875",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; NDC is non-exempt",
+      "openfda": {
+        "application_number": [
+          "ANDA070017"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare, Inc."
+        ],
+        "product_ndc": [
+          "16729-501",
+          "16729-500",
+          "16729-502"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "1cfab300-d796-6a68-e063-6394a90a73f9"
+        ],
+        "spl_set_id": [
+          "f6f64972-714c-4ee9-8a5e-9ffcab41a73b"
+        ],
+        "package_ndc": [
+          "16729-500-30",
+          "16729-500-08",
+          "16729-501-64",
+          "16729-501-43",
+          "16729-502-03",
+          "16729-502-43"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 16729-501-43)",
+      "company_name": "Accord Healthcare Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "55150-324-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212174"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-324",
+          "55150-322",
+          "55150-323"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9bb2ffa4-0891-4197-a970-90b178bbfad9"
+        ],
+        "spl_set_id": [
+          "421aa6d5-623b-4dc2-abd5-bb9e7765bf37"
+        ],
+        "package_ndc": [
+          "55150-322-01",
+          "55150-322-25",
+          "55150-323-01",
+          "55150-323-25",
+          "55150-324-01",
+          "55150-324-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 100 mg/10 mL (NDC 55150-324-25)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "16729-502-43",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "866-941-7875",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; NDC is non-exempt",
+      "openfda": {
+        "application_number": [
+          "ANDA070017"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare, Inc."
+        ],
+        "product_ndc": [
+          "16729-502",
+          "16729-500",
+          "16729-501"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "1cfab300-d796-6a68-e063-6394a90a73f9"
+        ],
+        "spl_set_id": [
+          "f6f64972-714c-4ee9-8a5e-9ffcab41a73b"
+        ],
+        "package_ndc": [
+          "16729-500-30",
+          "16729-500-08",
+          "16729-501-64",
+          "16729-501-43",
+          "16729-502-03",
+          "16729-502-43"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 16729-502-43)",
+      "company_name": "Accord Healthcare Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "36000-284-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202747"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "36000-284",
+          "36000-063",
+          "36000-064",
+          "36000-065",
+          "36000-282",
+          "36000-283"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "b4c1ae97-0f6c-4ae1-858a-4e0ab8f1ce53"
+        ],
+        "spl_set_id": [
+          "c71371a7-75c5-45b8-b762-8d782d4c71bc"
+        ],
+        "package_ndc": [
+          "36000-063-05",
+          "36000-064-05",
+          "36000-065-05",
+          "36000-282-25",
+          "36000-283-25",
+          "36000-284-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-284-25)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "23155-473-44",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "855-228-9470",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: 9/30/2026; Manufacturing delay",
+      "openfda": {
+        "application_number": [
+          "ANDA203428"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-473"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "c14acada-333e-43bb-b1cf-81d569e3e918"
+        ],
+        "spl_set_id": [
+          "1b9117d5-0dd9-4577-a1fd-bb0aaf7e68ec"
+        ],
+        "package_ndc": [
+          "23155-473-31",
+          "23155-473-41",
+          "23155-473-32",
+          "23155-473-42",
+          "23155-473-43",
+          "23155-473-33",
+          "23155-473-44",
+          "23155-473-45"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 23155-473-44)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "71288-203-11",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212803"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-203"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "b06d36f6-507c-4b04-b79d-d6370a30a551",
+          "53a09c30-7295-4337-89a4-93d3748d6ea3"
+        ],
+        "spl_set_id": [
+          "a2e3c748-28ce-4c50-a182-721912919840",
+          "3aadaca7-3661-4bfe-87f8-6368e4ab6536"
+        ],
+        "package_ndc": [
+          "71288-203-02",
+          "71288-203-03",
+          "71288-203-04",
+          "71288-203-05",
+          "71288-203-10",
+          "71288-203-11",
+          "71288-203-91",
+          "71288-203-92",
+          "71288-203-93",
+          "71288-203-94"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "04/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 71288-203-11)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "25021-311-04",
+      "generic_name": "Furosemide Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Furosemide%20Injection&st=d",
+      "contact_info": "866-625-1618",
+      "availability": "Unavailable",
+      "related_info": "Distributed by Sagent Pharmaceuticals: 1-866-625-1618, Discontinued product",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-04)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "25021-311-10",
+      "generic_name": "Furosemide Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Furosemide%20Injection&st=d",
+      "contact_info": "866-625-1918",
+      "availability": "Unavailable",
+      "related_info": "Distributed by Sagent Pharmaceuticals: 1-866-625-1618, Discontinued product",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-10)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "04/28/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/28/2026",
+      "package_ndc": "25021-311-02",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "Sagent Pharmaceuticals: 866-625-1618",
+      "related_info": "Distributed by Sagent Pharmaceuticals; Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "04/28/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-02)",
+      "company_name": "Gland Pharma Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 20 mg/2 mL (10 mg/1 mL) (NDC 0409-6102-25)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-27",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2028",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 100 mg/ 10mL (10 mg/1 mL) (NDC 0409-6102-27)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "71288-205-03",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA217501"
+        ],
+        "brand_name": [
+          "HYDRALAZINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "HYDRALAZINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-205"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "HYDRALAZINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "966571"
+        ],
+        "spl_id": [
+          "2926d221-0ca5-4379-ac53-773051ec5c79"
+        ],
+        "spl_set_id": [
+          "f3c806a4-b971-421c-bcb9-9979c6d7aaec"
+        ],
+        "package_ndc": [
+          "71288-205-01",
+          "71288-205-02"
+        ],
+        "unii": [
+          "FD171B778Y"
+        ]
+      },
+      "update_date": "04/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/mL, 2 mL (NDC 71288-205-03)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "36000-283-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202747"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "36000-283",
+          "36000-063",
+          "36000-064",
+          "36000-065",
+          "36000-282",
+          "36000-284"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "b4c1ae97-0f6c-4ae1-858a-4e0ab8f1ce53"
+        ],
+        "spl_set_id": [
+          "c71371a7-75c5-45b8-b762-8d782d4c71bc"
+        ],
+        "package_ndc": [
+          "36000-063-05",
+          "36000-064-05",
+          "36000-065-05",
+          "36000-282-25",
+          "36000-283-25",
+          "36000-284-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-283-25)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "36000-282-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202747"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "36000-282",
+          "36000-063",
+          "36000-064",
+          "36000-065",
+          "36000-283",
+          "36000-284"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "b4c1ae97-0f6c-4ae1-858a-4e0ab8f1ce53"
+        ],
+        "spl_set_id": [
+          "c71371a7-75c5-45b8-b762-8d782d4c71bc"
+        ],
+        "package_ndc": [
+          "36000-063-05",
+          "36000-064-05",
+          "36000-065-05",
+          "36000-282-25",
+          "36000-283-25",
+          "36000-284-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-282-25)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "63323-280-02",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-280"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9804efac-5457-417a-8de7-a688467759c0",
+          "64b3fb5f-3516-4e39-b74e-e0e402ed9c4d"
+        ],
+        "spl_set_id": [
+          "3747bbcd-783d-4baa-bb5b-b6827bf390e3",
+          "c794c95a-654e-48fe-9596-201fc122ff75"
+        ],
+        "package_ndc": [
+          "63323-280-41",
+          "63323-280-16",
+          "63323-280-43",
+          "63323-280-26",
+          "63323-280-45",
+          "63323-280-36",
+          "63323-280-01",
+          "63323-280-02",
+          "63323-280-03",
+          "63323-280-04",
+          "63323-280-05",
+          "63323-280-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 63323-280-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "71288-203-05",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212803"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-203"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "b06d36f6-507c-4b04-b79d-d6370a30a551",
+          "53a09c30-7295-4337-89a4-93d3748d6ea3"
+        ],
+        "spl_set_id": [
+          "a2e3c748-28ce-4c50-a182-721912919840",
+          "3aadaca7-3661-4bfe-87f8-6368e4ab6536"
+        ],
+        "package_ndc": [
+          "71288-203-02",
+          "71288-203-03",
+          "71288-203-04",
+          "71288-203-05",
+          "71288-203-10",
+          "71288-203-11",
+          "71288-203-91",
+          "71288-203-92",
+          "71288-203-93",
+          "71288-203-94"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "04/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 71288-203-05)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-02",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 20 mg/2 mL (10 mg/1 mL) (NDC 0409-6102-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "23155-473-41",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "855-228-9470",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA203428"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-473"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "c14acada-333e-43bb-b1cf-81d569e3e918"
+        ],
+        "spl_set_id": [
+          "1b9117d5-0dd9-4577-a1fd-bb0aaf7e68ec"
+        ],
+        "package_ndc": [
+          "23155-473-31",
+          "23155-473-41",
+          "23155-473-32",
+          "23155-473-42",
+          "23155-473-43",
+          "23155-473-33",
+          "23155-473-44",
+          "23155-473-45"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 23155-473-41)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-04",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 40 mg/4 mL (10 mg/1 mL) (NDC 0409-6102-04)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "0409-6102-10",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018667"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "e598e8a6-c854-48f5-a412-fb6a6783774a",
+          "981d5143-60cd-4987-9b47-dec24c10de42"
+        ],
+        "spl_set_id": [
+          "aaced7a8-c3d7-4d66-8c07-aa407b8b3f35",
+          "39fd32f2-6bb7-4a65-d298-e48d26bc80c7"
+        ],
+        "package_ndc": [
+          "0409-6102-35",
+          "0409-6102-25",
+          "0409-6102-36",
+          "0409-6102-26",
+          "0409-6102-37",
+          "0409-6102-27",
+          "0409-6102-19",
+          "0409-6102-02",
+          "0409-6102-18",
+          "0409-6102-04",
+          "0409-6102-20",
+          "0409-6102-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 100 mg/ 10mL (10 mg/1 mL) (NDC 0409-6102-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "16729-500-08",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "866-941-7875",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; NDC is non-exempt",
+      "openfda": {
+        "application_number": [
+          "ANDA070017"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare, Inc."
+        ],
+        "product_ndc": [
+          "16729-500",
+          "16729-501",
+          "16729-502"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "1cfab300-d796-6a68-e063-6394a90a73f9"
+        ],
+        "spl_set_id": [
+          "f6f64972-714c-4ee9-8a5e-9ffcab41a73b"
+        ],
+        "package_ndc": [
+          "16729-500-30",
+          "16729-500-08",
+          "16729-501-64",
+          "16729-501-43",
+          "16729-502-03",
+          "16729-502-43"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 16729-500-08)",
+      "company_name": "Accord Healthcare Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "55150-323-25",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212174"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-323",
+          "55150-322",
+          "55150-324"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9bb2ffa4-0891-4197-a970-90b178bbfad9"
+        ],
+        "spl_set_id": [
+          "421aa6d5-623b-4dc2-abd5-bb9e7765bf37"
+        ],
+        "package_ndc": [
+          "55150-322-01",
+          "55150-322-25",
+          "55150-323-01",
+          "55150-323-25",
+          "55150-324-01",
+          "55150-324-25"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 40 mg/4 mL (NDC 55150-323-25)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "23155-473-42",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "855-228-9470",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: late September 2026; Manufacturing delay",
+      "openfda": {
+        "application_number": [
+          "ANDA203428"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-473"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "c14acada-333e-43bb-b1cf-81d569e3e918"
+        ],
+        "spl_set_id": [
+          "1b9117d5-0dd9-4577-a1fd-bb0aaf7e68ec"
+        ],
+        "package_ndc": [
+          "23155-473-31",
+          "23155-473-41",
+          "23155-473-32",
+          "23155-473-42",
+          "23155-473-43",
+          "23155-473-33",
+          "23155-473-44",
+          "23155-473-45"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 23155-473-42)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "25021-311-02",
+      "generic_name": "Furosemide Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Furosemide%20Injection&st=d",
+      "contact_info": "866-625-1618",
+      "availability": "Unavailable",
+      "related_info": "Distributed by Sagent Pharmaceuticals: 1-866-625-1618, Discontinued product",
+      "openfda": {
+        "application_number": [
+          "ANDA213902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "222ce48f-2856-4be2-b16f-6fca38c0dceb"
+        ],
+        "spl_set_id": [
+          "d63c1277-dd7e-4d21-9e80-68143f55e2dc"
+        ],
+        "package_ndc": [
+          "25021-311-02",
+          "25021-311-04",
+          "25021-311-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 25021-311-02)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "63323-280-10",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-280"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9804efac-5457-417a-8de7-a688467759c0",
+          "64b3fb5f-3516-4e39-b74e-e0e402ed9c4d"
+        ],
+        "spl_set_id": [
+          "3747bbcd-783d-4baa-bb5b-b6827bf390e3",
+          "c794c95a-654e-48fe-9596-201fc122ff75"
+        ],
+        "package_ndc": [
+          "63323-280-41",
+          "63323-280-16",
+          "63323-280-43",
+          "63323-280-26",
+          "63323-280-45",
+          "63323-280-36",
+          "63323-280-01",
+          "63323-280-02",
+          "63323-280-03",
+          "63323-280-04",
+          "63323-280-05",
+          "63323-280-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 63323-280-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/07/2020",
+      "package_ndc": "63323-280-04",
+      "generic_name": "Furosemide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018902"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-280"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "1719286",
+          "1719290",
+          "1719291"
+        ],
+        "spl_id": [
+          "9804efac-5457-417a-8de7-a688467759c0",
+          "64b3fb5f-3516-4e39-b74e-e0e402ed9c4d"
+        ],
+        "spl_set_id": [
+          "3747bbcd-783d-4baa-bb5b-b6827bf390e3",
+          "c794c95a-654e-48fe-9596-201fc122ff75"
+        ],
+        "package_ndc": [
+          "63323-280-41",
+          "63323-280-16",
+          "63323-280-43",
+          "63323-280-26",
+          "63323-280-45",
+          "63323-280-36",
+          "63323-280-01",
+          "63323-280-02",
+          "63323-280-03",
+          "63323-280-04",
+          "63323-280-05",
+          "63323-280-10"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 63323-280-04)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    }
+  ]
+}

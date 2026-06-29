@@ -1,0 +1,1647 @@
+{
+  "drug_name": "Rocuronium Bromide Injection",
+  "clinical_class": "Anesthesia",
+  "therapeutic_category": [
+    "Anesthesia"
+  ],
+  "record_count": 26,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "ROCURONIUM BROMIDE"
+  ],
+  "marketed_products": [
+    "ROCURONIUM BROMIDE [Baxter Healthcare]",
+    "ROCURONIUM BROMIDE [Eugia US LLC]",
+    "ROCURONIUM BROMIDE [Hikma Pharmaceuticals USA, Inc.]",
+    "ROCURONIUM BROMIDE [Hospira, Inc., a Pfizer Company]",
+    "ROCURONIUM BROMIDE [Meitheal Pharmaceuticals, Inc.]",
+    "ROCURONIUM BROMIDE [Mylan Institutional, a Viatris Company]",
+    "ROCURONIUM BROMIDE [Sagent Pharmaceuticals]",
+    "ROCURONIUM BROMIDE [Sandoz Inc.]",
+    "ROCURONIUM BROMIDE [XGen Pharmaceuticals DJB, Inc.]",
+    "ROCURONIUM [Fresenius Kabi USA, LLC]",
+    "ROCURONIUM [Piramal Critical Care Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0409-7037-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA205656"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-7037",
+          "0409-3189"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "c96726ef-f1fa-4ebb-ba33-3479c3902a8e"
+        ],
+        "spl_set_id": [
+          "c96726ef-f1fa-4ebb-ba33-3479c3902a8e"
+        ],
+        "package_ndc": [
+          "0409-3189-05",
+          "0409-3189-10",
+          "0409-7037-01",
+          "0409-7037-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (10 mg/mL) (NDC 0409-7037-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "66794-228-41",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-414-1901",
+      "availability": "Limited Availability",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA210437"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM"
+        ],
+        "manufacturer_name": [
+          "Piramal Critical Care Inc"
+        ],
+        "product_ndc": [
+          "66794-228",
+          "66794-229"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "3f9e12e4-d3c5-fba6-e063-6294a90a7fd6"
+        ],
+        "spl_set_id": [
+          "98255b70-51f9-8d16-e053-2995a90a8f97"
+        ],
+        "package_ndc": [
+          "66794-229-02",
+          "66794-229-41",
+          "66794-228-02",
+          "66794-228-41"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (NDC 66794-228-41)",
+      "company_name": "Piramal Critical Care Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "55150-225-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA206206"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-225",
+          "55150-226"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "1bb59a7e-d219-466c-abae-8a0680af9b8c"
+        ],
+        "spl_set_id": [
+          "116385ea-69fc-4f44-b463-6210291032df"
+        ],
+        "package_ndc": [
+          "55150-225-05",
+          "55150-226-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (NDC 55150-225-05)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "67457-228-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA079199"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-228"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "b65fbcab-781e-4706-a60b-a8eb4aeae0c1"
+        ],
+        "spl_set_id": [
+          "f58803b0-f173-4997-b2f8-0f415b94dacf"
+        ],
+        "package_ndc": [
+          "67457-228-00",
+          "67457-228-05",
+          "67457-228-99",
+          "67457-228-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 67457-228-10)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0409-5160-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA205656"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-5160",
+          "0409-1403"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "f01f9986-43f9-40e8-9506-11bfe78f9242"
+        ],
+        "spl_set_id": [
+          "f01f9986-43f9-40e8-9506-11bfe78f9242"
+        ],
+        "package_ndc": [
+          "0409-1403-05",
+          "0409-1403-10",
+          "0409-5160-01",
+          "0409-5160-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (10 mg/mL) (NDC 0409-5160-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0781-3220-92",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-525-8747",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA079195"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-3220"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "eaf32464-7950-434a-e053-2a95a90aa2dc"
+        ],
+        "spl_set_id": [
+          "cb28d869-6510-4402-9462-f6bb25fa0fa8"
+        ],
+        "package_ndc": [
+          "0781-3220-70",
+          "0781-3220-92",
+          "0781-3220-75",
+          "0781-3220-95"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 0781-3220-92)",
+      "company_name": "Sandoz Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "65219-444-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA217472"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-444",
+          "65219-442",
+          "65219-695",
+          "65219-697"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "2720024",
+          "2720026"
+        ],
+        "spl_id": [
+          "31c4c874-3d24-4c86-a301-ee9faf0b5c00"
+        ],
+        "spl_set_id": [
+          "9a622308-7bda-4ca0-9de5-d6b3b4be3384"
+        ],
+        "package_ndc": [
+          "65219-442-02",
+          "65219-442-05",
+          "65219-444-04",
+          "65219-444-10",
+          "65219-695-01",
+          "65219-695-05",
+          "65219-697-01",
+          "65219-697-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 65219-444-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0409-1403-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA205656"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1403",
+          "0409-5160"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "f01f9986-43f9-40e8-9506-11bfe78f9242"
+        ],
+        "spl_set_id": [
+          "f01f9986-43f9-40e8-9506-11bfe78f9242"
+        ],
+        "package_ndc": [
+          "0409-1403-05",
+          "0409-1403-10",
+          "0409-5160-01",
+          "0409-5160-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (10 mg/mL) (NDC 0409-1403-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "55150-226-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA206206"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-226",
+          "55150-225"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "1bb59a7e-d219-466c-abae-8a0680af9b8c"
+        ],
+        "spl_set_id": [
+          "116385ea-69fc-4f44-b463-6210291032df"
+        ],
+        "package_ndc": [
+          "55150-225-05",
+          "55150-226-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (NDC 55150-226-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "71288-700-06",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA213453"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-700",
+          "71288-718"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "aad39c88-2e2c-49a6-aa13-de852483661f",
+          "37295b13-65a4-40fa-8d6c-53aeb45e2939"
+        ],
+        "spl_set_id": [
+          "b23aa80e-2af2-4a66-92ed-b1c8863be704",
+          "b9abaf64-760d-43e0-8669-a9ca70feab11"
+        ],
+        "package_ndc": [
+          "71288-700-91",
+          "71288-700-92",
+          "71288-718-91",
+          "71288-718-92",
+          "71288-700-05",
+          "71288-700-06",
+          "71288-718-10",
+          "71288-718-11"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 71288-700-06)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "66794-229-41",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-414-1901",
+      "availability": "Limited Availability",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA210437"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM"
+        ],
+        "manufacturer_name": [
+          "Piramal Critical Care Inc"
+        ],
+        "product_ndc": [
+          "66794-229",
+          "66794-228"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "3f9e12e4-d3c5-fba6-e063-6294a90a7fd6"
+        ],
+        "spl_set_id": [
+          "98255b70-51f9-8d16-e053-2995a90a8f97"
+        ],
+        "package_ndc": [
+          "66794-229-02",
+          "66794-229-41",
+          "66794-228-02",
+          "66794-228-41"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (NDC 66794-229-41)",
+      "company_name": "Piramal Critical Care Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "67457-228-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA079199"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-228"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "b65fbcab-781e-4706-a60b-a8eb4aeae0c1"
+        ],
+        "spl_set_id": [
+          "f58803b0-f173-4997-b2f8-0f415b94dacf"
+        ],
+        "package_ndc": [
+          "67457-228-00",
+          "67457-228-05",
+          "67457-228-99",
+          "67457-228-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 67457-228-05)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "25021-687-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: June 2026",
+      "openfda": {
+        "application_number": [
+          "ANDA205656"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-687"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "1d066c67-eac2-494a-ad10-ba7e9c60b0e9"
+        ],
+        "spl_set_id": [
+          "01825411-be08-4402-b101-cb546291c972"
+        ],
+        "package_ndc": [
+          "25021-687-05",
+          "25021-687-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 25021-687-05)",
+      "company_name": "Sagent Pharmaceuticals",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "71288-718-11",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA213453"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-718",
+          "71288-700"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "aad39c88-2e2c-49a6-aa13-de852483661f",
+          "37295b13-65a4-40fa-8d6c-53aeb45e2939"
+        ],
+        "spl_set_id": [
+          "b23aa80e-2af2-4a66-92ed-b1c8863be704",
+          "b9abaf64-760d-43e0-8669-a9ca70feab11"
+        ],
+        "package_ndc": [
+          "71288-700-91",
+          "71288-700-92",
+          "71288-718-91",
+          "71288-718-92",
+          "71288-700-05",
+          "71288-700-06",
+          "71288-718-10",
+          "71288-718-11"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 71288-718-11)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "63323-426-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA078651"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-426"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "d6e2ff8d-838d-4c27-8e73-230548b09d63",
+          "3f4d5e11-2c14-4406-8954-04dba2fc65ff"
+        ],
+        "spl_set_id": [
+          "f1933332-1ae0-4dc1-be4c-694849e6c9f9",
+          "fb9524b2-c353-4747-8954-7ca2529eabb2"
+        ],
+        "package_ndc": [
+          "63323-426-02",
+          "63323-426-05",
+          "63323-426-01",
+          "63323-426-10",
+          "63323-426-12",
+          "63323-426-15"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 63323-426-05)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0781-3220-95",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-525-8747",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA079195"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-3220"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "eaf32464-7950-434a-e053-2a95a90aa2dc"
+        ],
+        "spl_set_id": [
+          "cb28d869-6510-4402-9462-f6bb25fa0fa8"
+        ],
+        "package_ndc": [
+          "0781-3220-70",
+          "0781-3220-92",
+          "0781-3220-75",
+          "0781-3220-95"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 0781-3220-95)",
+      "company_name": "Sandoz Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0143-9250-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots will be available.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA204679"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9250",
+          "0143-9251"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "51fc5473-b651-4c85-83ff-7edc65a6cef2"
+        ],
+        "spl_set_id": [
+          "d3a172a5-01ab-47d8-92ac-a8539b1d4dc4"
+        ],
+        "package_ndc": [
+          "0143-9250-01",
+          "0143-9250-10",
+          "0143-9251-01",
+          "0143-9251-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 0143-9250-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "43066-013-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA091115"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "43066-013",
+          "43066-007"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "9e0317de-2d78-4fd8-8926-4c7b476f3ed4"
+        ],
+        "spl_set_id": [
+          "31e15c3f-aefa-4379-b684-7707744fe40d"
+        ],
+        "package_ndc": [
+          "43066-007-10",
+          "43066-013-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (NDC 43066-013-10)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "39822-4200-2",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "866-390-4411",
+      "availability": "Available",
+      "related_info": "Tamarang is the application holder and X-Gen is the distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA091115"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "XGen Pharmaceuticals DJB, Inc."
+        ],
+        "product_ndc": [
+          "39822-4200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "eedcfb07-4e23-3152-e053-2995a90a6e6a"
+        ],
+        "spl_set_id": [
+          "b73f192c-2912-4ec3-9b4f-05a58d9b35ba"
+        ],
+        "package_ndc": [
+          "39822-4200-1",
+          "39822-4200-2",
+          "39822-4200-5",
+          "39822-4200-6"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (NDC 39822-4200-2)",
+      "company_name": "XGen Pharmaceuticals DJB, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0143-9251-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots will be available.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA204679"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9251",
+          "0143-9250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "51fc5473-b651-4c85-83ff-7edc65a6cef2"
+        ],
+        "spl_set_id": [
+          "d3a172a5-01ab-47d8-92ac-a8539b1d4dc4"
+        ],
+        "package_ndc": [
+          "0143-9250-01",
+          "0143-9250-10",
+          "0143-9251-01",
+          "0143-9251-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 0143-9251-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "63323-426-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA078651"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-426"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "d6e2ff8d-838d-4c27-8e73-230548b09d63",
+          "3f4d5e11-2c14-4406-8954-04dba2fc65ff"
+        ],
+        "spl_set_id": [
+          "f1933332-1ae0-4dc1-be4c-694849e6c9f9",
+          "fb9524b2-c353-4747-8954-7ca2529eabb2"
+        ],
+        "package_ndc": [
+          "63323-426-02",
+          "63323-426-05",
+          "63323-426-01",
+          "63323-426-10",
+          "63323-426-12",
+          "63323-426-15"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 63323-426-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "65219-442-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA217472"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-442",
+          "65219-444",
+          "65219-695",
+          "65219-697"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "2720024",
+          "2720026"
+        ],
+        "spl_id": [
+          "31c4c874-3d24-4c86-a301-ee9faf0b5c00"
+        ],
+        "spl_set_id": [
+          "9a622308-7bda-4ca0-9de5-d6b3b4be3384"
+        ],
+        "package_ndc": [
+          "65219-442-02",
+          "65219-442-05",
+          "65219-444-04",
+          "65219-444-10",
+          "65219-695-01",
+          "65219-695-05",
+          "65219-697-01",
+          "65219-697-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 65219-442-05)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "0409-3189-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA205656"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3189",
+          "0409-7037"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "c96726ef-f1fa-4ebb-ba33-3479c3902a8e"
+        ],
+        "spl_set_id": [
+          "c96726ef-f1fa-4ebb-ba33-3479c3902a8e"
+        ],
+        "package_ndc": [
+          "0409-3189-05",
+          "0409-3189-10",
+          "0409-7037-01",
+          "0409-7037-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (10 mg/mL) (NDC 0409-3189-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "43066-007-10",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA091115"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "43066-007",
+          "43066-013"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "9e0317de-2d78-4fd8-8926-4c7b476f3ed4"
+        ],
+        "spl_set_id": [
+          "31e15c3f-aefa-4379-b684-7707744fe40d"
+        ],
+        "package_ndc": [
+          "43066-007-10",
+          "43066-013-10"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 50 mg/5 mL (NDC 43066-007-10)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "39822-4200-6",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "866-390-4411",
+      "availability": "Available",
+      "related_info": "Tamarang is the application holder and X-Gen is the distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA091115"
+        ],
+        "brand_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "XGen Pharmaceuticals DJB, Inc."
+        ],
+        "product_ndc": [
+          "39822-4200"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "eedcfb07-4e23-3152-e053-2995a90a6e6a"
+        ],
+        "spl_set_id": [
+          "b73f192c-2912-4ec3-9b4f-05a58d9b35ba"
+        ],
+        "package_ndc": [
+          "39822-4200-1",
+          "39822-4200-2",
+          "39822-4200-5",
+          "39822-4200-6"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 100 mg/10 mL (NDC 39822-4200-6)",
+      "company_name": "XGen Pharmaceuticals DJB, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/15/2023",
+      "package_ndc": "65219-065-05",
+      "generic_name": "Rocuronium Bromide Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA078651"
+        ],
+        "brand_name": [
+          "ROCURONIUM"
+        ],
+        "generic_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-065"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ROCURONIUM BROMIDE"
+        ],
+        "rxcui": [
+          "1234995"
+        ],
+        "spl_id": [
+          "68f8f5e7-46a8-47f9-a622-6339df1a3d1b"
+        ],
+        "spl_set_id": [
+          "209a654d-f92d-4242-bfef-2dcc90a30d3f"
+        ],
+        "package_ndc": [
+          "65219-065-02",
+          "65219-065-05"
+        ],
+        "unii": [
+          "I65MW4OFHZ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Rocuronium Bromide, Injection, 10 mg/1 mL (NDC 65219-065-05)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    }
+  ]
+}

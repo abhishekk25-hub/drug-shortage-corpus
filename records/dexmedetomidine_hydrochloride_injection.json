@@ -1,0 +1,3820 @@
+{
+  "drug_name": "Dexmedetomidine Hydrochloride Injection",
+  "clinical_class": "Anesthesia",
+  "therapeutic_category": [
+    "Anesthesia"
+  ],
+  "record_count": 57,
+  "distinct_statuses": [
+    "Current",
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "DEXMEDETOMIDINE HYDROCHLORIDE"
+  ],
+  "marketed_products": [
+    "DEXMEDETOMIDINE HCL [Hikma Pharmaceuticals USA, Inc.]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE [Baxter Healthcare]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE [Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Amneal Pharmaceuticals]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Azurity Pharmaceuticals, Inc]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Baxter Healthcare]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Eugia US LLC]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Fresenius Kabi USA, LLC]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Gland Pharma Limited]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Mylan Institutional, a Viatris Company]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Par Health, USA LLC]",
+    "DEXMEDETOMIDINE HYDROCHLORIDE [Slayback Pharma]",
+    "DEXMEDETOMIDINE IN DEXTROSE [HQ Specialty Pharma]",
+    "DEXMEDETOMIDINE [Accord Healthcare Inc.]",
+    "DEXMEDETOMIDINE [Eugia US LLC]",
+    "DEXMEDETOMIDINE [Gland Pharma Limited]",
+    "DEXMEDETOMIDINE [HQ Specialty Pharma]",
+    "DEXMEDETOMIDINE [Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)]",
+    "DEXMEDETOMIDINE [Meitheal Pharmaceuticals, Inc.]",
+    "DEXMEDETOMIDINE [Mylan Institutional, a Viatris Company]",
+    "PRECEDEX [Pfizer Inc.]",
+    "[Accord Healthcare Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1660-20",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-1596",
+          "0409-7838",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 80 mcg/20 mL (4 mcg/mL) (NDC 0409-1660-20)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0338-9555-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA208532"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "0338-9555",
+          "0338-9557"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "594e9faa-bc32-42e0-9c0a-8fa9460b1e24"
+        ],
+        "spl_set_id": [
+          "8ccb45a7-8290-469c-9644-a4dca967d88f"
+        ],
+        "package_ndc": [
+          "0338-9555-24",
+          "0338-9557-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 ug/50 mL (NDC 0338-9555-24)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "44567-600-04",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "WG Critical Care 888-493-0861",
+      "availability": "Available",
+      "related_info": "Marketed by WG Critical Care",
+      "openfda": {
+        "application_number": [
+          "NDA206628"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "WG Critical Care, LLC"
+        ],
+        "product_ndc": [
+          "44567-600",
+          "44567-601",
+          "44567-602",
+          "44567-603"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909",
+          "1788947"
+        ],
+        "spl_id": [
+          "42a0bb50-be84-4c46-abfd-fd44c6f10087"
+        ],
+        "spl_set_id": [
+          "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d"
+        ],
+        "package_ndc": [
+          "44567-600-04",
+          "44567-601-04",
+          "44567-602-24",
+          "44567-603-24"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 44567-600-04)",
+      "company_name": "HQ Specialty Pharma",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "67457-924-50",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA212571"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-924",
+          "67457-925"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "1867a363-5312-4751-a861-a6ea956f57e5"
+        ],
+        "spl_set_id": [
+          "f140de5a-f13d-46b4-a742-049c63e474f5"
+        ],
+        "package_ndc": [
+          "67457-924-00",
+          "67457-924-50",
+          "67457-925-00",
+          "67457-925-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 ug/50 mL (NDC 67457-924-50)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "72572-127-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "877-495-6856",
+      "availability": "Available",
+      "related_info": "Distributed by Civica",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "CIVICA, INC."
+        ],
+        "product_ndc": [
+          "72572-127",
+          "72572-128"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "8906e391-411f-456b-8263-17e0e05bbb35"
+        ],
+        "spl_set_id": [
+          "1faf1ac8-ff9b-4ed9-b562-06dab971173a"
+        ],
+        "package_ndc": [
+          "72572-127-01",
+          "72572-127-10",
+          "72572-128-01",
+          "72572-128-08"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 mcg/50 mL (4 ug/1 mL) (NDC 72572-127-10)",
+      "company_name": "Azurity Pharmaceuticals, Inc",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "70121-1388-1",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "877-835-5472",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA207551"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "70121-1388",
+          "70121-1389"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "795f643f-855c-4ba4-9bad-a96334c1a2fb"
+        ],
+        "spl_set_id": [
+          "eb1ba463-ab42-4f49-9ebe-3ad5af108326"
+        ],
+        "package_ndc": [
+          "70121-1388-1",
+          "70121-1388-8",
+          "70121-1389-1",
+          "70121-1389-7"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 mcg/mL, 50 mL (NDC 70121-1388-1)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "67457-925-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA212571"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-925",
+          "67457-924"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "1867a363-5312-4751-a861-a6ea956f57e5"
+        ],
+        "spl_set_id": [
+          "f140de5a-f13d-46b4-a742-049c63e474f5"
+        ],
+        "package_ndc": [
+          "67457-924-00",
+          "67457-924-50",
+          "67457-925-00",
+          "67457-925-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 ug/100 mL (NDC 67457-925-10)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0781-3493-95",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "See Related Information section below for customer service information",
+      "availability": "Available",
+      "related_info": "Marketed by Sandoz Inc.; Customer service: 800-525-8747",
+      "openfda": {
+        "application_number": [
+          "ANDA209065"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc."
+        ],
+        "product_ndc": [
+          "0781-3493",
+          "0781-3494",
+          "0781-3495"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "fdf227d9-008e-60f8-e053-6294a90af5c4"
+        ],
+        "spl_set_id": [
+          "809e8f77-390f-4cc8-8c8a-4f67a249c9df"
+        ],
+        "package_ndc": [
+          "0781-3493-95",
+          "0781-3494-95",
+          "0781-3495-95"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 80 mcg/20 mL (NDC 0781-3493-95)",
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "70121-1389-7",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "866-525-7270",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA207551"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "70121-1389",
+          "70121-1388"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "795f643f-855c-4ba4-9bad-a96334c1a2fb"
+        ],
+        "spl_set_id": [
+          "eb1ba463-ab42-4f49-9ebe-3ad5af108326"
+        ],
+        "package_ndc": [
+          "70121-1388-1",
+          "70121-1388-8",
+          "70121-1389-1",
+          "70121-1389-7"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 70121-1389-7)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "72572-128-08",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "877-495-6856",
+      "availability": "Available",
+      "related_info": "Distributed by Civica",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "CIVICA, INC."
+        ],
+        "product_ndc": [
+          "72572-128",
+          "72572-127"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "8906e391-411f-456b-8263-17e0e05bbb35"
+        ],
+        "spl_set_id": [
+          "1faf1ac8-ff9b-4ed9-b562-06dab971173a"
+        ],
+        "package_ndc": [
+          "72572-127-01",
+          "72572-127-10",
+          "72572-128-01",
+          "72572-128-08"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 mcg/100 mL (4 ug/1 mL) (NDC 72572-128-08)",
+      "company_name": "Azurity Pharmaceuticals, Inc",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "70121-1389-1",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "866-525-7270",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA207551"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "70121-1389",
+          "70121-1388"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "795f643f-855c-4ba4-9bad-a96334c1a2fb"
+        ],
+        "spl_set_id": [
+          "eb1ba463-ab42-4f49-9ebe-3ad5af108326"
+        ],
+        "package_ndc": [
+          "70121-1388-1",
+          "70121-1388-8",
+          "70121-1389-1",
+          "70121-1389-7"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 mcg/mL, 100 mL (NDC 70121-1389-1)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1434-01",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1434",
+          "0409-1660",
+          "0409-1638",
+          "0409-1596",
+          "0409-7838",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 1000 mcg/250 mL Single Dose Glass Bottle (NDC 0409-1434-01)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "06/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "06/05/2026",
+      "package_ndc": "71225-126-06",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-461-7449",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Slayback Pharma LLC"
+        ],
+        "product_ndc": [
+          "71225-126"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "027725dc-e468-446c-b702-ab0f8a9e3be5"
+        ],
+        "spl_set_id": [
+          "e5d28ed8-e427-4850-81aa-98702d3b6a5d"
+        ],
+        "package_ndc": [
+          "71225-126-02",
+          "71225-126-05",
+          "71225-126-03",
+          "71225-126-06",
+          "71225-126-01",
+          "71225-126-04"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 71225-126-06)",
+      "company_name": "Slayback Pharma",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "04/21/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/21/2026",
+      "package_ndc": "16729-239-93",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "866-941-7875, option 2",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA204023"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare Inc."
+        ],
+        "product_ndc": [
+          "16729-239"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "2de0daf8-b7a3-1dca-e063-6394a90a4d0a"
+        ],
+        "spl_set_id": [
+          "2b9881f0-4a66-660f-e054-00144ff88e88"
+        ],
+        "package_ndc": [
+          "16729-239-30",
+          "16729-239-93"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "04/21/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 16729-239-93)",
+      "company_name": "Accord Healthcare Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1454-20",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1454",
+          "0409-3301",
+          "0409-1174",
+          "0409-2815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "e1705533-5a85-441f-a95b-3cb88c47e482"
+        ],
+        "spl_set_id": [
+          "4419162d-81d4-49bd-96de-1729440bdb74"
+        ],
+        "package_ndc": [
+          "0409-1454-01",
+          "0409-1454-20",
+          "0409-3301-01",
+          "0409-3301-10",
+          "0409-1174-01",
+          "0409-1174-10",
+          "0409-2815-01"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 200 mcg/50 mL (4 mcg/mL) (NDC 0409-1454-20)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "43066-555-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA208532"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "43066-555",
+          "43066-557"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "d0910ea1-c3e1-44f8-b8b5-1f39ffd43290"
+        ],
+        "spl_set_id": [
+          "aea9a3ad-c244-42be-9cd3-5df83fe2b522"
+        ],
+        "package_ndc": [
+          "43066-555-24",
+          "43066-557-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 ug/50 mL (NDC 43066-555-24)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "52536-125-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "877-495-6856",
+      "availability": "Available",
+      "related_info": "Distributed by Wilshire Pharmaceuticals, Inc.",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Wilshire Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "52536-125",
+          "52536-126"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "f550d2ba-49ac-4a3b-95db-692b468af479"
+        ],
+        "spl_set_id": [
+          "f550d2ba-49ac-4a3b-95db-692b468af479"
+        ],
+        "package_ndc": [
+          "52536-125-01",
+          "52536-125-10",
+          "52536-126-01",
+          "52536-126-08"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 mcg/50 mL (4 ug/1 mL) (NDC 52536-125-10)",
+      "company_name": "Azurity Pharmaceuticals, Inc",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "83634-600-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "See Related Information section below for customer service information",
+      "availability": "Available",
+      "related_info": "Distributed by Avenacy; Contact information: 877-283-6229",
+      "openfda": {
+        "application_number": [
+          "ANDA209065"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Avenacy Inc."
+        ],
+        "product_ndc": [
+          "83634-600"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "3e30e931-4d42-465c-9e4b-cd3137ba5fe2"
+        ],
+        "spl_set_id": [
+          "eee6145b-d83f-4596-92d3-733934d8a3a4"
+        ],
+        "package_ndc": [
+          "83634-600-41",
+          "83634-600-02"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "04/06/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 mcg/2 mL (NDC 83634-600-02)",
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "55150-297-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210321"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-297",
+          "55150-209",
+          "55150-296"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "b08abc07-bacd-453d-b6c3-cb6fa9eff79b"
+        ],
+        "spl_set_id": [
+          "8c162541-986b-4b30-866c-b2631ba2c975"
+        ],
+        "package_ndc": [
+          "55150-209-02",
+          "55150-296-10",
+          "55150-297-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 55150-297-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-0155-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-0155",
+          "0409-4596"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910"
+        ],
+        "spl_id": [
+          "b62d8928-1ce3-488e-a89f-d7085c5510a7"
+        ],
+        "spl_set_id": [
+          "92b7ddaa-e45a-4b64-a802-bb5df8771dd6"
+        ],
+        "package_ndc": [
+          "0409-4596-01",
+          "0409-4596-20",
+          "0409-0155-01",
+          "0409-0155-02"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 400 mcg/100 mL (4 mcg/mL) (NDC 0409-0155-02)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "55150-296-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210321"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-296",
+          "55150-209",
+          "55150-297"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "b08abc07-bacd-453d-b6c3-cb6fa9eff79b"
+        ],
+        "spl_set_id": [
+          "8c162541-986b-4b30-866c-b2631ba2c975"
+        ],
+        "package_ndc": [
+          "55150-209-02",
+          "55150-296-10",
+          "55150-297-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 55150-296-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "55150-209-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA205867"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-209",
+          "55150-296",
+          "55150-297"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "b08abc07-bacd-453d-b6c3-cb6fa9eff79b"
+        ],
+        "spl_set_id": [
+          "8c162541-986b-4b30-866c-b2631ba2c975"
+        ],
+        "package_ndc": [
+          "55150-209-02",
+          "55150-296-10",
+          "55150-297-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 55150-209-02)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "43066-557-12",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA208532"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "43066-557",
+          "43066-555"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "d0910ea1-c3e1-44f8-b8b5-1f39ffd43290"
+        ],
+        "spl_set_id": [
+          "aea9a3ad-c244-42be-9cd3-5df83fe2b522"
+        ],
+        "package_ndc": [
+          "43066-555-24",
+          "43066-557-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 ug/100 mL (NDC 43066-557-12)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-4596-20",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4596",
+          "0409-0155"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910"
+        ],
+        "spl_id": [
+          "b62d8928-1ce3-488e-a89f-d7085c5510a7"
+        ],
+        "spl_set_id": [
+          "92b7ddaa-e45a-4b64-a802-bb5df8771dd6"
+        ],
+        "package_ndc": [
+          "0409-4596-01",
+          "0409-4596-20",
+          "0409-0155-01",
+          "0409-0155-02"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 200 mcg/50 mL (4 mcg/mL) (NDC 0409-4596-20)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "70121-1388-8",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "866-525-7270",
+      "availability": "Available",
+      "related_info": "Inventory available 4 to 5 month as per current demand. Next supply: week of 06/29/2026",
+      "openfda": {
+        "application_number": [
+          "ANDA207551"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "70121-1388",
+          "70121-1389"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "795f643f-855c-4ba4-9bad-a96334c1a2fb"
+        ],
+        "spl_set_id": [
+          "eb1ba463-ab42-4f49-9ebe-3ad5af108326"
+        ],
+        "package_ndc": [
+          "70121-1388-1",
+          "70121-1388-8",
+          "70121-1389-1",
+          "70121-1389-7"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 70121-1388-8)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1174-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1174",
+          "0409-1454",
+          "0409-3301",
+          "0409-2815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "e1705533-5a85-441f-a95b-3cb88c47e482"
+        ],
+        "spl_set_id": [
+          "4419162d-81d4-49bd-96de-1729440bdb74"
+        ],
+        "package_ndc": [
+          "0409-1454-01",
+          "0409-1454-20",
+          "0409-3301-01",
+          "0409-3301-10",
+          "0409-1174-01",
+          "0409-1174-10",
+          "0409-2815-01"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 400 mcg/100 mL (4 mcg/mL) (NDC 0409-1174-10)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0781-3494-95",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "See Related Information section below for customer service information",
+      "availability": "Available",
+      "related_info": "Marketed by Sandoz Inc.; Customer service: 800-525-8747",
+      "openfda": {
+        "application_number": [
+          "ANDA209065"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc."
+        ],
+        "product_ndc": [
+          "0781-3494",
+          "0781-3493",
+          "0781-3495"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "fdf227d9-008e-60f8-e053-6294a90af5c4"
+        ],
+        "spl_set_id": [
+          "809e8f77-390f-4cc8-8c8a-4f67a249c9df"
+        ],
+        "package_ndc": [
+          "0781-3493-95",
+          "0781-3494-95",
+          "0781-3495-95"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 mcg/50 mL (NDC 0781-3494-95)",
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "66794-230-42",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "855-273-0154",
+      "availability": "Available",
+      "related_info": "Marketed by Piramal Critical Care Inc.: 800-414-1901",
+      "openfda": {
+        "application_number": [
+          "ANDA202126"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Piramal Critical Care Inc"
+        ],
+        "product_ndc": [
+          "66794-230"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "3f76a806-297b-184b-e063-6394a90a7404"
+        ],
+        "spl_set_id": [
+          "b93a71ed-0f9e-1ff9-e053-2995a90a789d"
+        ],
+        "package_ndc": [
+          "66794-230-02",
+          "66794-230-42"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 200 ug/2 mL (NDC 66794-230-42)",
+      "company_name": "Gland Pharma Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "43598-975-58",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "Distributed by DRL",
+      "availability": "Available",
+      "related_info": "Distributed by DRL",
+      "openfda": {
+        "application_number": [
+          "ANDA209307"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Dr.Reddy's Laboratories Inc"
+        ],
+        "product_ndc": [
+          "43598-975",
+          "43598-976"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "5785a11f-7784-4ae0-8029-f50b782eaf4a"
+        ],
+        "spl_set_id": [
+          "d174c19d-56f1-4ef4-087c-23c26db8e40b"
+        ],
+        "package_ndc": [
+          "43598-976-11",
+          "43598-976-58",
+          "43598-975-11",
+          "43598-975-58"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 43598-975-58)",
+      "company_name": "Gland Pharma Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1660-50",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-1596",
+          "0409-7838",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 200 mcg/50 mL (4 mcg/mL) (NDC 0409-1660-50)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0143-9532-25",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be available in the September 2026 timeframe.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA205046"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HCL"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HCL"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9532"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "8cb1c4c8-48b4-471f-b443-5f03896a3fb7"
+        ],
+        "spl_set_id": [
+          "de6f01a2-9f2d-4c68-9c02-06643704acb1"
+        ],
+        "package_ndc": [
+          "0143-9532-01",
+          "0143-9532-25"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 0143-9532-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1596-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1596",
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-7838",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 400 mcg/100 mL (4 mcg/mL) (NDC 0409-1596-10)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "16729-432-93",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "866-941-7875, option 2",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 16729-432-93)",
+      "company_name": "Accord Healthcare Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-7853-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-7853",
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-1596",
+          "0409-7838",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 400 mcg/100 mL (NDC 0409-7853-24)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "67457-251-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202881"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-251"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "afa561b9-9d6c-47b3-87e6-8d049597a0ed"
+        ],
+        "spl_set_id": [
+          "ebdfe2e8-30ca-4f18-935a-41bcbbce4937"
+        ],
+        "package_ndc": [
+          "67457-251-00",
+          "67457-251-02"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 67457-251-02)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "44567-601-04",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "WG Critical Care 888-493-0861",
+      "availability": "Available",
+      "related_info": "Marketed by WG Critical Care",
+      "openfda": {
+        "application_number": [
+          "NDA206628"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "WG Critical Care, LLC"
+        ],
+        "product_ndc": [
+          "44567-601",
+          "44567-600",
+          "44567-602",
+          "44567-603"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909",
+          "1788947"
+        ],
+        "spl_id": [
+          "42a0bb50-be84-4c46-abfd-fd44c6f10087"
+        ],
+        "spl_set_id": [
+          "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d"
+        ],
+        "package_ndc": [
+          "44567-600-04",
+          "44567-601-04",
+          "44567-602-24",
+          "44567-603-24"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 44567-601-04)",
+      "company_name": "HQ Specialty Pharma",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "44567-602-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "WG Critical Care 888-493-0861",
+      "availability": "Available",
+      "related_info": "Marketed by WG Critical Care",
+      "openfda": {
+        "application_number": [
+          "NDA206628"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE IN DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "WG Critical Care, LLC"
+        ],
+        "product_ndc": [
+          "44567-602",
+          "44567-600",
+          "44567-601",
+          "44567-603"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909",
+          "1788947"
+        ],
+        "spl_id": [
+          "42a0bb50-be84-4c46-abfd-fd44c6f10087"
+        ],
+        "spl_set_id": [
+          "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d"
+        ],
+        "package_ndc": [
+          "44567-600-04",
+          "44567-601-04",
+          "44567-602-24",
+          "44567-603-24"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 44567-602-24)",
+      "company_name": "HQ Specialty Pharma",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0781-3495-95",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "See Related Information section below for customer service information",
+      "availability": "Available",
+      "related_info": "Marketed by Sandoz Inc.; Customer service: 800-525-8747",
+      "openfda": {
+        "application_number": [
+          "ANDA209065"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc."
+        ],
+        "product_ndc": [
+          "0781-3495",
+          "0781-3493",
+          "0781-3494"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "fdf227d9-008e-60f8-e053-6294a90af5c4"
+        ],
+        "spl_set_id": [
+          "809e8f77-390f-4cc8-8c8a-4f67a249c9df"
+        ],
+        "package_ndc": [
+          "0781-3493-95",
+          "0781-3494-95",
+          "0781-3495-95"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 mcg/100 mL (NDC 0781-3495-95)",
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-7875-12",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-7875",
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-1596",
+          "0409-7838",
+          "0409-7853"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 1000 mcg/250 mL (NDC 0409-7875-12)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-1638-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1638",
+          "0409-1660",
+          "0409-1434",
+          "0409-1596",
+          "0409-7838",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 200 mcg/2 mL (100 mcg/mL) (NDC 0409-1638-02)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "42023-187-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-828-9393",
+      "availability": "Unavailable",
+      "related_info": "Please check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA208266"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "42023-187",
+          "42023-146",
+          "42023-186"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "54174211-6684-4fb9-a605-be12b94e2948"
+        ],
+        "spl_set_id": [
+          "1ee59985-4c1d-48f7-b8f9-5584c2d55e08"
+        ],
+        "package_ndc": [
+          "42023-146-25",
+          "42023-186-20",
+          "42023-187-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 42023-187-10)",
+      "company_name": "Par Health, USA LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2021",
+      "package_ndc": "71288-505-03",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA204843"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "71288-505"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "74e25a75-2d63-4f39-b6d0-a73392bd1040"
+        ],
+        "spl_set_id": [
+          "8fa36783-b94d-4084-8c41-40ee64192074"
+        ],
+        "package_ndc": [
+          "71288-505-02",
+          "71288-505-03"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 71288-505-03)",
+      "company_name": "Meitheal Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "16729-239-93",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dexmedetomidine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "866-941-7875, option 2",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA204023"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare Inc."
+        ],
+        "product_ndc": [
+          "16729-239"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "2de0daf8-b7a3-1dca-e063-6394a90a4d0a"
+        ],
+        "spl_set_id": [
+          "2b9881f0-4a66-660f-e054-00144ff88e88"
+        ],
+        "package_ndc": [
+          "16729-239-30",
+          "16729-239-93"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/22/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 16729-239-93)",
+      "company_name": "Accord Healthcare Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "63323-421-02",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA201072"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-421"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710"
+        ],
+        "spl_id": [
+          "56e0af34-aeb5-4b37-8c61-2e90b2c8ca6c"
+        ],
+        "spl_set_id": [
+          "c1b8eb58-596b-481d-beb6-ba9d2237abf4"
+        ],
+        "package_ndc": [
+          "63323-421-01",
+          "63323-421-02"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 63323-421-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "44567-603-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "WG Critical Care 888-493-0861",
+      "availability": "Available",
+      "related_info": "Marketed by WG Critical Care",
+      "openfda": {
+        "application_number": [
+          "NDA206628"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE IN DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE"
+        ],
+        "manufacturer_name": [
+          "WG Critical Care, LLC"
+        ],
+        "product_ndc": [
+          "44567-603",
+          "44567-600",
+          "44567-601",
+          "44567-602"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909",
+          "1788947"
+        ],
+        "spl_id": [
+          "42a0bb50-be84-4c46-abfd-fd44c6f10087"
+        ],
+        "spl_set_id": [
+          "0d2710f2-ee47-4114-ab5c-8dca74cdcb8d"
+        ],
+        "package_ndc": [
+          "44567-600-04",
+          "44567-601-04",
+          "44567-602-24",
+          "44567-603-24"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 44567-603-24)",
+      "company_name": "HQ Specialty Pharma",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-7838-24",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-7838",
+          "0409-1660",
+          "0409-1638",
+          "0409-1434",
+          "0409-1596",
+          "0409-7853",
+          "0409-7875"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "284397",
+          "309710",
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "3c5274fd-6597-4b88-babc-92e4e16c6329"
+        ],
+        "spl_set_id": [
+          "548a88c0-afda-427e-75ac-5af0cfa2224c"
+        ],
+        "package_ndc": [
+          "0409-1660-55",
+          "0409-1660-50",
+          "0409-1660-35",
+          "0409-1660-10",
+          "0409-1660-22",
+          "0409-1660-20",
+          "0409-1638-32",
+          "0409-1638-02",
+          "0409-1434-01",
+          "0409-1596-01",
+          "0409-1596-10",
+          "0409-7838-01",
+          "0409-7838-24",
+          "0409-7853-01",
+          "0409-7853-24",
+          "0409-7875-01",
+          "0409-7875-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 200 mcg/50 mL (NDC 0409-7838-24)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "42023-146-25",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-828-9393",
+      "availability": "Available",
+      "related_info": "Please check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203972"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "42023-146",
+          "42023-186",
+          "42023-187"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "54174211-6684-4fb9-a605-be12b94e2948"
+        ],
+        "spl_set_id": [
+          "1ee59985-4c1d-48f7-b8f9-5584c2d55e08"
+        ],
+        "package_ndc": [
+          "42023-146-25",
+          "42023-186-20",
+          "42023-187-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 42023-146-25)",
+      "company_name": "Par Health, USA LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "43598-976-58",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "Distributed by DRL",
+      "availability": "Available",
+      "related_info": "Distributed by DRL",
+      "openfda": {
+        "application_number": [
+          "ANDA209307"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Dr.Reddy's Laboratories Inc"
+        ],
+        "product_ndc": [
+          "43598-976",
+          "43598-975"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "5785a11f-7784-4ae0-8029-f50b782eaf4a"
+        ],
+        "spl_set_id": [
+          "d174c19d-56f1-4ef4-087c-23c26db8e40b"
+        ],
+        "package_ndc": [
+          "43598-976-11",
+          "43598-976-58",
+          "43598-975-11",
+          "43598-975-58"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 43598-976-58)",
+      "company_name": "Gland Pharma Limited",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "06/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "06/05/2026",
+      "package_ndc": "71225-126-05",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-461-7449",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Slayback Pharma LLC"
+        ],
+        "product_ndc": [
+          "71225-126"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "027725dc-e468-446c-b702-ab0f8a9e3be5"
+        ],
+        "spl_set_id": [
+          "e5d28ed8-e427-4850-81aa-98702d3b6a5d"
+        ],
+        "package_ndc": [
+          "71225-126-02",
+          "71225-126-05",
+          "71225-126-03",
+          "71225-126-06",
+          "71225-126-01",
+          "71225-126-04"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 71225-126-05)",
+      "company_name": "Slayback Pharma",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "63323-671-50",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA208129"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-671"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "27411591-44a1-44c4-89c3-dd8c2687f0e2"
+        ],
+        "spl_set_id": [
+          "4d5d2294-89a0-4b6f-aa00-d39a0393b6a8"
+        ],
+        "package_ndc": [
+          "63323-671-02",
+          "63323-671-20",
+          "63323-671-05",
+          "63323-671-50",
+          "63323-671-01",
+          "63323-671-00"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 63323-671-50)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "52536-126-08",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "877-495-6856",
+      "availability": "Available",
+      "related_info": "Distributed by Wilshire Pharmaceuticals, Inc.",
+      "openfda": {
+        "application_number": [
+          "ANDA212791"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Wilshire Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "52536-126",
+          "52536-125"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "f550d2ba-49ac-4a3b-95db-692b468af479"
+        ],
+        "spl_set_id": [
+          "f550d2ba-49ac-4a3b-95db-692b468af479"
+        ],
+        "package_ndc": [
+          "52536-125-01",
+          "52536-125-10",
+          "52536-126-01",
+          "52536-126-08"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 mcg/100 mL (4 ug/1 mL) (NDC 52536-126-08)",
+      "company_name": "Azurity Pharmaceuticals, Inc",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-2815-01",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-2815",
+          "0409-1454",
+          "0409-3301",
+          "0409-1174"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "e1705533-5a85-441f-a95b-3cb88c47e482"
+        ],
+        "spl_set_id": [
+          "4419162d-81d4-49bd-96de-1729440bdb74"
+        ],
+        "package_ndc": [
+          "0409-1454-01",
+          "0409-1454-20",
+          "0409-3301-01",
+          "0409-3301-10",
+          "0409-1174-01",
+          "0409-1174-10",
+          "0409-2815-01"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 1000 mcg/250 mL Glass Bottle NovaPlus (NDC 0409-2815-01)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "63323-671-20",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Expected recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA208129"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-671"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "27411591-44a1-44c4-89c3-dd8c2687f0e2"
+        ],
+        "spl_set_id": [
+          "4d5d2294-89a0-4b6f-aa00-d39a0393b6a8"
+        ],
+        "package_ndc": [
+          "63323-671-02",
+          "63323-671-20",
+          "63323-671-05",
+          "63323-671-50",
+          "63323-671-01",
+          "63323-671-00"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 63323-671-20)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0338-9557-12",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA208532"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "0338-9557",
+          "0338-9555"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "594e9faa-bc32-42e0-9c0a-8fa9460b1e24"
+        ],
+        "spl_set_id": [
+          "8ccb45a7-8290-469c-9644-a4dca967d88f"
+        ],
+        "package_ndc": [
+          "0338-9555-24",
+          "0338-9557-12"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 400 ug/100 mL (NDC 0338-9557-12)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "0409-3301-10",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021038"
+        ],
+        "brand_name": [
+          "PRECEDEX"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3301",
+          "0409-1454",
+          "0409-1174",
+          "0409-2815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718902",
+          "1718906",
+          "1718907",
+          "1718909",
+          "1718910",
+          "2396891",
+          "2396892"
+        ],
+        "spl_id": [
+          "e1705533-5a85-441f-a95b-3cb88c47e482"
+        ],
+        "spl_set_id": [
+          "4419162d-81d4-49bd-96de-1729440bdb74"
+        ],
+        "package_ndc": [
+          "0409-1454-01",
+          "0409-1454-20",
+          "0409-3301-01",
+          "0409-3301-10",
+          "0409-1174-01",
+          "0409-1174-10",
+          "0409-2815-01"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Precedex, Injection, 80 mcg/20 mL (4 mcg/mL) (NDC 0409-3301-10)",
+      "company_name": "Pfizer Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "42023-186-20",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "800-828-9393",
+      "availability": "Unavailable",
+      "related_info": "Please check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA208266"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "42023-186",
+          "42023-146",
+          "42023-187"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "309710",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "54174211-6684-4fb9-a605-be12b94e2948"
+        ],
+        "spl_set_id": [
+          "1ee59985-4c1d-48f7-b8f9-5584c2d55e08"
+        ],
+        "package_ndc": [
+          "42023-146-25",
+          "42023-186-20",
+          "42023-187-10"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 42023-186-20)",
+      "company_name": "Par Health, USA LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "04/10/2020",
+      "package_ndc": "63323-671-00",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Expected recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA208129"
+        ],
+        "brand_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-671"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXMEDETOMIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1718900",
+          "1718906",
+          "1718909"
+        ],
+        "spl_id": [
+          "27411591-44a1-44c4-89c3-dd8c2687f0e2"
+        ],
+        "spl_set_id": [
+          "4d5d2294-89a0-4b6f-aa00-d39a0393b6a8"
+        ],
+        "package_ndc": [
+          "63323-671-02",
+          "63323-671-20",
+          "63323-671-05",
+          "63323-671-50",
+          "63323-671-01",
+          "63323-671-00"
+        ],
+        "unii": [
+          "1018WH7F9I"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dexmedetomidine Hydrochloride, Injection, 4 ug/1 mL (NDC 63323-671-00)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    }
+  ]
+}

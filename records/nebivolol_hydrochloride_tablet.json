@@ -1,0 +1,291 @@
+{
+  "drug_name": "Nebivolol Hydrochloride Tablet",
+  "clinical_class": "Cardiovascular",
+  "therapeutic_category": [
+    "Cardiovascular"
+  ],
+  "record_count": 16,
+  "distinct_statuses": [
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [],
+  "marketed_products": [
+    "[Torrent Pharmaceuticals Limited]"
+  ],
+  "openfda_records": [
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-356-30",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 20 mg (NDC 13668-356-30)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-354-05",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 5 mg (NDC 13668-354-05)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-354-90",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 5 mg (NDC 13668-354-90)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-356-90",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 20 mg (NDC 13668-356-90)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-355-01",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 10 mg (NDC 13668-355-01)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-353-90",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 2.5 mg (NDC 13668-353-90)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-353-01",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 2.5 mg (NDC 13668-353-01)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-353-05",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 2.5 mg (NDC 13668-353-05)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-353-30",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 2.5 mg (NDC 13668-353-30)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-356-01",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 20 mg (NDC 13668-356-01)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-354-01",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 5 mg (NDC 13668-354-01)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-355-30",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 10 mg (NDC 13668-355-30)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-355-05",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 10 mg (NDC 13668-355-05)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-354-30",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 5 mg (NDC 13668-354-30)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-355-90",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 10 mg (NDC 13668-355-90)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/25/2026",
+      "package_ndc": "13668-356-05",
+      "generic_name": "Nebivolol Hydrochloride Tablet",
+      "contact_info": "908-280-3333",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "03/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Nebivolol Hydrochloride, Tablet, 20 mg (NDC 13668-356-05)",
+      "company_name": "Torrent Pharmaceuticals Limited",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

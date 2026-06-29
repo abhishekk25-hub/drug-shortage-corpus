@@ -1,0 +1,783 @@
+{
+  "drug_name": "Sterile Water Injection",
+  "clinical_class": "Other",
+  "therapeutic_category": [
+    "Other"
+  ],
+  "record_count": 12,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "WATER"
+  ],
+  "marketed_products": [
+    "BACTERIOSTATIC WATER [Hospira, Inc., a Pfizer Company]",
+    "STERILE WATER [Fresenius Kabi USA, LLC]",
+    "STERILE WATER [Hikma Pharmaceuticals USA, Inc.]",
+    "STERILE WATER [Hospira, Inc., a Pfizer Company]",
+    "STERILE WATER [Medefil, Inc.]",
+    "STERILE WATER [Nephron Pharmaceuticals Corporation]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0409-4887-50",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018801"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4887"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "055437a7-5be5-414a-a97a-946e2730fe12"
+        ],
+        "spl_set_id": [
+          "2b9ea23a-f9e9-48a8-25b7-519e3bbd6828"
+        ],
+        "package_ndc": [
+          "0409-4887-25",
+          "0409-4887-99",
+          "0409-4887-31",
+          "0409-4887-05",
+          "0409-4887-17",
+          "0409-4887-10",
+          "0409-4887-32",
+          "0409-4887-34",
+          "0409-4887-23",
+          "0409-4887-20",
+          "0409-4887-24",
+          "0409-4887-50"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0409-4887-50)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0409-4887-20",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018801"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4887"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "055437a7-5be5-414a-a97a-946e2730fe12"
+        ],
+        "spl_set_id": [
+          "2b9ea23a-f9e9-48a8-25b7-519e3bbd6828"
+        ],
+        "package_ndc": [
+          "0409-4887-25",
+          "0409-4887-99",
+          "0409-4887-31",
+          "0409-4887-05",
+          "0409-4887-17",
+          "0409-4887-10",
+          "0409-4887-32",
+          "0409-4887-34",
+          "0409-4887-23",
+          "0409-4887-20",
+          "0409-4887-24",
+          "0409-4887-50"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0409-4887-20)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0487-6105-01",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "800-443-4313",
+      "availability": "Unavailable",
+      "related_info": "Product can be manufactured as requested",
+      "openfda": {
+        "application_number": [
+          "ANDA211222"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "STERILE WATER"
+        ],
+        "manufacturer_name": [
+          "Nephron Pharmaceuticals Corporation"
+        ],
+        "product_ndc": [
+          "0487-6105"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "39ada97d-53b0-5144-e063-6294a90a91ba"
+        ],
+        "spl_set_id": [
+          "bc04a883-babc-87a6-e053-2995a90a3dfd"
+        ],
+        "package_ndc": [
+          "0487-6105-01"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "05/15/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0487-6105-01)",
+      "company_name": "Nephron Pharmaceuticals Corporation",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0409-4887-99",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018801"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4887"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "055437a7-5be5-414a-a97a-946e2730fe12"
+        ],
+        "spl_set_id": [
+          "2b9ea23a-f9e9-48a8-25b7-519e3bbd6828"
+        ],
+        "package_ndc": [
+          "0409-4887-25",
+          "0409-4887-99",
+          "0409-4887-31",
+          "0409-4887-05",
+          "0409-4887-17",
+          "0409-4887-10",
+          "0409-4887-32",
+          "0409-4887-34",
+          "0409-4887-23",
+          "0409-4887-20",
+          "0409-4887-24",
+          "0409-4887-50"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0409-4887-99)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0641-6147-10",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots will be scheduled for manufacturing. Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA206369"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "081540ac-58cf-437f-ba1b-86d5264ec3dc"
+        ],
+        "spl_set_id": [
+          "78ef7ad3-451d-43d0-a9b6-5cf0aadca003"
+        ],
+        "package_ndc": [
+          "0641-6147-01",
+          "0641-6147-10",
+          "0641-6147-25"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0641-6147-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/03/2021",
+      "package_ndc": "0409-3977-03",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: June 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA018802"
+        ],
+        "brand_name": [
+          "BACTERIOSTATIC WATER"
+        ],
+        "generic_name": [
+          "BACTERIOSTATIC WATER"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3977",
+          "0409-1093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "e421caa9-6011-4cdf-a16c-6fe96d8b958a"
+        ],
+        "spl_set_id": [
+          "87d6e9dc-fe3b-4593-ac9a-d7493d1959c7"
+        ],
+        "package_ndc": [
+          "0409-3977-01",
+          "0409-3977-03",
+          "0409-1093-14",
+          "0409-1093-04"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bacteriostatic Water For Injection In Plastic Container, Injection, 1 mL/1 mL (NDC 0409-3977-03)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "63323-185-20",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA088400"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-185"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "42c6c812-706a-425b-b8cb-931006e40484"
+        ],
+        "spl_set_id": [
+          "e71c6c83-d518-496c-b2ab-efd5987e4783"
+        ],
+        "package_ndc": [
+          "63323-185-07",
+          "63323-185-10",
+          "63323-185-09",
+          "63323-185-50",
+          "63323-185-08",
+          "63323-185-20",
+          "63323-185-04",
+          "63323-185-05"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water For Injection In Plastic Container, Injection, 1 mL/1 mL (NDC 63323-185-20)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "63323-185-50",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA088400"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-185"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "42c6c812-706a-425b-b8cb-931006e40484"
+        ],
+        "spl_set_id": [
+          "e71c6c83-d518-496c-b2ab-efd5987e4783"
+        ],
+        "package_ndc": [
+          "63323-185-07",
+          "63323-185-10",
+          "63323-185-09",
+          "63323-185-50",
+          "63323-185-08",
+          "63323-185-20",
+          "63323-185-04",
+          "63323-185-05"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water For Injection In Plastic Container, Injection, 1 mL/1 mL (NDC 63323-185-50)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "64253-020-30",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "630-682-4600",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA211188"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "STERILE WATER FOR INJECTION"
+        ],
+        "manufacturer_name": [
+          "Medefil, Inc."
+        ],
+        "product_ndc": [
+          "64253-020"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "2b39b41d-419a-dab8-e063-6394a90a319a"
+        ],
+        "spl_set_id": [
+          "99e99a50-82d5-aff6-e053-2a95a90a8c56"
+        ],
+        "package_ndc": [
+          "64253-020-21",
+          "64253-020-23",
+          "64253-020-30",
+          "64253-020-35",
+          "64253-020-52",
+          "64253-020-25",
+          "64253-020-91"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 10 mL/10 mL (NDC 64253-020-30)",
+      "company_name": "Medefil, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "63323-185-10",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA088400"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-185"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "42c6c812-706a-425b-b8cb-931006e40484"
+        ],
+        "spl_set_id": [
+          "e71c6c83-d518-496c-b2ab-efd5987e4783"
+        ],
+        "package_ndc": [
+          "63323-185-07",
+          "63323-185-10",
+          "63323-185-09",
+          "63323-185-50",
+          "63323-185-08",
+          "63323-185-20",
+          "63323-185-04",
+          "63323-185-05"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water For Injection In Plastic Container, Injection, 1 mL/1 mL (NDC 63323-185-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "63323-178-76",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA209689"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-178"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "d40f0ff2-4abf-4030-b4e1-2b85ad7448a0"
+        ],
+        "spl_set_id": [
+          "b45e9f1d-9c48-4b46-8541-d846b89540df"
+        ],
+        "package_ndc": [
+          "63323-178-76"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1000 mL/1000 mL (NDC 63323-178-76)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/23/2021",
+      "package_ndc": "0409-4887-10",
+      "generic_name": "Sterile Water Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018801"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-4887"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "055437a7-5be5-414a-a97a-946e2730fe12"
+        ],
+        "spl_set_id": [
+          "2b9ea23a-f9e9-48a8-25b7-519e3bbd6828"
+        ],
+        "package_ndc": [
+          "0409-4887-25",
+          "0409-4887-99",
+          "0409-4887-31",
+          "0409-4887-05",
+          "0409-4887-17",
+          "0409-4887-10",
+          "0409-4887-32",
+          "0409-4887-34",
+          "0409-4887-23",
+          "0409-4887-20",
+          "0409-4887-24",
+          "0409-4887-50"
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Other"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sterile Water, Injection, 1 mL/1 mL (NDC 0409-4887-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    }
+  ]
+}

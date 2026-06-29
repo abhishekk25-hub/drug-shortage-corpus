@@ -1,0 +1,4341 @@
+{
+  "drug_name": "Bupivacaine Hydrochloride Injection",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction",
+    "Anesthesia"
+  ],
+  "record_count": 50,
+  "distinct_statuses": [
+    "Current",
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "BUPIVACAINE HYDROCHLORIDE"
+  ],
+  "marketed_products": [
+    "BUPIVACAINE HYDROCHLORIDE [Eugia US LLC]",
+    "BUPIVACAINE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
+    "BUPIVACAINE HYDROCHLORIDE [Huons Co., Ltd]",
+    "BUPIVACAINE HYDROCHLORIDE [Kindos Pharmaceuticals Co. Ltd.]",
+    "BUPIVACAINE HYDROCHLORIDE [Somerset Therapeutics, LLC]",
+    "BUPIVACAINE SPINAL [Hospira, Inc., a Pfizer Company]",
+    "MARCAINE SPINAL [Hospira, Inc., a Pfizer Company]",
+    "MARCAINE [Hospira, Inc., a Pfizer Company]",
+    "SENSORCAINE MPF [Fresenius Kabi USA, LLC]",
+    "SENSORCAINE [Fresenius Kabi USA, LLC]",
+    "[Hospira, Inc., a Pfizer Company]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-167-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-170",
+          "55150-171",
+          "55150-172",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-167-10)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1160-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070590"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1160",
+          "0409-1159",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1160-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1582-29",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1582",
+          "0409-1559",
+          "0409-1560",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1749",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine, Injection, Marcaine 225 mg/30 mL (7.5 mg/mL) (NDC 0409-1582-29)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "presentation": "Marcaine, Injection, Marcaine 75 mg/30 mL (2.5 mg/mL) (NDC 0409-1559-30)",
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1559-30",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "status": "Current",
+      "dosage_form": "Injection"
+    },
+    {
+      "discontinued_date": "05/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/05/2026",
+      "package_ndc": "71288-725-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-725",
+          "71288-721",
+          "71288-722",
+          "71288-724",
+          "71288-727",
+          "71288-728"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 71288-725-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1162-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070584"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1162",
+          "0409-1159",
+          "0409-1160",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 50 mg/10 mL (5 mg/mL) (NDC 0409-1162-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1582-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1582",
+          "0409-1559",
+          "0409-1560",
+          "0409-1587",
+          "0409-1610",
+          "0409-1746",
+          "0409-1749",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine, Injection, Marcaine 75 mg/10 mL (7.5 mg/mL) (NDC 0409-1582-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-168-30",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-168",
+          "55150-167",
+          "55150-169",
+          "55150-170",
+          "55150-171",
+          "55150-172",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-168-30)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-472-17",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070554"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-472",
+          "63323-463",
+          "63323-461",
+          "63323-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810",
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620"
+        ],
+        "spl_id": [
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 7.5 mg/1 mL (NDC 63323-472-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "71288-726-52",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-824-8426",
+      "availability": "Limited Availability",
+      "related_info": "Meitheal Pharmaceuticals is distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA216039"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-726",
+          "71288-723"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "0949c302-51ce-4fc9-8b99-1df94e693718"
+        ],
+        "spl_set_id": [
+          "fe340f98-a0f3-446e-b281-47fd91c1e537"
+        ],
+        "package_ndc": [
+          "71288-723-52",
+          "71288-726-52"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 71288-726-52)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-472-37",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070554"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-472",
+          "63323-463",
+          "63323-461",
+          "63323-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012413",
+          "1012417",
+          "1724786",
+          "1724787",
+          "1724809",
+          "1724810",
+          "1867594",
+          "1867596",
+          "1867618",
+          "1867620"
+        ],
+        "spl_id": [
+          "cc1f6507-eb3e-4398-a1d3-0c56a2099e6b"
+        ],
+        "spl_set_id": [
+          "bc61a9a6-0a4e-48a9-b908-e5e66b9f23eb"
+        ],
+        "package_ndc": [
+          "63323-472-03",
+          "63323-472-17",
+          "63323-472-01",
+          "63323-472-37",
+          "63323-463-01",
+          "63323-463-57",
+          "63323-461-01",
+          "63323-461-57",
+          "63323-468-02",
+          "63323-468-37",
+          "63323-468-01",
+          "63323-468-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 7.5 mg/1 mL (NDC 63323-472-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "71288-722-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-824-8426",
+      "availability": "Limited Availability",
+      "related_info": "Meitheal Pharmaceuticals is distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-722",
+          "71288-721",
+          "71288-724",
+          "71288-725",
+          "71288-727",
+          "71288-728"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 71288-722-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-466-17",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070553",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-466",
+          "63323-464",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL",
+          "INFILTRATION"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL (NDC 63323-466-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-250-50",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207183"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-250",
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-170",
+          "55150-171",
+          "55150-172",
+          "55150-249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-250-50)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-464-37",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070552",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-464",
+          "63323-466",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL (NDC 63323-464-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1587-50",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA016964"
+        ],
+        "brand_name": [
+          "MARCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1587",
+          "0409-1559",
+          "0409-1560",
+          "0409-1582",
+          "0409-1610",
+          "0409-1746",
+          "0409-1749",
+          "0409-1752",
+          "0409-1755",
+          "0409-2510",
+          "0409-7535",
+          "0409-1250",
+          "0409-5010",
+          "0409-1530",
+          "0409-0525",
+          "0409-7510",
+          "0409-2253"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012381",
+          "1012384",
+          "1012388",
+          "1012396",
+          "1012400",
+          "1012404",
+          "1012406",
+          "1672917",
+          "1672919",
+          "1673242",
+          "1673243",
+          "1724786",
+          "1724787",
+          "1724794",
+          "1724796",
+          "1724880",
+          "1724884",
+          "1725044",
+          "1725046",
+          "1725078",
+          "1725079",
+          "1725082",
+          "1725083",
+          "1867594",
+          "1867596",
+          "1867612",
+          "1867614"
+        ],
+        "spl_id": [
+          "7040888c-2cde-4408-af99-d249985f8444"
+        ],
+        "spl_set_id": [
+          "67578b56-7540-487e-1fba-481255620e78"
+        ],
+        "package_ndc": [
+          "0409-1559-18",
+          "0409-1559-10",
+          "0409-1559-19",
+          "0409-1559-30",
+          "0409-1560-18",
+          "0409-1560-10",
+          "0409-1560-19",
+          "0409-1560-29",
+          "0409-1582-18",
+          "0409-1582-10",
+          "0409-1582-19",
+          "0409-1582-29",
+          "0409-1587-50",
+          "0409-1610-50",
+          "0409-1746-70",
+          "0409-1746-10",
+          "0409-1746-71",
+          "0409-1746-30",
+          "0409-1749-70",
+          "0409-1749-10",
+          "0409-1749-71",
+          "0409-1749-29",
+          "0409-1752-50",
+          "0409-1755-50",
+          "0409-2510-01",
+          "0409-2510-25",
+          "0409-7535-01",
+          "0409-7535-25",
+          "0409-1250-01",
+          "0409-1250-25",
+          "0409-5010-01",
+          "0409-5010-25",
+          "0409-1530-01",
+          "0409-1530-25",
+          "0409-0525-01",
+          "0409-0525-25",
+          "0409-7510-01",
+          "0409-7510-25",
+          "0409-2253-01",
+          "0409-2253-25"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine, Injection, Marcaine 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1587-50)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "05/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/05/2026",
+      "package_ndc": "71288-728-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-728",
+          "71288-721",
+          "71288-722",
+          "71288-724",
+          "71288-725",
+          "71288-727"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 71288-728-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-3613-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: June 2026",
+      "openfda": {
+        "application_number": [
+          "ANDA071810"
+        ],
+        "brand_name": [
+          "BUPIVACAINE SPINAL"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE IN DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3613"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBARACHNOID"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724784"
+        ],
+        "spl_id": [
+          "7a09a90d-26da-42bd-bb54-2d2102eb8c1c"
+        ],
+        "spl_set_id": [
+          "7a8d2539-4422-4312-0298-207ef1a2948e"
+        ],
+        "package_ndc": [
+          "0409-3613-11",
+          "0409-3613-01"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, Bupivacaine Spinal 15 mg/2 mL (7.5 mg/mL in 8.25% dextrose) (NDC 0409-3613-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1163-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070597"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1163",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 250 mg/50 mL (5 mg/mL) (NDC 0409-1163-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "05/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/05/2026",
+      "package_ndc": "71288-726-52",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA216039"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-726",
+          "71288-723"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "0949c302-51ce-4fc9-8b99-1df94e693718"
+        ],
+        "spl_set_id": [
+          "fe340f98-a0f3-446e-b281-47fd91c1e537"
+        ],
+        "package_ndc": [
+          "71288-723-52",
+          "71288-726-52"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 71288-726-52)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-467-57",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-467",
+          "63323-465",
+          "63323-460",
+          "63323-464",
+          "63323-466",
+          "63323-462"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177"
+        ],
+        "spl_id": [
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL (NDC 63323-467-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "presentation": "Marcaine, Injection, Marcaine 50 mg/10 mL (5 mg/mL) (NDC 0409-1560-10)",
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1560-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "status": "Current",
+      "dosage_form": "Injection"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-170-30",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-170",
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-171",
+          "55150-172",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-170-30)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "70069-752-25",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "732-554-1037",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA217792"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Somerset Therapeutics, LLC"
+        ],
+        "product_ndc": [
+          "70069-752",
+          "70069-753"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "2b24af95-6f20-4945-bf8c-742f1d6f2721"
+        ],
+        "spl_set_id": [
+          "bcaab86f-20f0-4482-8d73-e29b36dced58"
+        ],
+        "package_ndc": [
+          "70069-752-25",
+          "70069-752-10",
+          "70069-752-01",
+          "70069-753-25",
+          "70069-753-01",
+          "70069-753-10"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/08/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 70069-752-25)",
+      "company_name": "Somerset Therapeutics, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1165-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070585"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1165",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 0409-1165-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-464-17",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070552",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-464",
+          "63323-466",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL (NDC 63323-464-17)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-171-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-171",
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-170",
+          "55150-172",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 55150-171-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "70069-753-25",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "732-554-1037",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA217792"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Somerset Therapeutics, LLC"
+        ],
+        "product_ndc": [
+          "70069-753",
+          "70069-752"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "2b24af95-6f20-4945-bf8c-742f1d6f2721"
+        ],
+        "spl_set_id": [
+          "bcaab86f-20f0-4482-8d73-e29b36dced58"
+        ],
+        "package_ndc": [
+          "70069-752-25",
+          "70069-752-10",
+          "70069-752-01",
+          "70069-753-25",
+          "70069-753-01",
+          "70069-753-10"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/08/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 70069-753-25)",
+      "company_name": "Somerset Therapeutics, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1165-02",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070585"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1165",
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 225 mg/30 mL (7.5 mg/mL) (NDC 0409-1165-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-172-30",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-172",
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-170",
+          "55150-171",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 55150-172-30)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1761-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA018692"
+        ],
+        "brand_name": [
+          "MARCAINE SPINAL"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE IN DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1761"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBARACHNOID"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "spl_id": [
+          "ef77810e-d05c-4501-9512-10dbe0bc7f00"
+        ],
+        "spl_set_id": [
+          "9679cc05-2f8a-4e88-53b5-6e9122c8b8c0"
+        ],
+        "package_ndc": [
+          "0409-1761-19",
+          "0409-1761-02",
+          "0409-1761-18",
+          "0409-1761-62",
+          "0409-1761-05",
+          "0409-1761-10"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine, Injection, 0.75% 15 mg/2 mL (7.5 mg/mL) in Dextrose 8.25% (NDC 0409-1761-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "05/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/05/2026",
+      "package_ndc": "71288-723-52",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA216039"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-723",
+          "71288-726"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "0949c302-51ce-4fc9-8b99-1df94e693718"
+        ],
+        "spl_set_id": [
+          "fe340f98-a0f3-446e-b281-47fd91c1e537"
+        ],
+        "package_ndc": [
+          "71288-723-52",
+          "71288-726-52"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 71288-723-52)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1761-62",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018692"
+        ],
+        "brand_name": [
+          "MARCAINE SPINAL"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE IN DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1761"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBARACHNOID"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "spl_id": [
+          "ef77810e-d05c-4501-9512-10dbe0bc7f00"
+        ],
+        "spl_set_id": [
+          "9679cc05-2f8a-4e88-53b5-6e9122c8b8c0"
+        ],
+        "package_ndc": [
+          "0409-1761-19",
+          "0409-1761-02",
+          "0409-1761-18",
+          "0409-1761-62",
+          "0409-1761-05",
+          "0409-1761-10"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Marcaine, Injection, 0.75% 15 mg/2 mL (NDC 0409-1761-62)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-465-57",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-465",
+          "63323-467",
+          "63323-460",
+          "63323-464",
+          "63323-466",
+          "63323-462"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1724880",
+          "1724881",
+          "1724884",
+          "1724885",
+          "1725078",
+          "1725082",
+          "1725175",
+          "1725177"
+        ],
+        "spl_id": [
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL (NDC 63323-465-57)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1162-02",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070584"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1162",
+          "0409-1159",
+          "0409-1160",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 150 mg/30 mL (5 mg/mL) (NDC 0409-1162-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-169-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA203895"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-169",
+          "55150-167",
+          "55150-168",
+          "55150-170",
+          "55150-171",
+          "55150-172",
+          "55150-249",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-169-10)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "presentation": "Marcaine, Injection, Marcaine 25 mg/10 mL (2.5 mg/mL) (NDC 0409-1559-10)",
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1559-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "status": "Current",
+      "dosage_form": "Injection"
+    },
+    {
+      "discontinued_date": "05/05/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/05/2026",
+      "package_ndc": "71288-722-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-824-8426",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-722",
+          "71288-721",
+          "71288-724",
+          "71288-725",
+          "71288-727",
+          "71288-728"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 71288-722-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "presentation": "Marcaine, Injection, Marcaine 150 mg/30 mL (5 mg/mL) (NDC 0409-1560-29)",
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1560-29",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "status": "Current",
+      "dosage_form": "Injection"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1159-02",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070583"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1725078",
+          "1725082",
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "fb58e702-b0da-4fa9-91f2-4580b2305950",
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "bb44c7e1-d911-4788-908f-09b7b271969b",
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-09",
+          "0409-1159-10",
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 75 mg/30 mL (2.5 mg/mL) (NDC 0409-1159-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "71288-728-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-824-8426",
+      "availability": "Limited Availability",
+      "related_info": "Meitheal Pharmaceuticals is distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-728",
+          "71288-721",
+          "71288-722",
+          "71288-724",
+          "71288-725",
+          "71288-727"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "RETROBULBAR"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 71288-728-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1159-01",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070583"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1725078",
+          "1725082",
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "fb58e702-b0da-4fa9-91f2-4580b2305950",
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "bb44c7e1-d911-4788-908f-09b7b271969b",
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-09",
+          "0409-1159-10",
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 25 mg/10 mL (2.5 mg/mL) (NDC 0409-1159-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-466-31",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA070553",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-466",
+          "63323-464",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL",
+          "INFILTRATION"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL (NDC 63323-466-31)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "71288-725-32",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-824-8426",
+      "availability": "Limited Availability",
+      "related_info": "Meitheal Pharmaceuticals is distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA216040"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-725",
+          "71288-721",
+          "71288-722",
+          "71288-724",
+          "71288-727",
+          "71288-728"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "05aa974a-bfed-44d5-9dba-0427a76ff70b"
+        ],
+        "spl_set_id": [
+          "daec9ee4-b666-485e-a153-4b5e5acc48a1"
+        ],
+        "package_ndc": [
+          "71288-721-11",
+          "71288-722-32",
+          "71288-724-11",
+          "71288-725-32",
+          "71288-727-11",
+          "71288-728-32"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 71288-725-32)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "71288-723-52",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine%20Hydrochloride%20Injection&st=d",
+      "contact_info": "844-824-8426",
+      "availability": "Limited Availability",
+      "related_info": "Meitheal Pharmaceuticals is distributor/labeler",
+      "openfda": {
+        "application_number": [
+          "ANDA216039"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Meitheal Pharmaceuticals Inc"
+        ],
+        "product_ndc": [
+          "71288-723",
+          "71288-726"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404"
+        ],
+        "spl_id": [
+          "0949c302-51ce-4fc9-8b99-1df94e693718"
+        ],
+        "spl_set_id": [
+          "fe340f98-a0f3-446e-b281-47fd91c1e537"
+        ],
+        "package_ndc": [
+          "71288-723-52",
+          "71288-726-52"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 71288-723-52)",
+      "company_name": "Kindos Pharmaceuticals Co. Ltd.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-464-31",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA070552",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-464",
+          "63323-466",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 2.5 mg/1 mL (NDC 63323-464-31)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "0409-1159-10",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA070583"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1159",
+          "0409-1160",
+          "0409-1162",
+          "0409-1163",
+          "0409-1165",
+          "0409-9043",
+          "0409-9046",
+          "0409-9045",
+          "0409-9042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INFILTRATION",
+          "INTRACAUDAL",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1725078",
+          "1725082",
+          "1012377",
+          "1012384",
+          "1012396",
+          "1012404",
+          "1672917",
+          "1672919",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1867594",
+          "1867596"
+        ],
+        "spl_id": [
+          "fb58e702-b0da-4fa9-91f2-4580b2305950",
+          "6e442bfd-d3da-4913-8585-ce3485644364"
+        ],
+        "spl_set_id": [
+          "bb44c7e1-d911-4788-908f-09b7b271969b",
+          "02a845c3-4521-4926-e397-25ab536e7cf6"
+        ],
+        "package_ndc": [
+          "0409-1159-09",
+          "0409-1159-10",
+          "0409-1159-18",
+          "0409-1159-01",
+          "0409-1159-19",
+          "0409-1159-02",
+          "0409-1160-18",
+          "0409-1160-01",
+          "0409-1162-18",
+          "0409-1162-01",
+          "0409-1162-19",
+          "0409-1162-02",
+          "0409-1163-18",
+          "0409-1163-01",
+          "0409-1165-18",
+          "0409-1165-01",
+          "0409-1165-19",
+          "0409-1165-02",
+          "0409-9043-11",
+          "0409-9043-01",
+          "0409-9046-11",
+          "0409-9046-01",
+          "0409-9045-11",
+          "0409-9045-01",
+          "0409-9045-16",
+          "0409-9045-17",
+          "0409-9042-11",
+          "0409-9042-01",
+          "0409-9042-16",
+          "0409-9042-17"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 0.25%; 75 mg/30 mL (2.5 mg/mL) (NDC 0409-1159-10)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "55150-249-50",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA207183"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-249",
+          "55150-167",
+          "55150-168",
+          "55150-169",
+          "55150-170",
+          "55150-171",
+          "55150-172",
+          "55150-250"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INFILTRATION",
+          "PERINEURAL"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1012396",
+          "1012404",
+          "1724786",
+          "1724787",
+          "1724880",
+          "1724884",
+          "1725078",
+          "1725082"
+        ],
+        "spl_id": [
+          "39649703-e633-4a20-ba71-0c04dbf8ff2a"
+        ],
+        "spl_set_id": [
+          "ffecf450-1f01-4721-8e10-251385852612"
+        ],
+        "package_ndc": [
+          "55150-167-10",
+          "55150-168-30",
+          "55150-169-10",
+          "55150-170-30",
+          "55150-171-10",
+          "55150-172-30",
+          "55150-249-50",
+          "55150-250-50"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-249-50)",
+      "company_name": "Eugia US LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "63323-466-37",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA070553",
+          "NDA018304"
+        ],
+        "brand_name": [
+          "SENSORCAINE MPF"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-466",
+          "63323-464",
+          "63323-462",
+          "63323-465",
+          "63323-467",
+          "63323-460"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "EPIDURAL",
+          "INTRACAUDAL",
+          "PERINEURAL",
+          "INFILTRATION"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724880",
+          "1724881",
+          "1725078",
+          "1725175",
+          "1724884",
+          "1724885",
+          "1725082",
+          "1725177",
+          "1672917",
+          "1672919",
+          "1673296",
+          "1673298",
+          "1012391",
+          "1012396",
+          "1012404",
+          "1012421",
+          "1012455",
+          "1012457"
+        ],
+        "spl_id": [
+          "b41b5dbd-7aff-4d97-ac97-f4355393ee4e",
+          "d3ba9fb9-63c8-4597-bb0a-cd01d31a24b6",
+          "13a48007-3784-46f2-bd4d-da1004186b81",
+          "2b1a1f80-cb29-4ac1-9e72-20225ed45715"
+        ],
+        "spl_set_id": [
+          "e700eb7b-8b14-49c9-96b2-331f18776e45",
+          "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+          "dcf3c0ad-9eb8-4ee7-96df-d0db7ff23175",
+          "eb6d8fee-def4-4c96-9972-695e8cea8ea8"
+        ],
+        "package_ndc": [
+          "63323-464-01",
+          "63323-464-17",
+          "63323-466-03",
+          "63323-466-17",
+          "63323-464-08",
+          "63323-464-38",
+          "63323-466-08",
+          "63323-466-38",
+          "63323-462-03",
+          "63323-462-38",
+          "63323-464-09",
+          "63323-464-39",
+          "63323-466-09",
+          "63323-466-39",
+          "63323-465-01",
+          "63323-465-57",
+          "63323-467-01",
+          "63323-467-57",
+          "63323-460-01",
+          "63323-460-37",
+          "63323-464-02",
+          "63323-464-37",
+          "63323-464-03",
+          "63323-464-31",
+          "63323-466-01",
+          "63323-466-37",
+          "63323-466-02",
+          "63323-466-31",
+          "63323-462-04",
+          "63323-462-17",
+          "63323-462-01",
+          "63323-462-37",
+          "63323-462-02",
+          "63323-462-31"
+        ],
+        "unii": [
+          "7TQO7W3VT8",
+          "30Q7KI53AK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Sensorcaine, Injection, 5 mg/1 mL (NDC 63323-466-37)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/20/2018",
+      "package_ndc": "73293-0002-2",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "contact_info": "+82-2-854-4700 or via email intbiz@huons.com",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA212822"
+        ],
+        "brand_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Huons Co., Ltd."
+        ],
+        "product_ndc": [
+          "73293-0002"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBARACHNOID"
+        ],
+        "substance_name": [
+          "BUPIVACAINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1724784"
+        ],
+        "spl_id": [
+          "2e641a0d-4d42-e7cd-e063-6394a90a47d4"
+        ],
+        "spl_set_id": [
+          "2dc693df-3218-4a90-b3f7-21e80966a851"
+        ],
+        "package_ndc": [
+          "73293-0002-1",
+          "73293-0002-2"
+        ],
+        "unii": [
+          "7TQO7W3VT8"
+        ]
+      },
+      "update_date": "05/05/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 73293-0002-2)",
+      "company_name": "Huons Co., Ltd",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    }
+  ]
+}

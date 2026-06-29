@@ -1,0 +1,1295 @@
+{
+  "drug_name": "Quinapril Hydrochloride Tablet",
+  "clinical_class": "Cardiovascular",
+  "therapeutic_category": [
+    "Cardiovascular"
+  ],
+  "record_count": 24,
+  "distinct_statuses": [
+    "Current",
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "QUINAPRIL HYDROCHLORIDE"
+  ],
+  "marketed_products": [
+    "QUINAPRIL [Aurobindo Pharma USA]",
+    "QUINAPRIL [Chartwell Molecular Holdings LLC]",
+    "QUINAPRIL [Lupin Pharmaceuticals, Inc.]",
+    "QUINAPRIL [Solco Healthcare US, LLC]",
+    "[Lupin Pharmaceuticals, Inc.]",
+    "[Pfizer Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "62135-484-60",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "845-268-5000 x 510 or Chartwell Customer service at cs@chartwellpharma.com",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076803"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Chartwell RX, LLC"
+        ],
+        "product_ndc": [
+          "62135-484",
+          "62135-485",
+          "62135-486",
+          "62135-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "09cd5cb9-4fdf-f133-e063-6294a90af691"
+        ],
+        "spl_set_id": [
+          "dbc43dbd-94aa-40e2-a9ea-766110cc8687"
+        ],
+        "package_ndc": [
+          "62135-484-60",
+          "62135-485-90",
+          "62135-486-90",
+          "62135-487-90"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 5 mg (NDC 62135-484-60)",
+      "company_name": "Chartwell Molecular Holdings LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "43547-413-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-931-9829",
+      "availability": "Unavailable",
+      "related_info": "Not available. Long-term backorder for all NDCs. No estimated release date at this time.",
+      "openfda": {
+        "application_number": [
+          "ANDA205823"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Solco Healthcare US, LLC"
+        ],
+        "product_ndc": [
+          "43547-413",
+          "43547-410",
+          "43547-411",
+          "43547-412"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "b8f1731a-cbac-4f64-a8d4-320b80b335e1"
+        ],
+        "spl_set_id": [
+          "cd46691d-5593-4a9f-a937-999c6803e312"
+        ],
+        "package_ndc": [
+          "43547-410-09",
+          "43547-411-09",
+          "43547-412-09",
+          "43547-413-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "04/29/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 40 mg (NDC 43547-413-09)",
+      "company_name": "Solco Healthcare US, LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "65862-618-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-850-2876",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA202725"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Aurobindo Pharma Limited"
+        ],
+        "product_ndc": [
+          "65862-618",
+          "65862-617",
+          "65862-619",
+          "65862-620"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "5263abd5-ce46-4918-9bb0-9632861bcbc9"
+        ],
+        "spl_set_id": [
+          "93e6e668-5306-4f26-81d8-cbc3a7a5e787"
+        ],
+        "package_ndc": [
+          "65862-617-30",
+          "65862-617-90",
+          "65862-617-99",
+          "65862-617-55",
+          "65862-617-10",
+          "65862-617-78",
+          "65862-618-30",
+          "65862-618-90",
+          "65862-618-99",
+          "65862-618-55",
+          "65862-618-10",
+          "65862-618-78",
+          "65862-619-30",
+          "65862-619-90",
+          "65862-619-99",
+          "65862-619-19",
+          "65862-619-10",
+          "65862-619-78",
+          "65862-620-30",
+          "65862-620-90",
+          "65862-620-99",
+          "65862-620-39",
+          "65862-620-10",
+          "65862-620-78"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/02/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 10 mg (NDC 65862-618-90)",
+      "company_name": "Aurobindo Pharma USA",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "0071-0530-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 10 mg (NDC 0071-0530-23)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "68180-554-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-587-4617",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA077690"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-554",
+          "68180-556",
+          "68180-557",
+          "68180-558",
+          "68180-559"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "a9598a21-6f99-4c86-ace6-b5638da2bec8"
+        ],
+        "spl_set_id": [
+          "8ded0773-3aec-4e89-9836-d22a5a84abf0"
+        ],
+        "package_ndc": [
+          "68180-556-09",
+          "68180-557-09",
+          "68180-557-03",
+          "68180-558-09",
+          "68180-558-03",
+          "68180-554-09",
+          "68180-554-03",
+          "68180-559-03",
+          "68180-559-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 40 mg (NDC 68180-554-09)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "62135-485-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "845-268-5000 x 510 or Chartwell Customer service at cs@chartwellpharma.com",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076803"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Chartwell RX, LLC"
+        ],
+        "product_ndc": [
+          "62135-485",
+          "62135-484",
+          "62135-486",
+          "62135-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "09cd5cb9-4fdf-f133-e063-6294a90af691"
+        ],
+        "spl_set_id": [
+          "dbc43dbd-94aa-40e2-a9ea-766110cc8687"
+        ],
+        "package_ndc": [
+          "62135-484-60",
+          "62135-485-90",
+          "62135-486-90",
+          "62135-487-90"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 10 mg (NDC 62135-485-90)",
+      "company_name": "Chartwell Molecular Holdings LLC",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "10/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/01/2025",
+      "package_ndc": "0071-0530-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "10/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 10 mg (NDC 0071-0530-23)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "65862-620-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-850-2876",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA202725"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Aurobindo Pharma Limited"
+        ],
+        "product_ndc": [
+          "65862-620",
+          "65862-617",
+          "65862-618",
+          "65862-619"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "5263abd5-ce46-4918-9bb0-9632861bcbc9"
+        ],
+        "spl_set_id": [
+          "93e6e668-5306-4f26-81d8-cbc3a7a5e787"
+        ],
+        "package_ndc": [
+          "65862-617-30",
+          "65862-617-90",
+          "65862-617-99",
+          "65862-617-55",
+          "65862-617-10",
+          "65862-617-78",
+          "65862-618-30",
+          "65862-618-90",
+          "65862-618-99",
+          "65862-618-55",
+          "65862-618-10",
+          "65862-618-78",
+          "65862-619-30",
+          "65862-619-90",
+          "65862-619-99",
+          "65862-619-19",
+          "65862-619-10",
+          "65862-619-78",
+          "65862-620-30",
+          "65862-620-90",
+          "65862-620-99",
+          "65862-620-39",
+          "65862-620-10",
+          "65862-620-78"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/02/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 40 mg (NDC 65862-620-90)",
+      "company_name": "Aurobindo Pharma USA",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "65862-618-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-850-2876",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA202725"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Aurobindo Pharma Limited"
+        ],
+        "product_ndc": [
+          "65862-618",
+          "65862-617",
+          "65862-619",
+          "65862-620"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "5263abd5-ce46-4918-9bb0-9632861bcbc9"
+        ],
+        "spl_set_id": [
+          "93e6e668-5306-4f26-81d8-cbc3a7a5e787"
+        ],
+        "package_ndc": [
+          "65862-617-30",
+          "65862-617-90",
+          "65862-617-99",
+          "65862-617-55",
+          "65862-617-10",
+          "65862-617-78",
+          "65862-618-30",
+          "65862-618-90",
+          "65862-618-99",
+          "65862-618-55",
+          "65862-618-10",
+          "65862-618-78",
+          "65862-619-30",
+          "65862-619-90",
+          "65862-619-99",
+          "65862-619-19",
+          "65862-619-10",
+          "65862-619-78",
+          "65862-620-30",
+          "65862-620-90",
+          "65862-620-99",
+          "65862-620-39",
+          "65862-620-10",
+          "65862-620-78"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/02/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 10 mg (NDC 65862-618-90)",
+      "company_name": "Aurobindo Pharma USA",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "62135-486-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "845-268-5000 x 510 or Chartwell Customer service at cs@chartwellpharma.com",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076803"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Chartwell RX, LLC"
+        ],
+        "product_ndc": [
+          "62135-486",
+          "62135-484",
+          "62135-485",
+          "62135-487"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "09cd5cb9-4fdf-f133-e063-6294a90af691"
+        ],
+        "spl_set_id": [
+          "dbc43dbd-94aa-40e2-a9ea-766110cc8687"
+        ],
+        "package_ndc": [
+          "62135-484-60",
+          "62135-485-90",
+          "62135-486-90",
+          "62135-487-90"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 20 mg (NDC 62135-486-90)",
+      "company_name": "Chartwell Molecular Holdings LLC",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "10/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/01/2025",
+      "package_ndc": "0071-0535-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "10/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 40 mg (NDC 0071-0535-23)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "0071-0535-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 40 mg (NDC 0071-0535-23)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "68180-557-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "Lupin Pharmaceuticals, Inc.",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA077690"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-557",
+          "68180-556",
+          "68180-558",
+          "68180-554",
+          "68180-559"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "a9598a21-6f99-4c86-ace6-b5638da2bec8"
+        ],
+        "spl_set_id": [
+          "8ded0773-3aec-4e89-9836-d22a5a84abf0"
+        ],
+        "package_ndc": [
+          "68180-556-09",
+          "68180-557-09",
+          "68180-557-03",
+          "68180-558-09",
+          "68180-558-03",
+          "68180-554-09",
+          "68180-554-03",
+          "68180-559-03",
+          "68180-559-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 10 mg (NDC 68180-557-09)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "68180-556-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-587-4617",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 5 mg (NDC 68180-556-09)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "10/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/01/2025",
+      "package_ndc": "0071-0527-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "10/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 5 mg (NDC 0071-0527-23)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "68180-558-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-587-4617",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA077690"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-558",
+          "68180-556",
+          "68180-557",
+          "68180-554",
+          "68180-559"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "a9598a21-6f99-4c86-ace6-b5638da2bec8"
+        ],
+        "spl_set_id": [
+          "8ded0773-3aec-4e89-9836-d22a5a84abf0"
+        ],
+        "package_ndc": [
+          "68180-556-09",
+          "68180-557-09",
+          "68180-557-03",
+          "68180-558-09",
+          "68180-558-03",
+          "68180-554-09",
+          "68180-554-03",
+          "68180-559-03",
+          "68180-559-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 20 mg (NDC 68180-558-09)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "0071-0532-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 20 mg (NDC 0071-0532-23)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "43547-410-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-931-9829",
+      "availability": "Unavailable",
+      "related_info": "Not available. Long-term backorder for all NDCs. No estimated release date at this time.",
+      "openfda": {
+        "application_number": [
+          "ANDA205823"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Solco Healthcare US, LLC"
+        ],
+        "product_ndc": [
+          "43547-410",
+          "43547-411",
+          "43547-412",
+          "43547-413"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "b8f1731a-cbac-4f64-a8d4-320b80b335e1"
+        ],
+        "spl_set_id": [
+          "cd46691d-5593-4a9f-a937-999c6803e312"
+        ],
+        "package_ndc": [
+          "43547-410-09",
+          "43547-411-09",
+          "43547-412-09",
+          "43547-413-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "04/29/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 5 mg (NDC 43547-410-09)",
+      "company_name": "Solco Healthcare US, LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "43547-411-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-931-9829",
+      "availability": "Unavailable",
+      "related_info": "Not available. Long-term backorder for all NDCs. No estimated release date at this time.",
+      "openfda": {
+        "application_number": [
+          "ANDA205823"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Solco Healthcare US, LLC"
+        ],
+        "product_ndc": [
+          "43547-411",
+          "43547-410",
+          "43547-412",
+          "43547-413"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "b8f1731a-cbac-4f64-a8d4-320b80b335e1"
+        ],
+        "spl_set_id": [
+          "cd46691d-5593-4a9f-a937-999c6803e312"
+        ],
+        "package_ndc": [
+          "43547-410-09",
+          "43547-411-09",
+          "43547-412-09",
+          "43547-413-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "04/29/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 10 mg (NDC 43547-411-09)",
+      "company_name": "Solco Healthcare US, LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "0071-0527-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 5 mg (NDC 0071-0527-23)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "62135-487-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "845-268-5000 x 510 or Chartwell Customer service at cs@chartwellpharma.com",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076803"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Chartwell RX, LLC"
+        ],
+        "product_ndc": [
+          "62135-487",
+          "62135-484",
+          "62135-485",
+          "62135-486"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "09cd5cb9-4fdf-f133-e063-6294a90af691"
+        ],
+        "spl_set_id": [
+          "dbc43dbd-94aa-40e2-a9ea-766110cc8687"
+        ],
+        "package_ndc": [
+          "62135-484-60",
+          "62135-485-90",
+          "62135-486-90",
+          "62135-487-90"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 40 mg (NDC 62135-487-90)",
+      "company_name": "Chartwell Molecular Holdings LLC",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "10/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/01/2025",
+      "package_ndc": "0071-0532-23",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "10/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Accupril, Tablet, 20 mg (NDC 0071-0532-23)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "65862-617-90",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-850-2876",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA202725"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Aurobindo Pharma Limited"
+        ],
+        "product_ndc": [
+          "65862-617",
+          "65862-618",
+          "65862-619",
+          "65862-620"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "5263abd5-ce46-4918-9bb0-9632861bcbc9"
+        ],
+        "spl_set_id": [
+          "93e6e668-5306-4f26-81d8-cbc3a7a5e787"
+        ],
+        "package_ndc": [
+          "65862-617-30",
+          "65862-617-90",
+          "65862-617-99",
+          "65862-617-55",
+          "65862-617-10",
+          "65862-617-78",
+          "65862-618-30",
+          "65862-618-90",
+          "65862-618-99",
+          "65862-618-55",
+          "65862-618-10",
+          "65862-618-78",
+          "65862-619-30",
+          "65862-619-90",
+          "65862-619-99",
+          "65862-619-19",
+          "65862-619-10",
+          "65862-619-78",
+          "65862-620-30",
+          "65862-620-90",
+          "65862-620-99",
+          "65862-620-39",
+          "65862-620-10",
+          "65862-620-78"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "06/02/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 5 mg (NDC 65862-617-90)",
+      "company_name": "Aurobindo Pharma USA",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/19/2023",
+      "package_ndc": "43547-412-09",
+      "generic_name": "Quinapril Hydrochloride Tablet",
+      "contact_info": "866-931-9829",
+      "availability": "Unavailable",
+      "related_info": "Not available. Long-term backorder for all NDCs. No estimated release date at this time.",
+      "openfda": {
+        "application_number": [
+          "ANDA205823"
+        ],
+        "brand_name": [
+          "QUINAPRIL"
+        ],
+        "generic_name": [
+          "QUINAPRIL"
+        ],
+        "manufacturer_name": [
+          "Solco Healthcare US, LLC"
+        ],
+        "product_ndc": [
+          "43547-412",
+          "43547-410",
+          "43547-411",
+          "43547-413"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "QUINAPRIL HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "312748",
+          "312749",
+          "312750",
+          "314203"
+        ],
+        "spl_id": [
+          "b8f1731a-cbac-4f64-a8d4-320b80b335e1"
+        ],
+        "spl_set_id": [
+          "cd46691d-5593-4a9f-a937-999c6803e312"
+        ],
+        "package_ndc": [
+          "43547-410-09",
+          "43547-411-09",
+          "43547-412-09",
+          "43547-413-09"
+        ],
+        "unii": [
+          "33067B3N2M"
+        ]
+      },
+      "update_date": "04/29/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Quinapril Hydrochloride, Tablet, 20 mg (NDC 43547-412-09)",
+      "company_name": "Solco Healthcare US, LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    }
+  ]
+}

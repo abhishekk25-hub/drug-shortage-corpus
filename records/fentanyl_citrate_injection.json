@@ -1,0 +1,1376 @@
+{
+  "drug_name": "Fentanyl Citrate Injection",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction",
+    "Pediatric"
+  ],
+  "record_count": 19,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "FENTANYL CITRATE"
+  ],
+  "marketed_products": [
+    "FENTANYL CITRATE [Fresenius Kabi USA, LLC]",
+    "FENTANYL CITRATE [Hikma Pharmaceuticals USA, Inc.]",
+    "FENTANYL CITRATE [Hospira, Inc., a Pfizer Company]",
+    "[Hikma Pharmaceuticals USA, Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "0409-9094-28",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019115"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9094",
+          "0409-9093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735004",
+          "1735006",
+          "1735007",
+          "1735008",
+          "1735013"
+        ],
+        "spl_id": [
+          "e4eaad6d-c21e-42fd-8fd9-f0b769966d61"
+        ],
+        "spl_set_id": [
+          "bfa8018a-4cbc-434b-e09e-782872b0340a"
+        ],
+        "package_ndc": [
+          "0409-9093-41",
+          "0409-9093-36",
+          "0409-9093-31",
+          "0409-9093-38",
+          "0409-9094-12",
+          "0409-9094-22",
+          "0409-9094-18",
+          "0409-9094-25",
+          "0409-9094-17",
+          "0409-9094-28",
+          "0409-9094-16",
+          "0409-9094-31",
+          "0409-9094-41",
+          "0409-9094-61"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 500 mcg/10 mL (50 ug/1 mL) (NDC 0409-9094-28)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6027-25",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "NDA019101"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6027",
+          "0641-6024",
+          "0641-6025",
+          "0641-6028",
+          "0641-6026",
+          "0641-6029",
+          "0641-6030",
+          "0641-6247",
+          "0641-6248",
+          "0641-6249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270",
+          "2474269",
+          "2629337"
+        ],
+        "spl_id": [
+          "546a047c-1faf-4751-9e48-079e4c35b6fa"
+        ],
+        "spl_set_id": [
+          "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+        ],
+        "package_ndc": [
+          "0641-6024-01",
+          "0641-6024-10",
+          "0641-6027-01",
+          "0641-6027-25",
+          "0641-6025-01",
+          "0641-6025-10",
+          "0641-6028-01",
+          "0641-6028-10",
+          "0641-6028-25",
+          "0641-6026-01",
+          "0641-6026-05",
+          "0641-6029-01",
+          "0641-6029-25",
+          "0641-6030-01",
+          "0641-6247-01",
+          "0641-6247-25",
+          "0641-6248-01",
+          "0641-6248-10",
+          "0641-6249-01",
+          "0641-6249-10"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6027-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-808-11",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA212086"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-808",
+          "63323-810"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "2474267",
+          "2474269"
+        ],
+        "spl_id": [
+          "a47a3a31-e293-49d5-b6bc-950303525a64"
+        ],
+        "spl_set_id": [
+          "0c10e465-4117-48ba-a454-23ccb7a3fcc7"
+        ],
+        "package_ndc": [
+          "63323-808-01",
+          "63323-808-11",
+          "63323-810-00",
+          "63323-810-20"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 ug/1 mL (NDC 63323-808-11)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-806-50",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210762"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-806"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270"
+        ],
+        "spl_id": [
+          "341b092a-1f6f-40f1-98f2-9346bf2e1242"
+        ],
+        "spl_set_id": [
+          "38d0c14a-a0c1-44cc-a939-0304eb8037d6"
+        ],
+        "package_ndc": [
+          "63323-806-11",
+          "63323-806-01",
+          "63323-806-12",
+          "63323-806-02",
+          "63323-806-13",
+          "63323-806-05",
+          "63323-806-14",
+          "63323-806-20",
+          "63323-806-50"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate Preservative Free, Injection, .05 mg/1 mL (NDC 63323-806-50)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "0409-9094-22",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019115"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9094",
+          "0409-9093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735004",
+          "1735006",
+          "1735007",
+          "1735008",
+          "1735013"
+        ],
+        "spl_id": [
+          "e4eaad6d-c21e-42fd-8fd9-f0b769966d61"
+        ],
+        "spl_set_id": [
+          "bfa8018a-4cbc-434b-e09e-782872b0340a"
+        ],
+        "package_ndc": [
+          "0409-9093-41",
+          "0409-9093-36",
+          "0409-9093-31",
+          "0409-9093-38",
+          "0409-9094-12",
+          "0409-9094-22",
+          "0409-9094-18",
+          "0409-9094-25",
+          "0409-9094-17",
+          "0409-9094-28",
+          "0409-9094-16",
+          "0409-9094-31",
+          "0409-9094-41",
+          "0409-9094-61"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 100 mcg/2 mL (50 ug/1 mL) (NDC 0409-9094-22)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-806-01",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210762"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-806"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270"
+        ],
+        "spl_id": [
+          "341b092a-1f6f-40f1-98f2-9346bf2e1242"
+        ],
+        "spl_set_id": [
+          "38d0c14a-a0c1-44cc-a939-0304eb8037d6"
+        ],
+        "package_ndc": [
+          "63323-806-11",
+          "63323-806-01",
+          "63323-806-12",
+          "63323-806-02",
+          "63323-806-13",
+          "63323-806-05",
+          "63323-806-14",
+          "63323-806-20",
+          "63323-806-50"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate Preservative Free, Injection, .05 mg/1 mL (NDC 63323-806-01)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-806-20",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210762"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-806"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270"
+        ],
+        "spl_id": [
+          "341b092a-1f6f-40f1-98f2-9346bf2e1242"
+        ],
+        "spl_set_id": [
+          "38d0c14a-a0c1-44cc-a939-0304eb8037d6"
+        ],
+        "package_ndc": [
+          "63323-806-11",
+          "63323-806-01",
+          "63323-806-12",
+          "63323-806-02",
+          "63323-806-13",
+          "63323-806-05",
+          "63323-806-14",
+          "63323-806-20",
+          "63323-806-50"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate Preservative Free, Injection, .05 mg/1 mL (NDC 63323-806-20)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6247-25",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "NDA019101"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6247",
+          "0641-6024",
+          "0641-6027",
+          "0641-6025",
+          "0641-6028",
+          "0641-6026",
+          "0641-6029",
+          "0641-6030",
+          "0641-6248",
+          "0641-6249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270",
+          "2474269",
+          "2629337"
+        ],
+        "spl_id": [
+          "546a047c-1faf-4751-9e48-079e4c35b6fa"
+        ],
+        "spl_set_id": [
+          "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+        ],
+        "package_ndc": [
+          "0641-6024-01",
+          "0641-6024-10",
+          "0641-6027-01",
+          "0641-6027-25",
+          "0641-6025-01",
+          "0641-6025-10",
+          "0641-6028-01",
+          "0641-6028-10",
+          "0641-6028-25",
+          "0641-6026-01",
+          "0641-6026-05",
+          "0641-6029-01",
+          "0641-6029-25",
+          "0641-6030-01",
+          "0641-6247-01",
+          "0641-6247-25",
+          "0641-6248-01",
+          "0641-6248-10",
+          "0641-6249-01",
+          "0641-6249-10"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6247-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "0409-9094-25",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: June 2026",
+      "openfda": {
+        "application_number": [
+          "NDA019115"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9094",
+          "0409-9093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735004",
+          "1735006",
+          "1735007",
+          "1735008",
+          "1735013"
+        ],
+        "spl_id": [
+          "e4eaad6d-c21e-42fd-8fd9-f0b769966d61"
+        ],
+        "spl_set_id": [
+          "bfa8018a-4cbc-434b-e09e-782872b0340a"
+        ],
+        "package_ndc": [
+          "0409-9093-41",
+          "0409-9093-36",
+          "0409-9093-31",
+          "0409-9093-38",
+          "0409-9094-12",
+          "0409-9094-22",
+          "0409-9094-18",
+          "0409-9094-25",
+          "0409-9094-17",
+          "0409-9094-28",
+          "0409-9094-16",
+          "0409-9094-31",
+          "0409-9094-41",
+          "0409-9094-61"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 250 mcg/5 mL (50 ug/1 mL) (NDC 0409-9094-25)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-806-02",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210762"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-806"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270"
+        ],
+        "spl_id": [
+          "341b092a-1f6f-40f1-98f2-9346bf2e1242"
+        ],
+        "spl_set_id": [
+          "38d0c14a-a0c1-44cc-a939-0304eb8037d6"
+        ],
+        "package_ndc": [
+          "63323-806-11",
+          "63323-806-01",
+          "63323-806-12",
+          "63323-806-02",
+          "63323-806-13",
+          "63323-806-05",
+          "63323-806-14",
+          "63323-806-20",
+          "63323-806-50"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate Preservative Free, Injection, .05 mg/1 mL (NDC 63323-806-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6029-25",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "NDA019101"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6029",
+          "0641-6024",
+          "0641-6027",
+          "0641-6025",
+          "0641-6028",
+          "0641-6026",
+          "0641-6030",
+          "0641-6247",
+          "0641-6248",
+          "0641-6249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270",
+          "2474269",
+          "2629337"
+        ],
+        "spl_id": [
+          "546a047c-1faf-4751-9e48-079e4c35b6fa"
+        ],
+        "spl_set_id": [
+          "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+        ],
+        "package_ndc": [
+          "0641-6024-01",
+          "0641-6024-10",
+          "0641-6027-01",
+          "0641-6027-25",
+          "0641-6025-01",
+          "0641-6025-10",
+          "0641-6028-01",
+          "0641-6028-10",
+          "0641-6028-25",
+          "0641-6026-01",
+          "0641-6026-05",
+          "0641-6029-01",
+          "0641-6029-25",
+          "0641-6030-01",
+          "0641-6247-01",
+          "0641-6247-25",
+          "0641-6248-01",
+          "0641-6248-10",
+          "0641-6249-01",
+          "0641-6249-10"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6029-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6026-05",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Inventory available in vial presentations.",
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 ug/1 mL (NDC 0641-6026-05)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6030-01",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA019101"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6030",
+          "0641-6024",
+          "0641-6027",
+          "0641-6025",
+          "0641-6028",
+          "0641-6026",
+          "0641-6029",
+          "0641-6247",
+          "0641-6248",
+          "0641-6249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270",
+          "2474269",
+          "2629337"
+        ],
+        "spl_id": [
+          "546a047c-1faf-4751-9e48-079e4c35b6fa"
+        ],
+        "spl_set_id": [
+          "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+        ],
+        "package_ndc": [
+          "0641-6024-01",
+          "0641-6024-10",
+          "0641-6027-01",
+          "0641-6027-25",
+          "0641-6025-01",
+          "0641-6025-10",
+          "0641-6028-01",
+          "0641-6028-10",
+          "0641-6028-25",
+          "0641-6026-01",
+          "0641-6026-05",
+          "0641-6029-01",
+          "0641-6029-25",
+          "0641-6030-01",
+          "0641-6247-01",
+          "0641-6247-25",
+          "0641-6248-01",
+          "0641-6248-10",
+          "0641-6249-01",
+          "0641-6249-10"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6030-01)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "0409-9094-31",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: August 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA019115"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9094",
+          "0409-9093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735004",
+          "1735006",
+          "1735007",
+          "1735008",
+          "1735013"
+        ],
+        "spl_id": [
+          "e4eaad6d-c21e-42fd-8fd9-f0b769966d61"
+        ],
+        "spl_set_id": [
+          "bfa8018a-4cbc-434b-e09e-782872b0340a"
+        ],
+        "package_ndc": [
+          "0409-9093-41",
+          "0409-9093-36",
+          "0409-9093-31",
+          "0409-9093-38",
+          "0409-9094-12",
+          "0409-9094-22",
+          "0409-9094-18",
+          "0409-9094-25",
+          "0409-9094-17",
+          "0409-9094-28",
+          "0409-9094-16",
+          "0409-9094-31",
+          "0409-9094-41",
+          "0409-9094-61"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 1000 mcg/20 mL (50 ug/1 mL) (NDC 0409-9094-31)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6024-10",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Inventory available in vial presentations.",
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 ug/1 mL (NDC 0641-6024-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "0409-9094-61",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019115"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-9094",
+          "0409-9093"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735004",
+          "1735006",
+          "1735007",
+          "1735008",
+          "1735013"
+        ],
+        "spl_id": [
+          "e4eaad6d-c21e-42fd-8fd9-f0b769966d61"
+        ],
+        "spl_set_id": [
+          "bfa8018a-4cbc-434b-e09e-782872b0340a"
+        ],
+        "package_ndc": [
+          "0409-9093-41",
+          "0409-9093-36",
+          "0409-9093-31",
+          "0409-9093-38",
+          "0409-9094-12",
+          "0409-9094-22",
+          "0409-9094-18",
+          "0409-9094-25",
+          "0409-9094-17",
+          "0409-9094-28",
+          "0409-9094-16",
+          "0409-9094-31",
+          "0409-9094-41",
+          "0409-9094-61"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 2500 mcg/50 mL (50 ug/1 mL) (NDC 0409-9094-61)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/01/2012",
+      "package_ndc": "63323-806-05",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA210762"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-806"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270"
+        ],
+        "spl_id": [
+          "341b092a-1f6f-40f1-98f2-9346bf2e1242"
+        ],
+        "spl_set_id": [
+          "38d0c14a-a0c1-44cc-a939-0304eb8037d6"
+        ],
+        "package_ndc": [
+          "63323-806-11",
+          "63323-806-01",
+          "63323-806-12",
+          "63323-806-02",
+          "63323-806-13",
+          "63323-806-05",
+          "63323-806-14",
+          "63323-806-20",
+          "63323-806-50"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate Preservative Free, Injection, .05 mg/1 mL (NDC 63323-806-05)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6028-25",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "NDA019101"
+        ],
+        "brand_name": [
+          "FENTANYL CITRATE"
+        ],
+        "generic_name": [
+          "FENTANYL CITRATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6028",
+          "0641-6024",
+          "0641-6027",
+          "0641-6025",
+          "0641-6026",
+          "0641-6029",
+          "0641-6030",
+          "0641-6247",
+          "0641-6248",
+          "0641-6249"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "FENTANYL CITRATE"
+        ],
+        "rxcui": [
+          "1735003",
+          "1735007",
+          "1735008",
+          "1735013",
+          "2168270",
+          "2474269",
+          "2629337"
+        ],
+        "spl_id": [
+          "546a047c-1faf-4751-9e48-079e4c35b6fa"
+        ],
+        "spl_set_id": [
+          "ce5db1c2-feb1-4ad2-847a-d02e865bd47e"
+        ],
+        "package_ndc": [
+          "0641-6024-01",
+          "0641-6024-10",
+          "0641-6027-01",
+          "0641-6027-25",
+          "0641-6025-01",
+          "0641-6025-10",
+          "0641-6028-01",
+          "0641-6028-10",
+          "0641-6028-25",
+          "0641-6026-01",
+          "0641-6026-05",
+          "0641-6029-01",
+          "0641-6029-25",
+          "0641-6030-01",
+          "0641-6247-01",
+          "0641-6247-25",
+          "0641-6248-01",
+          "0641-6248-10",
+          "0641-6249-01",
+          "0641-6249-10"
+        ],
+        "unii": [
+          "MUN5LYG46H"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6028-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/20/2023",
+      "package_ndc": "0641-6025-10",
+      "generic_name": "Fentanyl Citrate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Inventory available in vial presentations.",
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Fentanyl Citrate, Injection, 50 ug/1 mL (NDC 0641-6025-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    }
+  ]
+}

@@ -1,0 +1,1655 @@
+{
+  "drug_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+  "clinical_class": "Psychiatry",
+  "therapeutic_category": [
+    "Psychiatry"
+  ],
+  "record_count": 18,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "LISDEXAMFETAMINE DIMESYLATE"
+  ],
+  "marketed_products": [
+    "LISDEXAMFETAMINE DIMESYLATE [Novadoz Pharmaceuticals LLC]",
+    "LISDEXAMFETAMINE DIMESYLATE [Sun Pharmaceutical Industries, Inc.]",
+    "VYVANSE [Takeda Pharmaceuticals USA Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-083-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-083",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-084",
+          "57664-085",
+          "57664-086",
+          "57664-087",
+          "57664-088"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 10 mg (NDC 57664-083-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-115-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-115",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-116",
+          "59417-117",
+          "59417-118",
+          "59417-119",
+          "59417-120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 10 mg (NDC 59417-115-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-117-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-117",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-115",
+          "59417-116",
+          "59417-118",
+          "59417-119",
+          "59417-120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 30 mg (NDC 59417-117-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-120-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-120",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-115",
+          "59417-116",
+          "59417-117",
+          "59417-118",
+          "59417-119"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 60 mg (NDC 59417-120-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-135-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-135",
+          "72205-132",
+          "72205-133",
+          "72205-134",
+          "72205-136",
+          "72205-137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 40 mg (NDC 72205-135-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-136-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-136",
+          "72205-132",
+          "72205-133",
+          "72205-134",
+          "72205-135",
+          "72205-137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 50 mg (NDC 72205-136-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-086-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-086",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-083",
+          "57664-084",
+          "57664-085",
+          "57664-087",
+          "57664-088"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 40 mg (NDC 57664-086-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-137-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-137",
+          "72205-132",
+          "72205-133",
+          "72205-134",
+          "72205-135",
+          "72205-136"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 60 mg (NDC 72205-137-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-084-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-084",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-083",
+          "57664-085",
+          "57664-086",
+          "57664-087",
+          "57664-088"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 20 mg (NDC 57664-084-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-118-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-118",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-115",
+          "59417-116",
+          "59417-117",
+          "59417-119",
+          "59417-120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 40 mg (NDC 59417-118-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-087-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-087",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-083",
+          "57664-084",
+          "57664-085",
+          "57664-086",
+          "57664-088"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 50 mg (NDC 57664-087-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-119-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-119",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-115",
+          "59417-116",
+          "59417-117",
+          "59417-118",
+          "59417-120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 50 mg (NDC 59417-119-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-085-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-085",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-083",
+          "57664-084",
+          "57664-086",
+          "57664-087",
+          "57664-088"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 30 mg (NDC 57664-085-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-132-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-132",
+          "72205-133",
+          "72205-134",
+          "72205-135",
+          "72205-136",
+          "72205-137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 10 mg (NDC 72205-132-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "59417-116-01",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "877-TAKEDA-7 (1-877-825-3327)",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA208510"
+        ],
+        "brand_name": [
+          "VYVANSE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Takeda Pharmaceuticals America, Inc."
+        ],
+        "product_ndc": [
+          "59417-116",
+          "59417-101",
+          "59417-102",
+          "59417-103",
+          "59417-104",
+          "59417-105",
+          "59417-106",
+          "59417-107",
+          "59417-115",
+          "59417-117",
+          "59417-118",
+          "59417-119",
+          "59417-120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854832",
+          "854834",
+          "854836",
+          "854838",
+          "854840",
+          "854842",
+          "854844",
+          "854846",
+          "854848",
+          "854850",
+          "854852",
+          "1593856",
+          "1593858",
+          "1871456",
+          "1871459",
+          "1871460",
+          "1871461",
+          "1871462",
+          "1871463",
+          "1871464",
+          "1871465",
+          "1871466",
+          "1871467",
+          "1871468",
+          "1871469"
+        ],
+        "spl_id": [
+          "81d087b6-4cb4-466a-9693-679edeb062e2"
+        ],
+        "spl_set_id": [
+          "704e4378-ca83-445c-8b45-3cfa51c1ecad"
+        ],
+        "package_ndc": [
+          "59417-101-10",
+          "59417-102-10",
+          "59417-103-10",
+          "59417-104-10",
+          "59417-105-10",
+          "59417-106-10",
+          "59417-107-10",
+          "59417-115-01",
+          "59417-116-01",
+          "59417-117-01",
+          "59417-118-01",
+          "59417-119-01",
+          "59417-120-01"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Vyvanse, Tablet, Chewable, 20 mg (NDC 59417-116-01)",
+      "company_name": "Takeda Pharmaceuticals USA Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "57664-088-88",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "800-818-4555",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214134"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "57664-088",
+          "57664-047",
+          "57664-046",
+          "57664-048",
+          "57664-049",
+          "57664-050",
+          "57664-051",
+          "57664-052",
+          "57664-083",
+          "57664-084",
+          "57664-085",
+          "57664-086",
+          "57664-087"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "854830",
+          "854834",
+          "854838",
+          "854842",
+          "854846",
+          "854850",
+          "1593856",
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "0b77417a-5789-8818-e063-6294a90ad2e3"
+        ],
+        "spl_set_id": [
+          "da3148af-f9b6-4725-adae-3595b4c7dc4b"
+        ],
+        "package_ndc": [
+          "57664-047-88",
+          "57664-046-88",
+          "57664-048-88",
+          "57664-049-88",
+          "57664-050-88",
+          "57664-051-88",
+          "57664-052-88",
+          "57664-083-88",
+          "57664-084-88",
+          "57664-085-88",
+          "57664-086-88",
+          "57664-087-88",
+          "57664-088-88"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 60 mg (NDC 57664-088-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-133-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-133",
+          "72205-132",
+          "72205-134",
+          "72205-135",
+          "72205-136",
+          "72205-137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 20 mg (NDC 72205-133-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "07/14/2023",
+      "package_ndc": "72205-134-91",
+      "generic_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+      "contact_info": "(855) 668-2369; customerservice@novadozpharma.com",
+      "availability": "Available",
+      "related_info": "Limited supply from Manufacturers",
+      "openfda": {
+        "application_number": [
+          "ANDA218306"
+        ],
+        "brand_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "generic_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "manufacturer_name": [
+          "Novadoz Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "72205-134",
+          "72205-132",
+          "72205-133",
+          "72205-135",
+          "72205-136",
+          "72205-137"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "LISDEXAMFETAMINE DIMESYLATE"
+        ],
+        "rxcui": [
+          "1871456",
+          "1871460",
+          "1871462",
+          "1871464",
+          "1871466",
+          "1871468"
+        ],
+        "spl_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "spl_set_id": [
+          "a79cb70c-0bfa-4d68-9a21-a5ef4bc3c811"
+        ],
+        "package_ndc": [
+          "72205-132-91",
+          "72205-133-91",
+          "72205-134-91",
+          "72205-135-91",
+          "72205-136-91",
+          "72205-137-91"
+        ],
+        "unii": [
+          "SJT761GEGS"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet, Chewable",
+      "presentation": "Lisdexamfetamine Dimesylate, Tablet, Chewable, 30 mg (NDC 72205-134-91)",
+      "company_name": "Novadoz Pharmaceuticals LLC",
+      "status": "Current"
+    }
+  ]
+}

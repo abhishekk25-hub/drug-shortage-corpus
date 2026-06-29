@@ -1,0 +1,1003 @@
+{
+  "drug_name": "Dextrose Monohydrate 10% Injection",
+  "clinical_class": "Endocrinology/Metabolism",
+  "therapeutic_category": [
+    "Endocrinology/Metabolism",
+    "Gastroenterology",
+    "Other",
+    "Pediatric"
+  ],
+  "record_count": 13,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "DEXTROSE MONOHYDRATE"
+  ],
+  "marketed_products": [
+    "DEXTROSE [B. Braun Medical Inc.]",
+    "DEXTROSE [Baxter Healthcare]",
+    "DEXTROSE [Fresenius Kabi USA, LLC]",
+    "DEXTROSE [Otsuka ICU Medical LLC]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "63323-824-75",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA209448"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-824"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481"
+        ],
+        "spl_id": [
+          "0591ab74-99a6-40ee-af96-80bc2ef423dc"
+        ],
+        "spl_set_id": [
+          "3b8f2692-4371-4f1a-95af-b41842131fdd"
+        ],
+        "package_ndc": [
+          "63323-824-24",
+          "63323-824-74",
+          "63323-824-25",
+          "63323-824-75",
+          "63323-824-26",
+          "63323-824-76"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 mg/1 mL (NDC 63323-824-75)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0338-0023-02",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016694"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0023",
+          "0338-0017"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618"
+        ],
+        "spl_id": [
+          "9c644eb4-5844-415a-8c01-4459d98af222"
+        ],
+        "spl_set_id": [
+          "3bb406a9-f5cb-403a-b1bb-5c4facbea3d5"
+        ],
+        "package_ndc": [
+          "0338-0017-10",
+          "0338-0017-41",
+          "0338-0017-11",
+          "0338-0017-31",
+          "0338-0017-48",
+          "0338-0017-18",
+          "0338-0017-38",
+          "0338-0017-02",
+          "0338-0017-03",
+          "0338-0017-04",
+          "0338-0023-02",
+          "0338-0023-03",
+          "0338-0023-04"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 g/1000 mL (NDC 0338-0023-02)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0990-7930-02",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA018080"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical, Inc."
+        ],
+        "product_ndc": [
+          "0990-7930",
+          "0990-7923",
+          "0990-7922"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618",
+          "1795621"
+        ],
+        "spl_id": [
+          "06e4d957-1a56-4adb-a42b-fe0773b2fa97"
+        ],
+        "spl_set_id": [
+          "8b25b7e0-703e-4b43-a4eb-52863511602d"
+        ],
+        "package_ndc": [
+          "0990-7923-20",
+          "0990-7923-23",
+          "0990-7923-36",
+          "0990-7923-37",
+          "0990-7923-13",
+          "0990-7922-02",
+          "0990-7922-03",
+          "0990-7922-09",
+          "0990-7922-53",
+          "0990-7922-55",
+          "0990-7922-61",
+          "0990-7930-02",
+          "0990-7930-03",
+          "0990-7930-09"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 10 g/100 mL (NDC 0990-7930-02)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0990-7930-03",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA018080"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical, Inc."
+        ],
+        "product_ndc": [
+          "0990-7930",
+          "0990-7923",
+          "0990-7922"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618",
+          "1795621"
+        ],
+        "spl_id": [
+          "06e4d957-1a56-4adb-a42b-fe0773b2fa97"
+        ],
+        "spl_set_id": [
+          "8b25b7e0-703e-4b43-a4eb-52863511602d"
+        ],
+        "package_ndc": [
+          "0990-7923-20",
+          "0990-7923-23",
+          "0990-7923-36",
+          "0990-7923-37",
+          "0990-7923-13",
+          "0990-7922-02",
+          "0990-7922-03",
+          "0990-7922-09",
+          "0990-7922-53",
+          "0990-7922-55",
+          "0990-7922-61",
+          "0990-7930-02",
+          "0990-7930-03",
+          "0990-7930-09"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 10 g/100 mL (NDC 0990-7930-03)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "63323-824-74",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA209448"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-824"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481"
+        ],
+        "spl_id": [
+          "0591ab74-99a6-40ee-af96-80bc2ef423dc"
+        ],
+        "spl_set_id": [
+          "3b8f2692-4371-4f1a-95af-b41842131fdd"
+        ],
+        "package_ndc": [
+          "63323-824-24",
+          "63323-824-74",
+          "63323-824-25",
+          "63323-824-75",
+          "63323-824-26",
+          "63323-824-76"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 mg/1 mL (NDC 63323-824-74)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0264-7520-10",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019626"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-7520",
+          "0264-7510"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE, UNSPECIFIED FORM"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795610",
+          "1795612"
+        ],
+        "spl_id": [
+          "c9f87749-8dd5-41fd-b393-f63d45fd00ef"
+        ],
+        "spl_set_id": [
+          "085614c7-ada4-4e2c-87c0-c9bc2f18365a"
+        ],
+        "package_ndc": [
+          "0264-7510-00",
+          "0264-7510-10",
+          "0264-7510-20",
+          "0264-7520-00",
+          "0264-7520-10",
+          "0264-7520-20"
+        ],
+        "unii": [
+          "IY9XDZ35W2"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 10%, Injection, 10 g/100 mL (NDC 0264-7520-10)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0338-0023-04",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016694"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0023",
+          "0338-0017"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618"
+        ],
+        "spl_id": [
+          "9c644eb4-5844-415a-8c01-4459d98af222"
+        ],
+        "spl_set_id": [
+          "3bb406a9-f5cb-403a-b1bb-5c4facbea3d5"
+        ],
+        "package_ndc": [
+          "0338-0017-10",
+          "0338-0017-41",
+          "0338-0017-11",
+          "0338-0017-31",
+          "0338-0017-48",
+          "0338-0017-18",
+          "0338-0017-38",
+          "0338-0017-02",
+          "0338-0017-03",
+          "0338-0017-04",
+          "0338-0023-02",
+          "0338-0023-03",
+          "0338-0023-04"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 g/1000 mL (NDC 0338-0023-04)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0264-7520-00",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019626"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-7520",
+          "0264-7510"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE, UNSPECIFIED FORM"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795610",
+          "1795612"
+        ],
+        "spl_id": [
+          "c9f87749-8dd5-41fd-b393-f63d45fd00ef"
+        ],
+        "spl_set_id": [
+          "085614c7-ada4-4e2c-87c0-c9bc2f18365a"
+        ],
+        "package_ndc": [
+          "0264-7510-00",
+          "0264-7510-10",
+          "0264-7510-20",
+          "0264-7520-00",
+          "0264-7520-10",
+          "0264-7520-20"
+        ],
+        "unii": [
+          "IY9XDZ35W2"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 10%, Injection, 10 g/100 mL (NDC 0264-7520-00)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0338-0023-03",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA016694"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0023",
+          "0338-0017"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618"
+        ],
+        "spl_id": [
+          "9c644eb4-5844-415a-8c01-4459d98af222"
+        ],
+        "spl_set_id": [
+          "3bb406a9-f5cb-403a-b1bb-5c4facbea3d5"
+        ],
+        "package_ndc": [
+          "0338-0017-10",
+          "0338-0017-41",
+          "0338-0017-11",
+          "0338-0017-31",
+          "0338-0017-48",
+          "0338-0017-18",
+          "0338-0017-38",
+          "0338-0017-02",
+          "0338-0017-03",
+          "0338-0017-04",
+          "0338-0023-02",
+          "0338-0023-03",
+          "0338-0023-04"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 g/1000 mL (NDC 0338-0023-03)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0990-7938-19",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA018080"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical, Inc."
+        ],
+        "product_ndc": [
+          "0990-7938"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477"
+        ],
+        "spl_id": [
+          "19e8876b-0d2f-4524-85c9-9c8d682ab2c8"
+        ],
+        "spl_set_id": [
+          "cb578dba-094c-4787-951d-763d12fd06e1"
+        ],
+        "package_ndc": [
+          "0990-7938-19"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 10 g/100 mL (NDC 0990-7938-19)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0990-7930-09",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA018080"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical, Inc."
+        ],
+        "product_ndc": [
+          "0990-7930",
+          "0990-7923",
+          "0990-7922"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795609",
+          "1795610",
+          "1795612",
+          "1795616",
+          "1795618",
+          "1795621"
+        ],
+        "spl_id": [
+          "06e4d957-1a56-4adb-a42b-fe0773b2fa97"
+        ],
+        "spl_set_id": [
+          "8b25b7e0-703e-4b43-a4eb-52863511602d"
+        ],
+        "package_ndc": [
+          "0990-7923-20",
+          "0990-7923-23",
+          "0990-7923-36",
+          "0990-7923-37",
+          "0990-7923-13",
+          "0990-7922-02",
+          "0990-7922-03",
+          "0990-7922-09",
+          "0990-7922-53",
+          "0990-7922-55",
+          "0990-7922-61",
+          "0990-7930-02",
+          "0990-7930-03",
+          "0990-7930-09"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 10 g/100 mL (NDC 0990-7930-09)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "63323-824-76",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA209448"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-824"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481"
+        ],
+        "spl_id": [
+          "0591ab74-99a6-40ee-af96-80bc2ef423dc"
+        ],
+        "spl_set_id": [
+          "3b8f2692-4371-4f1a-95af-b41842131fdd"
+        ],
+        "package_ndc": [
+          "63323-824-24",
+          "63323-824-74",
+          "63323-824-25",
+          "63323-824-75",
+          "63323-824-26",
+          "63323-824-76"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose 10% In Plastic Container, Injection, 100 mg/1 mL (NDC 63323-824-76)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/01/2022",
+      "package_ndc": "0264-7520-20",
+      "generic_name": "Dextrose Monohydrate 10% Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019626"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-7520",
+          "0264-7510"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE, UNSPECIFIED FORM"
+        ],
+        "rxcui": [
+          "1795477",
+          "1795480",
+          "1795481",
+          "1795607",
+          "1795610",
+          "1795612"
+        ],
+        "spl_id": [
+          "c9f87749-8dd5-41fd-b393-f63d45fd00ef"
+        ],
+        "spl_set_id": [
+          "085614c7-ada4-4e2c-87c0-c9bc2f18365a"
+        ],
+        "package_ndc": [
+          "0264-7510-00",
+          "0264-7510-10",
+          "0264-7510-20",
+          "0264-7520-00",
+          "0264-7520-10",
+          "0264-7520-20"
+        ],
+        "unii": [
+          "IY9XDZ35W2"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 10%, Injection, 10 g/100 mL (NDC 0264-7520-20)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    }
+  ]
+}

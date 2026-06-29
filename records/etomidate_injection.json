@@ -1,0 +1,1348 @@
+{
+  "drug_name": "Etomidate Injection",
+  "clinical_class": "Anesthesia",
+  "therapeutic_category": [
+    "Anesthesia"
+  ],
+  "record_count": 18,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [
+    "General Anesthetic [EPC]"
+  ],
+  "pharm_class_pe": [
+    "General Anesthesia [PE]"
+  ],
+  "substance_name": [
+    "ETOMIDATE"
+  ],
+  "marketed_products": [
+    "AMIDATE [Hospira, Inc., a Pfizer Company]",
+    "ETOMIDATE [Caplin Steriles, Ltd.]",
+    "ETOMIDATE [Eugia US LLC]",
+    "ETOMIDATE [Gland Pharma Limited]",
+    "ETOMIDATE [Hikma Pharmaceuticals USA, Inc.]",
+    "ETOMIDATE [Mylan Institutional, a Viatris Company]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "67457-903-20",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA201044"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-903",
+          "67457-902"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "25fc0aef-d4b3-4b33-897c-81cc7cdae470"
+        ],
+        "spl_set_id": [
+          "461e34d1-b862-4a02-9727-548c907aac48"
+        ],
+        "package_ndc": [
+          "67457-902-00",
+          "67457-902-10",
+          "67457-903-00",
+          "67457-903-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 67457-903-20)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0409-6695-02",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026. Shortage per Manufacturer: Manufacturing Delay.",
+      "openfda": {
+        "application_number": [
+          "NDA018227"
+        ],
+        "brand_name": [
+          "AMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6695"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008",
+          "1654009",
+          "1654011"
+        ],
+        "spl_id": [
+          "3f83ed21-1b60-486c-8c70-1d5aa7553404"
+        ],
+        "spl_set_id": [
+          "b7ed5bf8-ba75-44dc-8f81-96b4ad5766be"
+        ],
+        "package_ndc": [
+          "0409-6695-11",
+          "0409-6695-01",
+          "0409-6695-12",
+          "0409-6695-02"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Amidate, Injection, 2 mg/mL (NDC 0409-6695-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "65219-445-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-551-7176",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory; Marketed by Fresenius Kabi",
+      "openfda": {
+        "application_number": [
+          "ANDA215028"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-445",
+          "65219-447"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "446487f1-002e-41d3-846a-67570e797171",
+          "30488a7e-ea9e-4a27-95a9-a07149c50282"
+        ],
+        "spl_set_id": [
+          "f38fad46-f2dd-4692-a2a9-a13d0a717bf8",
+          "d07efb9e-5264-461d-96d8-e11fa71c5751"
+        ],
+        "package_ndc": [
+          "65219-445-12",
+          "65219-445-22",
+          "65219-445-01",
+          "65219-445-10",
+          "65219-447-02",
+          "65219-447-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2mg/1 mL (NDC 65219-445-10)",
+      "company_name": "Caplin Steriles, Ltd.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72572-160-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Distributed by Civica",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Civica, Inc."
+        ],
+        "product_ndc": [
+          "72572-160",
+          "72572-161"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "380f0c88-03f8-4cfa-8823-4766c2f7700c"
+        ],
+        "spl_set_id": [
+          "98002094-f065-4b5f-963f-2c34b5241316"
+        ],
+        "package_ndc": [
+          "72572-160-01",
+          "72572-160-10",
+          "72572-161-01",
+          "72572-161-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 72572-160-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "65219-447-20",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-551-7176",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory; Marketed by Fresenius Kabi",
+      "openfda": {
+        "application_number": [
+          "ANDA215028"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "65219-447",
+          "65219-445"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "30488a7e-ea9e-4a27-95a9-a07149c50282"
+        ],
+        "spl_set_id": [
+          "d07efb9e-5264-461d-96d8-e11fa71c5751"
+        ],
+        "package_ndc": [
+          "65219-445-01",
+          "65219-445-10",
+          "65219-447-02",
+          "65219-447-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2mg/mL (NDC 65219-447-20)",
+      "company_name": "Caplin Steriles, Ltd.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0143-9310-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Novaplus label",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9310",
+          "0143-9311"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "c15bd8c1-34e3-40f2-b31a-634136fe197c"
+        ],
+        "spl_set_id": [
+          "4312e3c3-34de-4cb3-8abd-c24d24a4bea1"
+        ],
+        "package_ndc": [
+          "0143-9310-01",
+          "0143-9310-10",
+          "0143-9311-01",
+          "0143-9311-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 0143-9310-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72572-161-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Distributed by Civica",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Civica, Inc."
+        ],
+        "product_ndc": [
+          "72572-161",
+          "72572-160"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "380f0c88-03f8-4cfa-8823-4766c2f7700c"
+        ],
+        "spl_set_id": [
+          "98002094-f065-4b5f-963f-2c34b5241316"
+        ],
+        "package_ndc": [
+          "72572-160-01",
+          "72572-160-10",
+          "72572-161-01",
+          "72572-161-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 72572-161-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0143-9506-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be available in the July 2026 timeframe.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9506",
+          "0143-9507"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "98560882-bfdf-404e-ab8b-3ee2a6875830"
+        ],
+        "spl_set_id": [
+          "75bf0494-7cb9-4e8a-8edd-af62f035d236"
+        ],
+        "package_ndc": [
+          "0143-9506-01",
+          "0143-9506-10",
+          "0143-9507-01",
+          "0143-9507-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 0143-9506-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72266-147-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Distributed by Fosun Pharma USA, Inc.. To order, contact: 833-291-9645.",
+      "openfda": {
+        "application_number": [
+          "ANDA209058"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE INJECTION"
+        ],
+        "manufacturer_name": [
+          "Fosun Pharma USA Inc"
+        ],
+        "product_ndc": [
+          "72266-147",
+          "72266-146"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "2b365133-b609-3285-e063-6394a90a69a6"
+        ],
+        "spl_set_id": [
+          "8b6c54d8-3f3f-4290-841c-976bea01086f"
+        ],
+        "package_ndc": [
+          "72266-146-01",
+          "72266-146-10",
+          "72266-147-01",
+          "72266-147-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 72266-147-10)",
+      "company_name": "Gland Pharma Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72485-508-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "908-803-2586",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory; Marketed by Armas Pharmaceuticals, Inc. 908-803-2586",
+      "openfda": {
+        "application_number": [
+          "ANDA215028"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Armas Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "72485-508",
+          "72485-509"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "7444860b-36c1-459d-94ba-d7301d9dc2ca"
+        ],
+        "spl_set_id": [
+          "75467058-da52-48fa-8d4e-e1025ec7d461"
+        ],
+        "package_ndc": [
+          "72485-508-01",
+          "72485-508-10",
+          "72485-509-01",
+          "72485-509-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/mL (NDC 72485-508-10)",
+      "company_name": "Caplin Steriles, Ltd.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "55150-222-20",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA206126"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-222",
+          "55150-221"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "278b160e-cdc4-451e-9405-cb001f443680"
+        ],
+        "spl_set_id": [
+          "0820f15a-046b-4185-a2b3-2e4051ee3d82"
+        ],
+        "package_ndc": [
+          "55150-221-10",
+          "55150-222-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 40 mg/20 mL (NDC 55150-222-20)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0143-9507-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Additional lots will be available in the July 2026 timeframe.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9507",
+          "0143-9506"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "98560882-bfdf-404e-ab8b-3ee2a6875830"
+        ],
+        "spl_set_id": [
+          "75bf0494-7cb9-4e8a-8edd-af62f035d236"
+        ],
+        "package_ndc": [
+          "0143-9506-01",
+          "0143-9506-10",
+          "0143-9507-01",
+          "0143-9507-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 0143-9507-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72485-509-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "908-803-2586",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory; Marketed by Armas Pharmaceuticals, Inc. 908-803-2586",
+      "openfda": {
+        "application_number": [
+          "ANDA215028"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Armas Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "72485-509",
+          "72485-508"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "7444860b-36c1-459d-94ba-d7301d9dc2ca"
+        ],
+        "spl_set_id": [
+          "75467058-da52-48fa-8d4e-e1025ec7d461"
+        ],
+        "package_ndc": [
+          "72485-508-01",
+          "72485-508-10",
+          "72485-509-01",
+          "72485-509-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/mL (NDC 72485-509-10)",
+      "company_name": "Caplin Steriles, Ltd.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0409-6695-01",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018227"
+        ],
+        "brand_name": [
+          "AMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6695"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008",
+          "1654009",
+          "1654011"
+        ],
+        "spl_id": [
+          "3f83ed21-1b60-486c-8c70-1d5aa7553404"
+        ],
+        "spl_set_id": [
+          "b7ed5bf8-ba75-44dc-8f81-96b4ad5766be"
+        ],
+        "package_ndc": [
+          "0409-6695-11",
+          "0409-6695-01",
+          "0409-6695-12",
+          "0409-6695-02"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Amidate, Injection, 2 mg/1 mL (NDC 0409-6695-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "55150-221-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "888-238-7880",
+      "availability": "Unavailable",
+      "related_info": "On backorder. Recovery: TBD. Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA206126"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-221",
+          "55150-222"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "278b160e-cdc4-451e-9405-cb001f443680"
+        ],
+        "spl_set_id": [
+          "0820f15a-046b-4185-a2b3-2e4051ee3d82"
+        ],
+        "package_ndc": [
+          "55150-221-10",
+          "55150-222-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 20 mg/10 mL (NDC 55150-221-10)",
+      "company_name": "Eugia US LLC",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "72266-146-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Distributed by Fosun Pharma USA, Inc.. To order, contact: 833-291-9645.",
+      "openfda": {
+        "application_number": [
+          "ANDA209058"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE INJECTION"
+        ],
+        "manufacturer_name": [
+          "Fosun Pharma USA Inc"
+        ],
+        "product_ndc": [
+          "72266-146",
+          "72266-147"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "2b365133-b609-3285-e063-6394a90a69a6"
+        ],
+        "spl_set_id": [
+          "8b6c54d8-3f3f-4290-841c-976bea01086f"
+        ],
+        "package_ndc": [
+          "72266-146-01",
+          "72266-146-10",
+          "72266-147-01",
+          "72266-147-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 72266-146-10)",
+      "company_name": "Gland Pharma Limited",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "67457-902-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA201044"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Mylan Institutional LLC"
+        ],
+        "product_ndc": [
+          "67457-902",
+          "67457-903"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "25fc0aef-d4b3-4b33-897c-81cc7cdae470"
+        ],
+        "spl_set_id": [
+          "461e34d1-b862-4a02-9727-548c907aac48"
+        ],
+        "package_ndc": [
+          "67457-902-00",
+          "67457-902-10",
+          "67457-903-00",
+          "67457-903-20"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 67457-902-10)",
+      "company_name": "Mylan Institutional, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/05/2022",
+      "package_ndc": "0143-9311-10",
+      "generic_name": "Etomidate Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Novaplus label",
+      "openfda": {
+        "application_number": [
+          "ANDA202354"
+        ],
+        "brand_name": [
+          "ETOMIDATE"
+        ],
+        "generic_name": [
+          "ETOMIDATE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0143-9311",
+          "0143-9310"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ETOMIDATE"
+        ],
+        "rxcui": [
+          "1654006",
+          "1654008"
+        ],
+        "spl_id": [
+          "c15bd8c1-34e3-40f2-b31a-634136fe197c"
+        ],
+        "spl_set_id": [
+          "4312e3c3-34de-4cb3-8abd-c24d24a4bea1"
+        ],
+        "package_ndc": [
+          "0143-9310-01",
+          "0143-9310-10",
+          "0143-9311-01",
+          "0143-9311-10"
+        ],
+        "nui": [
+          "N0000175975",
+          "N0000175681"
+        ],
+        "pharm_class_pe": [
+          "General Anesthesia [PE]"
+        ],
+        "pharm_class_epc": [
+          "General Anesthetic [EPC]"
+        ],
+        "unii": [
+          "Z22628B598"
+        ]
+      },
+      "update_date": "06/11/2026",
+      "therapeutic_category": [
+        "Anesthesia"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Etomidate, Injection, 2 mg/1 mL (NDC 0143-9311-10)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    }
+  ]
+}

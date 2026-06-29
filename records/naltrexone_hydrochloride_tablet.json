@@ -1,0 +1,923 @@
+{
+  "drug_name": "Naltrexone Hydrochloride Tablet",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction"
+  ],
+  "record_count": 15,
+  "distinct_statuses": [
+    "Resolved"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "NALTREXONE HYDROCHLORIDE"
+  ],
+  "marketed_products": [
+    "NALTREXONE HYDROCHLORIDE [Accord Healthcare Inc.]",
+    "NALTREXONE HYDROCHLORIDE [Chartwell Molecular Holdings LLC]",
+    "NALTREXONE HYDROCHLORIDE [Elite Laboratories, Inc.]",
+    "NALTREXONE HYDROCHLORIDE [SpecGx LLC]",
+    "NALTREXONE HYDROCHLORIDE [Sun Pharmaceutical Industries, Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "47335-326-18",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-818-4555",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA090356"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-326"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "536e22b1-cd99-a64a-e063-6394a90adc92"
+        ],
+        "spl_set_id": [
+          "0f30f885-d0cd-4fa6-a8e0-142f08a56792"
+        ],
+        "package_ndc": [
+          "47335-326-83",
+          "47335-326-88",
+          "47335-326-08",
+          "47335-326-18"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 47335-326-18)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "68094-909-30",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Precision Dose Inc."
+        ],
+        "product_ndc": [
+          "68094-909"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "efc0724d-4c6e-4974-928c-fd50774f5980"
+        ],
+        "spl_set_id": [
+          "b09b4b5e-795a-48e7-b7cc-2e29f41c5660"
+        ],
+        "package_ndc": [
+          "68094-909-30",
+          "68094-909-50"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 68094-909-30)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "47335-326-88",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-818-4555",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA090356"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-326"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "536e22b1-cd99-a64a-e063-6394a90adc92"
+        ],
+        "spl_set_id": [
+          "0f30f885-d0cd-4fa6-a8e0-142f08a56792"
+        ],
+        "package_ndc": [
+          "47335-326-83",
+          "47335-326-88",
+          "47335-326-08",
+          "47335-326-18"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 47335-326-88)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "51224-206-50",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "TAGI Pharma Inc."
+        ],
+        "product_ndc": [
+          "51224-206"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "75a00517-674b-4e87-b37b-598486aedf03"
+        ],
+        "spl_set_id": [
+          "60276f5c-657a-4b60-bcd0-44234903d7e0"
+        ],
+        "package_ndc": [
+          "51224-206-30",
+          "51224-206-50"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 51224-206-50)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "64850-300-01",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Elite Laboratories, Inc."
+        ],
+        "product_ndc": [
+          "64850-300"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "ce3d9c35-a4f0-43ab-862d-2b5def348737"
+        ],
+        "spl_set_id": [
+          "5f188bdc-2009-43aa-ad32-f06dbfac2642"
+        ],
+        "package_ndc": [
+          "64850-300-30",
+          "64850-300-01"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 64850-300-01)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "16729-081-01",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "866-941-7875, option 2",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA091205"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare, Inc."
+        ],
+        "product_ndc": [
+          "16729-081"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "424db74c-6c0f-1eb3-e063-6294a90a7db8"
+        ],
+        "spl_set_id": [
+          "49aa3d6d-2270-4615-aafa-b440859ab870"
+        ],
+        "package_ndc": [
+          "16729-081-10",
+          "16729-081-01",
+          "16729-081-16",
+          "16729-081-17"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 16729-081-01)",
+      "company_name": "Accord Healthcare Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "0406-1170-01",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-325-8888",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076264"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "SpecGx LLC"
+        ],
+        "product_ndc": [
+          "0406-1170"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "9ed13551-325e-4b82-a266-72fc89ed27dc"
+        ],
+        "spl_set_id": [
+          "06ff2d5a-e62b-4fa4-bbdb-01938535bc65"
+        ],
+        "package_ndc": [
+          "0406-1170-03",
+          "0406-1170-01"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 0406-1170-01)",
+      "company_name": "SpecGx LLC",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "62135-242-60",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "845-268-5000 Ext. 510",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA207905"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Chartwell RX, LLC"
+        ],
+        "product_ndc": [
+          "62135-242"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "549b89e5-cdb5-6f77-e063-6394a90a58c7"
+        ],
+        "spl_set_id": [
+          "adb7c4dc-221a-4d91-9687-0d78913a92ad"
+        ],
+        "package_ndc": [
+          "62135-242-30",
+          "62135-242-60",
+          "62135-242-90"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 62135-242-60)",
+      "company_name": "Chartwell Molecular Holdings LLC",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "64850-300-30",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Elite Laboratories, Inc."
+        ],
+        "product_ndc": [
+          "64850-300"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "ce3d9c35-a4f0-43ab-862d-2b5def348737"
+        ],
+        "spl_set_id": [
+          "5f188bdc-2009-43aa-ad32-f06dbfac2642"
+        ],
+        "package_ndc": [
+          "64850-300-30",
+          "64850-300-01"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 64850-300-30)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "0406-1170-03",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-325-8888",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076264"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "SpecGx LLC"
+        ],
+        "product_ndc": [
+          "0406-1170"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "9ed13551-325e-4b82-a266-72fc89ed27dc"
+        ],
+        "spl_set_id": [
+          "06ff2d5a-e62b-4fa4-bbdb-01938535bc65"
+        ],
+        "package_ndc": [
+          "0406-1170-03",
+          "0406-1170-01"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 0406-1170-03)",
+      "company_name": "SpecGx LLC",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "47335-326-83",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-818-4555",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA090356"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-326"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "536e22b1-cd99-a64a-e063-6394a90adc92"
+        ],
+        "spl_set_id": [
+          "0f30f885-d0cd-4fa6-a8e0-142f08a56792"
+        ],
+        "package_ndc": [
+          "47335-326-83",
+          "47335-326-88",
+          "47335-326-08",
+          "47335-326-18"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 47335-326-83)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "68094-909-50",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Precision Dose Inc."
+        ],
+        "product_ndc": [
+          "68094-909"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "efc0724d-4c6e-4974-928c-fd50774f5980"
+        ],
+        "spl_set_id": [
+          "b09b4b5e-795a-48e7-b7cc-2e29f41c5660"
+        ],
+        "package_ndc": [
+          "68094-909-30",
+          "68094-909-50"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 68094-909-50)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "16729-081-10",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "866-941-7857, option 2",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA091205"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Accord Healthcare, Inc."
+        ],
+        "product_ndc": [
+          "16729-081"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "424db74c-6c0f-1eb3-e063-6294a90a7db8"
+        ],
+        "spl_set_id": [
+          "49aa3d6d-2270-4615-aafa-b440859ab870"
+        ],
+        "package_ndc": [
+          "16729-081-10",
+          "16729-081-01",
+          "16729-081-16",
+          "16729-081-17"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 16729-081-10)",
+      "company_name": "Accord Healthcare Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "51224-206-30",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "888-852-6657",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075274"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "TAGI Pharma Inc."
+        ],
+        "product_ndc": [
+          "51224-206"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "75a00517-674b-4e87-b37b-598486aedf03"
+        ],
+        "spl_set_id": [
+          "60276f5c-657a-4b60-bcd0-44234903d7e0"
+        ],
+        "package_ndc": [
+          "51224-206-30",
+          "51224-206-50"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 51224-206-30)",
+      "company_name": "Elite Laboratories, Inc.",
+      "status": "Resolved"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "02/29/2024",
+      "change_date": "02/11/2026",
+      "package_ndc": "47335-326-08",
+      "generic_name": "Naltrexone Hydrochloride Tablet",
+      "contact_info": "800-818-4555",
+      "resolved_note": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA090356"
+        ],
+        "brand_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-326"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "NALTREXONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1483744"
+        ],
+        "spl_id": [
+          "536e22b1-cd99-a64a-e063-6394a90adc92"
+        ],
+        "spl_set_id": [
+          "0f30f885-d0cd-4fa6-a8e0-142f08a56792"
+        ],
+        "package_ndc": [
+          "47335-326-83",
+          "47335-326-88",
+          "47335-326-08",
+          "47335-326-18"
+        ],
+        "unii": [
+          "Z6375YW9SF"
+        ]
+      },
+      "update_date": "02/11/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Naltrexone Hydrochloride, Tablet, 50 mg (NDC 47335-326-08)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "status": "Resolved"
+    }
+  ]
+}

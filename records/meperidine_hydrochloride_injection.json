@@ -1,0 +1,647 @@
+{
+  "drug_name": "Meperidine Hydrochloride Injection",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction"
+  ],
+  "record_count": 10,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [],
+  "marketed_products": [
+    "DEMEROL [Hospira, Inc., a Pfizer Company]",
+    "MEPERIDINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
+    "[Hospira, Inc., a Pfizer Company]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1418-01",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; Shortage per Manufacturer: Manufacturing Delay",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 50 mg/1 mL (NDC 0409-1418-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1176-30",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA021171"
+        ],
+        "brand_name": [
+          "DEMEROL"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1176",
+          "0409-1181",
+          "0409-1178",
+          "0409-1179",
+          "0409-1180",
+          "0409-1362",
+          "0409-1418"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "860792",
+          "861463",
+          "861473",
+          "861493",
+          "861494",
+          "861522",
+          "861529",
+          "861617",
+          "1242106",
+          "1242503",
+          "2539186",
+          "2539188",
+          "2539191",
+          "2539192"
+        ],
+        "spl_id": [
+          "c1704eaf-f0a8-4ba3-89a1-2836ba7e5ee6"
+        ],
+        "spl_set_id": [
+          "b31d1308-28c3-43f4-e0a6-2f3ed76b8975"
+        ],
+        "package_ndc": [
+          "0409-1181-30",
+          "0409-1176-03",
+          "0409-1176-30",
+          "0409-1178-03",
+          "0409-1178-30",
+          "0409-1179-03",
+          "0409-1179-30",
+          "0409-1180-59",
+          "0409-1180-69",
+          "0409-1362-11",
+          "0409-1362-01",
+          "0409-1418-11",
+          "0409-1418-01"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 25 mg/1 mL (NDC 0409-1176-30)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1362-01",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; Shortage per Manufacturer: Manufacturing Delay",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 25 mg/1 mL (NDC 0409-1362-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0641-6052-25",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled to be manufactured.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA080445"
+        ],
+        "brand_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6052",
+          "0641-6053",
+          "0641-6054"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "861476",
+          "1665685",
+          "1665697"
+        ],
+        "spl_id": [
+          "9566d54d-7343-4695-94ff-8b5f2d384c81"
+        ],
+        "spl_set_id": [
+          "e0e998da-f056-4fce-be8e-ed60cf3b461b"
+        ],
+        "package_ndc": [
+          "0641-6053-01",
+          "0641-6053-25",
+          "0641-6054-01",
+          "0641-6054-25",
+          "0641-6052-01",
+          "0641-6052-25"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Meperidine Hydrochloride, Injection, 25 mg/1 mL (NDC 0641-6052-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1178-30",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021171"
+        ],
+        "brand_name": [
+          "DEMEROL"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1178",
+          "0409-1181",
+          "0409-1176",
+          "0409-1179",
+          "0409-1180",
+          "0409-1362",
+          "0409-1418"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "860792",
+          "861463",
+          "861473",
+          "861493",
+          "861494",
+          "861522",
+          "861529",
+          "861617",
+          "1242106",
+          "1242503",
+          "2539186",
+          "2539188",
+          "2539191",
+          "2539192"
+        ],
+        "spl_id": [
+          "c1704eaf-f0a8-4ba3-89a1-2836ba7e5ee6"
+        ],
+        "spl_set_id": [
+          "b31d1308-28c3-43f4-e0a6-2f3ed76b8975"
+        ],
+        "package_ndc": [
+          "0409-1181-30",
+          "0409-1176-03",
+          "0409-1176-30",
+          "0409-1178-03",
+          "0409-1178-30",
+          "0409-1179-03",
+          "0409-1179-30",
+          "0409-1180-59",
+          "0409-1180-69",
+          "0409-1362-11",
+          "0409-1362-01",
+          "0409-1418-11",
+          "0409-1418-01"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 50 mg/1 mL (NDC 0409-1178-30)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1179-30",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA021171"
+        ],
+        "brand_name": [
+          "DEMEROL"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1179",
+          "0409-1181",
+          "0409-1176",
+          "0409-1178",
+          "0409-1180",
+          "0409-1362",
+          "0409-1418"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "860792",
+          "861463",
+          "861473",
+          "861493",
+          "861494",
+          "861522",
+          "861529",
+          "861617",
+          "1242106",
+          "1242503",
+          "2539186",
+          "2539188",
+          "2539191",
+          "2539192"
+        ],
+        "spl_id": [
+          "c1704eaf-f0a8-4ba3-89a1-2836ba7e5ee6"
+        ],
+        "spl_set_id": [
+          "b31d1308-28c3-43f4-e0a6-2f3ed76b8975"
+        ],
+        "package_ndc": [
+          "0409-1181-30",
+          "0409-1176-03",
+          "0409-1176-30",
+          "0409-1178-03",
+          "0409-1178-30",
+          "0409-1179-03",
+          "0409-1179-30",
+          "0409-1180-59",
+          "0409-1180-69",
+          "0409-1362-11",
+          "0409-1362-01",
+          "0409-1418-11",
+          "0409-1418-01"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 75 mg/1 mL (NDC 0409-1179-30)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1181-30",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA021171"
+        ],
+        "brand_name": [
+          "DEMEROL"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-1181",
+          "0409-1176",
+          "0409-1178",
+          "0409-1179",
+          "0409-1180",
+          "0409-1362",
+          "0409-1418"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "860792",
+          "861463",
+          "861473",
+          "861493",
+          "861494",
+          "861522",
+          "861529",
+          "861617",
+          "1242106",
+          "1242503",
+          "2539186",
+          "2539188",
+          "2539191",
+          "2539192"
+        ],
+        "spl_id": [
+          "c1704eaf-f0a8-4ba3-89a1-2836ba7e5ee6"
+        ],
+        "spl_set_id": [
+          "b31d1308-28c3-43f4-e0a6-2f3ed76b8975"
+        ],
+        "package_ndc": [
+          "0409-1181-30",
+          "0409-1176-03",
+          "0409-1176-30",
+          "0409-1178-03",
+          "0409-1178-30",
+          "0409-1179-03",
+          "0409-1179-30",
+          "0409-1180-59",
+          "0409-1180-69",
+          "0409-1362-11",
+          "0409-1362-01",
+          "0409-1418-11",
+          "0409-1418-01"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 50 mg/1 mL (NDC 0409-1181-30)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0641-6054-25",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA080445"
+        ],
+        "brand_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6054",
+          "0641-6053",
+          "0641-6052"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "861476",
+          "1665685",
+          "1665697"
+        ],
+        "spl_id": [
+          "9566d54d-7343-4695-94ff-8b5f2d384c81"
+        ],
+        "spl_set_id": [
+          "e0e998da-f056-4fce-be8e-ed60cf3b461b"
+        ],
+        "package_ndc": [
+          "0641-6053-01",
+          "0641-6053-25",
+          "0641-6054-01",
+          "0641-6054-25",
+          "0641-6052-01",
+          "0641-6052-25"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Meperidine Hydrochloride, Injection, 100 mg/1 mL (NDC 0641-6054-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0409-1180-69",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD; Shortage per Manufacturer: Manufacturing Delay",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Demerol, Injection, 100 mg/1 mL (NDC 0409-1180-69)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "05/30/2025",
+      "package_ndc": "0641-6053-25",
+      "generic_name": "Meperidine Hydrochloride Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Available",
+      "related_info": "Additional lots are scheduled to be manufactured.  Product will be made available as it is released.",
+      "openfda": {
+        "application_number": [
+          "ANDA080445"
+        ],
+        "brand_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6053",
+          "0641-6054",
+          "0641-6052"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "MEPERIDINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "861476",
+          "1665685",
+          "1665697"
+        ],
+        "spl_id": [
+          "9566d54d-7343-4695-94ff-8b5f2d384c81"
+        ],
+        "spl_set_id": [
+          "e0e998da-f056-4fce-be8e-ed60cf3b461b"
+        ],
+        "package_ndc": [
+          "0641-6053-01",
+          "0641-6053-25",
+          "0641-6054-01",
+          "0641-6054-25",
+          "0641-6052-01",
+          "0641-6052-25"
+        ],
+        "unii": [
+          "N8E7F7Q170"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Meperidine Hydrochloride, Injection, 50 mg/1 mL (NDC 0641-6053-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "status": "Current"
+    }
+  ]
+}

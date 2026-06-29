@@ -1,0 +1,1623 @@
+{
+  "drug_name": "Ketorolac Tromethamine Injection",
+  "clinical_class": "Analgesia/Addiction",
+  "therapeutic_category": [
+    "Analgesia/Addiction"
+  ],
+  "record_count": 25,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "KETOROLAC TROMETHAMINE"
+  ],
+  "marketed_products": [
+    "KETOROLAC TROMETHAMINE [Alembic Pharmaceuticals]",
+    "KETOROLAC TROMETHAMINE [Baxter Healthcare]",
+    "KETOROLAC TROMETHAMINE [Fresenius Kabi USA, LLC]",
+    "KETOROLAC TROMETHAMINE [Gland Pharma Limited]",
+    "KETOROLAC TROMETHAMINE [Hikma Pharmaceuticals USA, Inc.]",
+    "KETOROLAC TROMETHAMINE [Hospira, Inc., a Pfizer Company]",
+    "KETOROLAC TROMETHAMINE [Sagent Pharmaceuticals]",
+    "[Gland Pharma Limited]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "62332-600-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "908-393-9604",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214456"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Alembic Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "62332-600",
+          "62332-599",
+          "62332-601"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "9030f496-5021-4454-ac16-dbb376315608"
+        ],
+        "spl_set_id": [
+          "419cf756-3c96-4bb8-ae96-6aea5a5f3afd"
+        ],
+        "package_ndc": [
+          "62332-599-01",
+          "62332-599-25",
+          "62332-600-01",
+          "62332-600-25",
+          "62332-601-02",
+          "62332-601-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/15/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 62332-600-25)",
+      "company_name": "Alembic Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "63323-162-02",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release August 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "ANDA075784"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-162",
+          "63323-161"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "2b1c6066-d9e0-40a0-ade5-776fc35a3626",
+          "55ed7afb-db66-4b28-939b-db45b55bf058",
+          "ab476c4c-2c72-47b1-bf42-7a89703b0dd4"
+        ],
+        "spl_set_id": [
+          "ccf905ca-e164-4779-9485-2d139c821bad",
+          "950b7295-3f68-4027-ac2b-2f7d0f5f8ef9",
+          "d1920335-8e45-4960-b6e9-e6f1f9e6820c"
+        ],
+        "package_ndc": [
+          "63323-161-41",
+          "63323-161-16",
+          "63323-162-43",
+          "63323-162-16",
+          "63323-162-45",
+          "63323-162-26",
+          "63323-161-21",
+          "63323-161-12",
+          "63323-162-23",
+          "63323-162-12",
+          "63323-162-25",
+          "63323-162-14",
+          "63323-161-00",
+          "63323-161-01",
+          "63323-162-11",
+          "63323-162-51",
+          "63323-162-00",
+          "63323-162-01",
+          "63323-162-03",
+          "63323-162-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 63323-162-02)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "72266-118-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Distributed by Fosun Pharma USA, Inc.. To order, contact: 833-291-9645.",
+      "openfda": {
+        "application_number": [
+          "ANDA204216"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "FOSUN PHARMA USA INC"
+        ],
+        "product_ndc": [
+          "72266-118",
+          "72266-234",
+          "72266-119"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "4dc7a413-f46f-2537-e063-6294a90a9b8c"
+        ],
+        "spl_set_id": [
+          "1aae6a4d-0909-4672-aa26-e3f2d8c4d413"
+        ],
+        "package_ndc": [
+          "72266-234-01",
+          "72266-234-25",
+          "72266-118-01",
+          "72266-118-25",
+          "72266-119-01",
+          "72266-119-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 72266-118-25)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "70860-701-03",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Athenex is not active, supplying through Sagent NDC 25021-701-01",
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 70860-701-03)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "76045-107-10",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA203242"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "76045-107",
+          "76045-104",
+          "76045-105",
+          "76045-209"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860113",
+          "860114",
+          "860115"
+        ],
+        "spl_id": [
+          "0dab642d-7fcf-4301-8ac9-10e64a040c6b"
+        ],
+        "spl_set_id": [
+          "3d88cbe6-5230-47aa-80af-0c41283d1f00"
+        ],
+        "package_ndc": [
+          "76045-104-10",
+          "76045-105-20",
+          "76045-107-10",
+          "76045-209-00",
+          "76045-209-10"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 76045-107-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "70860-701-04",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Athenex is not active, supplying through Sagent NDC 25021-701-02",
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 70860-701-04)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "0338-0069-10",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: December 2026",
+      "openfda": {
+        "application_number": [
+          "ANDA209900"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0069",
+          "0338-0072",
+          "0338-0076"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "2da4dd8a-1b18-481d-b733-9c031d9ea7e3"
+        ],
+        "spl_set_id": [
+          "4b58836d-9d58-4539-9691-9e11c505ef2a"
+        ],
+        "package_ndc": [
+          "0338-0069-10",
+          "0338-0072-25",
+          "0338-0076-10"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 0338-0069-10)",
+      "company_name": "Baxter Healthcare",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "62332-601-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "908-393-9604",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214456"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Alembic Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "62332-601",
+          "62332-599",
+          "62332-600"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "9030f496-5021-4454-ac16-dbb376315608"
+        ],
+        "spl_set_id": [
+          "419cf756-3c96-4bb8-ae96-6aea5a5f3afd"
+        ],
+        "package_ndc": [
+          "62332-599-01",
+          "62332-599-25",
+          "62332-600-01",
+          "62332-600-25",
+          "62332-601-02",
+          "62332-601-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/15/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 60 mg/2 mL (NDC 62332-601-25)",
+      "company_name": "Alembic Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "76045-104-10",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA203242"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "76045-104",
+          "76045-105",
+          "76045-107",
+          "76045-209"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860113",
+          "860114",
+          "860115"
+        ],
+        "spl_id": [
+          "0dab642d-7fcf-4301-8ac9-10e64a040c6b"
+        ],
+        "spl_set_id": [
+          "3d88cbe6-5230-47aa-80af-0c41283d1f00"
+        ],
+        "package_ndc": [
+          "76045-104-10",
+          "76045-105-20",
+          "76045-107-10",
+          "76045-209-00",
+          "76045-209-10"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 76045-104-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "0409-3796-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA074802"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3796",
+          "0409-3793",
+          "0409-3795"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "572e3ce2-a27c-4a65-9593-84666518ddca"
+        ],
+        "spl_set_id": [
+          "8accbb78-fc64-45d5-69b0-35c23a1d2a2e"
+        ],
+        "package_ndc": [
+          "0409-3793-19",
+          "0409-3793-01",
+          "0409-3793-25",
+          "0409-3795-19",
+          "0409-3795-01",
+          "0409-3795-25",
+          "0409-3796-19",
+          "0409-3796-01",
+          "0409-3796-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 60 mg/2 mL (30 mg/mL) (NDC 0409-3796-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "25021-701-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA204216"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-701",
+          "25021-700"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "cb23332a-48fa-458b-93ab-c4eef189a051"
+        ],
+        "spl_set_id": [
+          "62591551-a644-4b2c-a0de-982e906fabc3"
+        ],
+        "package_ndc": [
+          "25021-700-01",
+          "25021-701-01",
+          "25021-701-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-01)",
+      "company_name": "Sagent Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "76045-105-20",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA203242"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "76045-105",
+          "76045-104",
+          "76045-107",
+          "76045-209"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860113",
+          "860114",
+          "860115"
+        ],
+        "spl_id": [
+          "0dab642d-7fcf-4301-8ac9-10e64a040c6b"
+        ],
+        "spl_set_id": [
+          "3d88cbe6-5230-47aa-80af-0c41283d1f00"
+        ],
+        "package_ndc": [
+          "76045-104-10",
+          "76045-105-20",
+          "76045-107-10",
+          "76045-209-00",
+          "76045-209-10"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 60 mg/2 mL (NDC 76045-105-20)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "0409-3793-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: December 2027; NEW NDC AVAILABLE",
+      "openfda": {
+        "application_number": [
+          "ANDA074802"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3793",
+          "0409-3795",
+          "0409-3796"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "572e3ce2-a27c-4a65-9593-84666518ddca"
+        ],
+        "spl_set_id": [
+          "8accbb78-fc64-45d5-69b0-35c23a1d2a2e"
+        ],
+        "package_ndc": [
+          "0409-3793-19",
+          "0409-3793-01",
+          "0409-3793-25",
+          "0409-3795-19",
+          "0409-3795-01",
+          "0409-3795-25",
+          "0409-3796-19",
+          "0409-3796-01",
+          "0409-3796-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 0409-3793-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "0641-6041-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA075772"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6041",
+          "0641-6043",
+          "0641-6042"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "25d6c438-45d2-4162-91c2-b5caa0f86bf3"
+        ],
+        "spl_set_id": [
+          "0c2c75c9-ed7b-46a8-9543-429bf2d8f090"
+        ],
+        "package_ndc": [
+          "0641-6043-01",
+          "0641-6043-25",
+          "0641-6042-01",
+          "0641-6042-25",
+          "0641-6041-01",
+          "0641-6041-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 0641-6041-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "25021-700-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA204216"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-700",
+          "25021-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "cb23332a-48fa-458b-93ab-c4eef189a051"
+        ],
+        "spl_set_id": [
+          "62591551-a644-4b2c-a0de-982e906fabc3"
+        ],
+        "package_ndc": [
+          "25021-700-01",
+          "25021-701-01",
+          "25021-701-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 25021-700-01)",
+      "company_name": "Sagent Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "62332-599-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "908-393-9604",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA214456"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Alembic Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "62332-599",
+          "62332-600",
+          "62332-601"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "9030f496-5021-4454-ac16-dbb376315608"
+        ],
+        "spl_set_id": [
+          "419cf756-3c96-4bb8-ae96-6aea5a5f3afd"
+        ],
+        "package_ndc": [
+          "62332-599-01",
+          "62332-599-25",
+          "62332-600-01",
+          "62332-600-25",
+          "62332-601-02",
+          "62332-601-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/15/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 62332-599-25)",
+      "company_name": "Alembic Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "0409-3795-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "ANDA074802"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-3795",
+          "0409-3793",
+          "0409-3796"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "572e3ce2-a27c-4a65-9593-84666518ddca"
+        ],
+        "spl_set_id": [
+          "8accbb78-fc64-45d5-69b0-35c23a1d2a2e"
+        ],
+        "package_ndc": [
+          "0409-3793-19",
+          "0409-3793-01",
+          "0409-3793-25",
+          "0409-3795-19",
+          "0409-3795-01",
+          "0409-3795-25",
+          "0409-3796-19",
+          "0409-3796-01",
+          "0409-3796-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 0409-3795-01)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "72266-119-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Distributed by Fosun Pharma USA, Inc.. To order, contact: 833-291-9645.",
+      "openfda": {
+        "application_number": [
+          "ANDA204216"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "FOSUN PHARMA USA INC"
+        ],
+        "product_ndc": [
+          "72266-119",
+          "72266-234",
+          "72266-118"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "4dc7a413-f46f-2537-e063-6294a90a9b8c"
+        ],
+        "spl_set_id": [
+          "1aae6a4d-0909-4672-aa26-e3f2d8c4d413"
+        ],
+        "package_ndc": [
+          "72266-234-01",
+          "72266-234-25",
+          "72266-118-01",
+          "72266-118-25",
+          "72266-119-01",
+          "72266-119-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 72266-119-25)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/26/2018",
+      "package_ndc": "25021-701-02",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "866-625-1618",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA204216"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-701",
+          "25021-700"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "cb23332a-48fa-458b-93ab-c4eef189a051"
+        ],
+        "spl_set_id": [
+          "62591551-a644-4b2c-a0de-982e906fabc3"
+        ],
+        "package_ndc": [
+          "25021-700-01",
+          "25021-701-01",
+          "25021-701-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "05/20/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-02)",
+      "company_name": "Sagent Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "0338-0072-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: September 2026",
+      "openfda": {
+        "application_number": [
+          "ANDA209900"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0072",
+          "0338-0069",
+          "0338-0076"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "2da4dd8a-1b18-481d-b733-9c031d9ea7e3"
+        ],
+        "spl_set_id": [
+          "4b58836d-9d58-4539-9691-9e11c505ef2a"
+        ],
+        "package_ndc": [
+          "0338-0069-10",
+          "0338-0072-25",
+          "0338-0076-10"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 0338-0072-25)",
+      "company_name": "Baxter Healthcare",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "63323-162-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Unavailable",
+      "related_info": "Next release July 2026. Check wholesalers for inventory.",
+      "openfda": {
+        "application_number": [
+          "ANDA075784"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-162",
+          "63323-161"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "2b1c6066-d9e0-40a0-ade5-776fc35a3626",
+          "55ed7afb-db66-4b28-939b-db45b55bf058",
+          "ab476c4c-2c72-47b1-bf42-7a89703b0dd4"
+        ],
+        "spl_set_id": [
+          "ccf905ca-e164-4779-9485-2d139c821bad",
+          "950b7295-3f68-4027-ac2b-2f7d0f5f8ef9",
+          "d1920335-8e45-4960-b6e9-e6f1f9e6820c"
+        ],
+        "package_ndc": [
+          "63323-161-41",
+          "63323-161-16",
+          "63323-162-43",
+          "63323-162-16",
+          "63323-162-45",
+          "63323-162-26",
+          "63323-161-21",
+          "63323-161-12",
+          "63323-162-23",
+          "63323-162-12",
+          "63323-162-25",
+          "63323-162-14",
+          "63323-161-00",
+          "63323-161-01",
+          "63323-162-11",
+          "63323-162-51",
+          "63323-162-00",
+          "63323-162-01",
+          "63323-162-03",
+          "63323-162-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 63323-162-01)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "shortage_reason": "Delay in shipping of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "0641-6043-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA075772"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6043",
+          "0641-6042",
+          "0641-6041"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "25d6c438-45d2-4162-91c2-b5caa0f86bf3"
+        ],
+        "spl_set_id": [
+          "0c2c75c9-ed7b-46a8-9543-429bf2d8f090"
+        ],
+        "package_ndc": [
+          "0641-6043-01",
+          "0641-6043-25",
+          "0641-6042-01",
+          "0641-6042-25",
+          "0641-6041-01",
+          "0641-6041-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 0641-6043-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "06/06/2018",
+      "package_ndc": "0641-6042-25",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "800-631-2174",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "ANDA075772"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0641-6042",
+          "0641-6043",
+          "0641-6041"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "25d6c438-45d2-4162-91c2-b5caa0f86bf3"
+        ],
+        "spl_set_id": [
+          "0c2c75c9-ed7b-46a8-9543-429bf2d8f090"
+        ],
+        "package_ndc": [
+          "0641-6043-01",
+          "0641-6043-25",
+          "0641-6042-01",
+          "0641-6042-25",
+          "0641-6041-01",
+          "0641-6041-25"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 0641-6042-25)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "70860-700-02",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "833-291-9645",
+      "availability": "Available",
+      "related_info": "Athenex is not active, supplying through Sagent NDC  25021-700-01",
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 70860-700-02)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/23/2018",
+      "package_ndc": "63323-161-01",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "contact_info": "888-386-1300",
+      "availability": "Available",
+      "related_info": "Check wholesalers for inventory",
+      "openfda": {
+        "application_number": [
+          "ANDA075784"
+        ],
+        "brand_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "generic_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-161",
+          "63323-162"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "KETOROLAC TROMETHAMINE"
+        ],
+        "rxcui": [
+          "860092",
+          "1665459",
+          "1665461"
+        ],
+        "spl_id": [
+          "2b1c6066-d9e0-40a0-ade5-776fc35a3626",
+          "55ed7afb-db66-4b28-939b-db45b55bf058",
+          "ab476c4c-2c72-47b1-bf42-7a89703b0dd4"
+        ],
+        "spl_set_id": [
+          "ccf905ca-e164-4779-9485-2d139c821bad",
+          "950b7295-3f68-4027-ac2b-2f7d0f5f8ef9",
+          "d1920335-8e45-4960-b6e9-e6f1f9e6820c"
+        ],
+        "package_ndc": [
+          "63323-161-41",
+          "63323-161-16",
+          "63323-162-43",
+          "63323-162-16",
+          "63323-162-45",
+          "63323-162-26",
+          "63323-161-21",
+          "63323-161-12",
+          "63323-162-23",
+          "63323-162-12",
+          "63323-162-25",
+          "63323-162-14",
+          "63323-161-00",
+          "63323-161-01",
+          "63323-162-11",
+          "63323-162-51",
+          "63323-162-00",
+          "63323-162-01",
+          "63323-162-03",
+          "63323-162-02"
+        ],
+        "unii": [
+          "4EVE5946BQ"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 63323-161-01)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "Current"
+    }
+  ]
+}

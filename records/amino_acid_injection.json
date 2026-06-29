@@ -1,0 +1,1703 @@
+{
+  "drug_name": "Amino Acid Injection",
+  "clinical_class": "Gastroenterology",
+  "therapeutic_category": [
+    "Gastroenterology"
+  ],
+  "record_count": 16,
+  "distinct_statuses": [
+    "Current"
+  ],
+  "pharm_class_epc": [
+    "Amino Acid [EPC]"
+  ],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "ALANINE",
+    "ARGININE",
+    "ASPARTIC ACID",
+    "CYSTEINE HYDROCHLORIDE",
+    "GLUTAMIC ACID",
+    "GLYCINE",
+    "HISTIDINE",
+    "ISOLEUCINE",
+    "LEUCINE",
+    "LYSINE ACETATE",
+    "METHIONINE",
+    "PHENYLALANINE",
+    "PROLINE",
+    "SERINE",
+    "TAURINE",
+    "THREONINE",
+    "TRYPTOPHAN",
+    "TYROSINE",
+    "VALINE"
+  ],
+  "marketed_products": [
+    "AMINOSYN II [Otsuka ICU Medical LLC]",
+    "AMINOSYN-PF [Otsuka ICU Medical LLC]",
+    "CLINISOL [Baxter Healthcare]",
+    "PLENAMINE [B. Braun Medical Inc.]",
+    "PREMASOL - SULFITE-FREE (AMINO ACID) [Baxter Healthcare]",
+    "PROSOL [Baxter Healthcare]",
+    "TRAVASOL [Baxter Healthcare]",
+    "TROPHAMINE [B. Braun Medical Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-1130-04",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075880"
+        ],
+        "brand_name": [
+          "PREMASOL - SULFITE-FREE (AMINO ACID)"
+        ],
+        "generic_name": [
+          "LEUCINE, LYSINE, ISOLEUCINE, VALINE, HISTIDINE, PHENYLALANINE, THREONINE, METHIONINE, TRYPTOPHAN, TYROSINE, N-ACETYL-TYROSINE, ARGININE, PROLINE, ALANINE, GLUTAMIC ACIDE, SERINE, GLYCINE, ASPARTIC ACID, TAURINE, CYSTEINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "0338-1130",
+          "0338-1131"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "CYSTEINE HYDROCHLORIDE",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801395",
+          "801398",
+          "801403",
+          "801405"
+        ],
+        "spl_id": [
+          "c874a813-b145-4f7f-833e-97d6c4dd727c"
+        ],
+        "spl_set_id": [
+          "9afdcc3e-0d06-47f4-86ca-40da48b2b02b"
+        ],
+        "package_ndc": [
+          "0338-1130-03",
+          "0338-1130-04",
+          "0338-1130-06",
+          "0338-1131-03"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "ZT934N0X4W",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Premasol 10% Sulfite Free in VIAFLEX Plastic Container, Injection, 0.1 (NDC 0338-1130-04)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0264-4500-05",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA091112"
+        ],
+        "brand_name": [
+          "PLENAMINE"
+        ],
+        "generic_name": [
+          "LYSINE ACETATE, LEUCINE, PHENYLALANINE, VALINE, ISOLEUCINE, METHIONINE, THREONINE, TRYPTOPHAN, ALANINE, ARGININE, GLYCINE, HISTIDINE, PROLINE, GLUTAMIC ACID, SERINE, ASPARTIC ACID, AND TYROSINE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-4500"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800584",
+          "1601982"
+        ],
+        "spl_id": [
+          "905f7c55-bf0d-4150-90ef-e8f1a5455bc1"
+        ],
+        "spl_set_id": [
+          "a3244d1a-45b0-4e4c-bd96-f0632d761a1f"
+        ],
+        "package_ndc": [
+          "0264-4500-00",
+          "0264-4500-05"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/02/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Plenamine, Injection, 0.15 (NDC 0264-4500-05)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0264-4500-00",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA091112"
+        ],
+        "brand_name": [
+          "PLENAMINE"
+        ],
+        "generic_name": [
+          "LYSINE ACETATE, LEUCINE, PHENYLALANINE, VALINE, ISOLEUCINE, METHIONINE, THREONINE, TRYPTOPHAN, ALANINE, ARGININE, GLYCINE, HISTIDINE, PROLINE, GLUTAMIC ACID, SERINE, ASPARTIC ACID, AND TYROSINE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-4500"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800584",
+          "1601982"
+        ],
+        "spl_id": [
+          "905f7c55-bf0d-4150-90ef-e8f1a5455bc1"
+        ],
+        "spl_set_id": [
+          "a3244d1a-45b0-4e4c-bd96-f0632d761a1f"
+        ],
+        "package_ndc": [
+          "0264-4500-00",
+          "0264-4500-05"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Plenamine, Injection, 0.15 (NDC 0264-4500-00)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0644-04",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018931"
+        ],
+        "brand_name": [
+          "TRAVASOL"
+        ],
+        "generic_name": [
+          "LEUCINE, PHENYLALANINE, LYSINE HYDROCHLORIDE, METHIONINE, ISOLEUCINE, VALINE, HISTIDINE, THREONINE, TRYPTOPHAN, ALANINE, GLYCINE, ARGININE, PROLINE, TYROSINE, SERINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0644"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE HYDROCHLORIDE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801644",
+          "801648"
+        ],
+        "spl_id": [
+          "e0279078-016d-48fd-8de1-c894422b33ff"
+        ],
+        "spl_set_id": [
+          "8543b5be-0f43-4891-9e56-d7c39fe839b5"
+        ],
+        "package_ndc": [
+          "0338-0644-03",
+          "0338-0644-04",
+          "0338-0644-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "JNJ23Q2COM",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Travasol, Injection, 2.07 g/100 mL; 1.15 g/100 mL; 1.03 g/100 mL; 480 mg/100 mL; 600 mg/100 mL; 730 mg/100 mL; 580 mg/100 mL; 400 mg/100 mL; 560 mg/100 mL; 680 mg/100 mL; 500 mg/100 mL; 420 mg/100 mL; 180 mg/100 mL; 40 mg/100 mL; 580 mg/100 mL (NDC 0338-0644-04)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0990-4179-05",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD. This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA019492"
+        ],
+        "brand_name": [
+          "AMINOSYN-PF"
+        ],
+        "generic_name": [
+          "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, GLYCINE, HISTIDINE, PROLINE, SERINE, TAURINE, AND TYROSINE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-4179"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800341",
+          "800345"
+        ],
+        "spl_id": [
+          "549fb8fe-b1b4-4b40-b078-2511913c2d43"
+        ],
+        "spl_set_id": [
+          "46e74ce4-cd7e-437f-bf54-ca9b98eb2663"
+        ],
+        "package_ndc": [
+          "0990-4179-05"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Aminosyn-PF 10%, Injection, 0.1 (NDC 0990-4179-05)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0644-03",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "openfda": {
+        "application_number": [
+          "NDA018931"
+        ],
+        "brand_name": [
+          "TRAVASOL"
+        ],
+        "generic_name": [
+          "LEUCINE, PHENYLALANINE, LYSINE HYDROCHLORIDE, METHIONINE, ISOLEUCINE, VALINE, HISTIDINE, THREONINE, TRYPTOPHAN, ALANINE, GLYCINE, ARGININE, PROLINE, TYROSINE, SERINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0644"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE HYDROCHLORIDE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801644",
+          "801648"
+        ],
+        "spl_id": [
+          "e0279078-016d-48fd-8de1-c894422b33ff"
+        ],
+        "spl_set_id": [
+          "8543b5be-0f43-4891-9e56-d7c39fe839b5"
+        ],
+        "package_ndc": [
+          "0338-0644-03",
+          "0338-0644-04",
+          "0338-0644-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "JNJ23Q2COM",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Travasol, Injection, 2.07 g/100 mL; 1.15 g/100 mL; 1.03 g/100 mL; 480 mg/100 mL; 600 mg/100 mL; 730 mg/100 mL; 580 mg/100 mL; 400 mg/100 mL; 560 mg/100 mL; 680 mg/100 mL; 500 mg/100 mL; 420 mg/100 mL; 180 mg/100 mL; 40 mg/100 mL; 580 mg/100 mL (NDC 0338-0644-03)",
+      "company_name": "Baxter Healthcare",
+      "shortage_reason": "Shortage of an inactive ingredient component",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0990-7172-17",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA020015"
+        ],
+        "brand_name": [
+          "AMINOSYN II"
+        ],
+        "generic_name": [
+          "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, HISTIDINE, PROLINE, SERINE, N-ACETYLTYROSINE, AND GLYCINE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-7172",
+          "0990-7171"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ACETYL L-TYROSINE",
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800188",
+          "800192",
+          "800237",
+          "800241"
+        ],
+        "spl_id": [
+          "0c99ec81-2c27-4352-8dbe-d7ec9e0e80e4"
+        ],
+        "spl_set_id": [
+          "5b426208-f090-4650-86c3-89040ba45c2d"
+        ],
+        "package_ndc": [
+          "0990-7172-17",
+          "0990-7171-17"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "9DLQ4CIU6V",
+          "8DUH1N11BX",
+          "OF5P57N2ZX",
+          "GMW67QNF9C",
+          "3KX376GY7L",
+          "04Y7590D77",
+          "30KYC7MIAI",
+          "TTL6G7LIWZ",
+          "452VLY9402",
+          "2ZD004190S",
+          "AE28F7PNPL",
+          "TE7660XO1C",
+          "47E5O17Y3R",
+          "DA8G610ZO5",
+          "HG18B9YRS7",
+          "4QD397987E",
+          "94ZLA3W45F"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Aminosyn II 10% In Plastic Container, Injection, 0.1 (NDC 0990-7172-17)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0990-7171-17",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA020041"
+        ],
+        "brand_name": [
+          "AMINOSYN II"
+        ],
+        "generic_name": [
+          "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, HISTIDINE, PROLINE, SERINE, N-ACETYLTYROSINE, AND GLYCINE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-7171",
+          "0990-7172"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ACETYL L-TYROSINE",
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800188",
+          "800192",
+          "800237",
+          "800241"
+        ],
+        "spl_id": [
+          "0c99ec81-2c27-4352-8dbe-d7ec9e0e80e4"
+        ],
+        "spl_set_id": [
+          "5b426208-f090-4650-86c3-89040ba45c2d"
+        ],
+        "package_ndc": [
+          "0990-7172-17",
+          "0990-7171-17"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "9DLQ4CIU6V",
+          "8DUH1N11BX",
+          "OF5P57N2ZX",
+          "GMW67QNF9C",
+          "3KX376GY7L",
+          "04Y7590D77",
+          "30KYC7MIAI",
+          "TTL6G7LIWZ",
+          "452VLY9402",
+          "2ZD004190S",
+          "AE28F7PNPL",
+          "TE7660XO1C",
+          "47E5O17Y3R",
+          "DA8G610ZO5",
+          "HG18B9YRS7",
+          "4QD397987E",
+          "94ZLA3W45F"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Aminosyn II 15% In Plastic Container, Injection, 0.15 (NDC 0990-7171-17)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0990-4178-03",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD. This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA019398"
+        ],
+        "brand_name": [
+          "AMINOSYN-PF"
+        ],
+        "generic_name": [
+          "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, GLYCINE, HISTIDINE, PROLINE, SERINE, TAURINE, AND TYROSINE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-4178"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "831426",
+          "831430"
+        ],
+        "spl_id": [
+          "33d8e12a-620f-41d0-bdca-3a18fc0c20cb"
+        ],
+        "spl_set_id": [
+          "2d212e10-7e08-4aeb-b63f-dcc927897769"
+        ],
+        "package_ndc": [
+          "0990-4178-03"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Aminosyn-PF 7%, Injection, 0.07 (NDC 0990-4178-03)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0644-06",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018931"
+        ],
+        "brand_name": [
+          "TRAVASOL"
+        ],
+        "generic_name": [
+          "LEUCINE, PHENYLALANINE, LYSINE HYDROCHLORIDE, METHIONINE, ISOLEUCINE, VALINE, HISTIDINE, THREONINE, TRYPTOPHAN, ALANINE, GLYCINE, ARGININE, PROLINE, TYROSINE, SERINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0644"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE HYDROCHLORIDE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801644",
+          "801648"
+        ],
+        "spl_id": [
+          "e0279078-016d-48fd-8de1-c894422b33ff"
+        ],
+        "spl_set_id": [
+          "8543b5be-0f43-4891-9e56-d7c39fe839b5"
+        ],
+        "package_ndc": [
+          "0338-0644-03",
+          "0338-0644-04",
+          "0338-0644-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "JNJ23Q2COM",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Travasol, Injection, 2.07 g/100 mL; 1.15 g/100 mL; 1.03 g/100 mL; 480 mg/100 mL; 600 mg/100 mL; 730 mg/100 mL; 580 mg/100 mL; 400 mg/100 mL; 560 mg/100 mL; 680 mg/100 mL; 500 mg/100 mL; 420 mg/100 mL; 180 mg/100 mL; 40 mg/100 mL; 580 mg/100 mL (NDC 0338-0644-06)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-1130-06",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075880"
+        ],
+        "brand_name": [
+          "PREMASOL - SULFITE-FREE (AMINO ACID)"
+        ],
+        "generic_name": [
+          "LEUCINE, LYSINE, ISOLEUCINE, VALINE, HISTIDINE, PHENYLALANINE, THREONINE, METHIONINE, TRYPTOPHAN, TYROSINE, N-ACETYL-TYROSINE, ARGININE, PROLINE, ALANINE, GLUTAMIC ACIDE, SERINE, GLYCINE, ASPARTIC ACID, TAURINE, CYSTEINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "0338-1130",
+          "0338-1131"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "CYSTEINE HYDROCHLORIDE",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801395",
+          "801398",
+          "801403",
+          "801405"
+        ],
+        "spl_id": [
+          "c874a813-b145-4f7f-833e-97d6c4dd727c"
+        ],
+        "spl_set_id": [
+          "9afdcc3e-0d06-47f4-86ca-40da48b2b02b"
+        ],
+        "package_ndc": [
+          "0338-1130-03",
+          "0338-1130-04",
+          "0338-1130-06",
+          "0338-1131-03"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "ZT934N0X4W",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Premasol 10% Sulfite Free in VIAFLEX Plastic Container, Injection, 0.1 (NDC 0338-1130-06)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0264-1933-10",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019018"
+        ],
+        "brand_name": [
+          "TROPHAMINE"
+        ],
+        "generic_name": [
+          "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, CYSTEINE HYDROCHLORIDE, HISTIDINE, TYROSINE, N-ACETYL-TYROSINE, ALANINE, ARGININE, PROLINE, SERINE, GLYCINE, ASPARTIC ACID, GLUTAMIC ACID, AND TAURINE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-1933"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ACETYL L-TYROSINE",
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "CYSTEINE HYDROCHLORIDE",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800611",
+          "1189640"
+        ],
+        "spl_id": [
+          "07f53291-419d-4d14-ad81-26f00dc0c474"
+        ],
+        "spl_set_id": [
+          "cb6d23ff-3ec5-445a-acbe-f88fd57949bf"
+        ],
+        "package_ndc": [
+          "0264-1933-10"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "DA8G610ZO5",
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "ZT934N0X4W",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "TrophAmine 10%, Injection, 0.1 (NDC 0264-1933-10)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0499-06",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA020849"
+        ],
+        "brand_name": [
+          "PROSOL"
+        ],
+        "generic_name": [
+          "VALINE, LYSINE, HISTIDINE, ISOLEUCINE, LEUCINE, PHENYLALANINE, THREONINE, METHIONINE, TRYPTOPHAN, ALANINE, GLYCINE, ARGININE, PROLINE, GLUTAMIC ACID, SERINE, ASPARTIC ACID AND TYROSINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0499"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801133",
+          "801136"
+        ],
+        "spl_id": [
+          "ee240b46-c2a9-42e0-8750-a5a554becea3"
+        ],
+        "spl_set_id": [
+          "cc2ace81-5881-43f1-ba94-41b674adc2fc"
+        ],
+        "package_ndc": [
+          "0338-0499-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "PROSOL 20% SULFITE FREE IN PLASTIC CONTAINER, Injection, 2.76 g/100 mL; 1.96 g/100 mL; 600 mg/100 mL; 1.02 g/100 mL; 2.06 g/100 mL; 1.18 g/100 mL; 1.08 g/100 mL; 1.08 g/100 mL; 1.35 g/100 mL; 760 mg/100 mL; 1 g/100 mL; 1.34 g/100 mL; 1.02 g/100 mL; 980 mg/100 mL; 320 mg/100 mL; 50 mg/100 mL; 1.44 g/100 mL (NDC 0338-0499-06)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0502-03",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA020512"
+        ],
+        "brand_name": [
+          "CLINISOL"
+        ],
+        "generic_name": [
+          "LYSINE, LEUCINE, PHENYLALANINE, VALINE, HISTIDINE, ISOLEUCINE, METHIONINE, THREONINE, TRYPTOPHAN, ALANINE, ARGININE, GLYCINE, PROLINE, GLUTAMIC ACID, SERINE, ASPARTIC ACID, TYROSINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0502"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800584",
+          "800588"
+        ],
+        "spl_id": [
+          "85da84a9-36a7-4d9b-bc6b-d0a58941b5c9"
+        ],
+        "spl_set_id": [
+          "65ffc962-7538-41ea-9afb-4af5fbce4c5b"
+        ],
+        "package_ndc": [
+          "0338-0502-03",
+          "0338-0502-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Clinisol 15% Sulfite Free In Plastic Container, Injection, 0.15 (NDC 0338-0502-03)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-1130-03",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA075880"
+        ],
+        "brand_name": [
+          "PREMASOL - SULFITE-FREE (AMINO ACID)"
+        ],
+        "generic_name": [
+          "LEUCINE, LYSINE, ISOLEUCINE, VALINE, HISTIDINE, PHENYLALANINE, THREONINE, METHIONINE, TRYPTOPHAN, TYROSINE, N-ACETYL-TYROSINE, ARGININE, PROLINE, ALANINE, GLUTAMIC ACIDE, SERINE, GLYCINE, ASPARTIC ACID, TAURINE, CYSTEINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "product_ndc": [
+          "0338-1130",
+          "0338-1131"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "CYSTEINE HYDROCHLORIDE",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "TAURINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "801395",
+          "801398",
+          "801403",
+          "801405"
+        ],
+        "spl_id": [
+          "c874a813-b145-4f7f-833e-97d6c4dd727c"
+        ],
+        "spl_set_id": [
+          "9afdcc3e-0d06-47f4-86ca-40da48b2b02b"
+        ],
+        "package_ndc": [
+          "0338-1130-03",
+          "0338-1130-04",
+          "0338-1130-06",
+          "0338-1131-03"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "ZT934N0X4W",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "1EQV5MLY3D",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Premasol 10% Sulfite Free in VIAFLEX Plastic Container, Injection, 0.1 (NDC 0338-1130-03)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/08/2020",
+      "package_ndc": "0338-0502-06",
+      "generic_name": "Amino Acid Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA020512"
+        ],
+        "brand_name": [
+          "CLINISOL"
+        ],
+        "generic_name": [
+          "LYSINE, LEUCINE, PHENYLALANINE, VALINE, HISTIDINE, ISOLEUCINE, METHIONINE, THREONINE, TRYPTOPHAN, ALANINE, ARGININE, GLYCINE, PROLINE, GLUTAMIC ACID, SERINE, ASPARTIC ACID, TYROSINE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0502"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "ALANINE",
+          "ARGININE",
+          "ASPARTIC ACID",
+          "GLUTAMIC ACID",
+          "GLYCINE",
+          "HISTIDINE",
+          "ISOLEUCINE",
+          "LEUCINE",
+          "LYSINE ACETATE",
+          "METHIONINE",
+          "PHENYLALANINE",
+          "PROLINE",
+          "SERINE",
+          "THREONINE",
+          "TRYPTOPHAN",
+          "TYROSINE",
+          "VALINE"
+        ],
+        "rxcui": [
+          "800584",
+          "800588"
+        ],
+        "spl_id": [
+          "85da84a9-36a7-4d9b-bc6b-d0a58941b5c9"
+        ],
+        "spl_set_id": [
+          "65ffc962-7538-41ea-9afb-4af5fbce4c5b"
+        ],
+        "package_ndc": [
+          "0338-0502-03",
+          "0338-0502-06"
+        ],
+        "nui": [
+          "N0000175780",
+          "M0000922"
+        ],
+        "pharm_class_epc": [
+          "Amino Acid [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Amino Acids [CS]"
+        ],
+        "unii": [
+          "OF5P57N2ZX",
+          "94ZLA3W45F",
+          "30KYC7MIAI",
+          "3KX376GY7L",
+          "TE7660XO1C",
+          "4QD397987E",
+          "04Y7590D77",
+          "GMW67QNF9C",
+          "TTL6G7LIWZ",
+          "AE28F7PNPL",
+          "47E5O17Y3R",
+          "9DLQ4CIU6V",
+          "452VLY9402",
+          "2ZD004190S",
+          "8DUH1N11BX",
+          "42HK56048U",
+          "HG18B9YRS7"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Clinisol 15% Sulfite Free In Plastic Container, Injection, 0.15 (NDC 0338-0502-06)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    }
+  ]
+}

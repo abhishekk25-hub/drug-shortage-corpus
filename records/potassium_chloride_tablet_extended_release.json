@@ -1,0 +1,956 @@
+{
+  "drug_name": "Potassium Chloride Tablet, Extended Release",
+  "clinical_class": "Endocrinology/Metabolism",
+  "therapeutic_category": [
+    "Endocrinology/Metabolism",
+    "Gastroenterology"
+  ],
+  "record_count": 14,
+  "distinct_statuses": [
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "POTASSIUM CHLORIDE"
+  ],
+  "marketed_products": [
+    "KLOR-CON [Upsher-Smith Laboratories, LLC]",
+    "POTASSIUM CHLORIDE [Teva Pharmaceuticals USA, Inc.]",
+    "POTASSIUM CHLORIDE [Upsher-Smith Laboratories, LLC]"
+  ],
+  "openfda_records": [
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-5322-11",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-5322",
+          "0832-5323"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953"
+        ],
+        "spl_id": [
+          "39e726b1-eab8-fcf4-e063-6394a90a950a"
+        ],
+        "spl_set_id": [
+          "616f0de7-8843-44a1-8fa6-274d889286aa"
+        ],
+        "package_ndc": [
+          "0832-5322-11",
+          "0832-5322-10",
+          "0832-5323-11",
+          "0832-5323-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 600 mg (NDC 0832-5322-11)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5315-11",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5315",
+          "0245-5316"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 600 mg (NDC 0245-5315-11)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5316-11",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5316",
+          "0245-5315"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 750 mg (NDC 0245-5316-11)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5316-01",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5316",
+          "0245-5315"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 750 mg (NDC 0245-5316-01)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5315-15",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5315",
+          "0245-5316"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 600 mg (NDC 0245-5315-15)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-5323-10",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-5323",
+          "0832-5322"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953"
+        ],
+        "spl_id": [
+          "39e726b1-eab8-fcf4-e063-6394a90a950a"
+        ],
+        "spl_set_id": [
+          "616f0de7-8843-44a1-8fa6-274d889286aa"
+        ],
+        "package_ndc": [
+          "0832-5322-11",
+          "0832-5322-10",
+          "0832-5323-11",
+          "0832-5323-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 750 mg (NDC 0832-5323-10)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5316-15",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5316",
+          "0245-5315"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 750 mg (NDC 0245-5316-15)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-5322-10",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-5322",
+          "0832-5323"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953"
+        ],
+        "spl_id": [
+          "39e726b1-eab8-fcf4-e063-6394a90a950a"
+        ],
+        "spl_set_id": [
+          "616f0de7-8843-44a1-8fa6-274d889286aa"
+        ],
+        "package_ndc": [
+          "0832-5322-11",
+          "0832-5322-10",
+          "0832-5323-11",
+          "0832-5323-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 600 mg (NDC 0832-5322-10)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-5323-11",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-5323",
+          "0832-5322"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953"
+        ],
+        "spl_id": [
+          "39e726b1-eab8-fcf4-e063-6394a90a950a"
+        ],
+        "spl_set_id": [
+          "616f0de7-8843-44a1-8fa6-274d889286aa"
+        ],
+        "package_ndc": [
+          "0832-5322-11",
+          "0832-5322-10",
+          "0832-5323-11",
+          "0832-5323-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 750 mg (NDC 0832-5323-11)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/21/2025",
+      "package_ndc": "62037-720-05",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075604"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "62037-720",
+          "62037-710"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "1801294",
+          "1801298"
+        ],
+        "spl_id": [
+          "01fbdb24-0987-40f6-a920-f36349f6ba61"
+        ],
+        "spl_set_id": [
+          "db002ae3-f54c-40a4-9cb4-e5681bf426e3"
+        ],
+        "package_ndc": [
+          "62037-710-01",
+          "62037-720-01",
+          "62037-720-05",
+          "62037-720-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "11/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 20 meq (NDC 62037-720-05)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0245-5315-01",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "NDA019123"
+        ],
+        "brand_name": [
+          "KLOR-CON"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0245-5315",
+          "0245-5316"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "312529",
+          "628953",
+          "628958",
+          "832718"
+        ],
+        "spl_id": [
+          "39e77e07-bdc8-28e9-e063-6394a90a120c"
+        ],
+        "spl_set_id": [
+          "1ff53330-065c-4213-9c0c-ac498621d09d"
+        ],
+        "package_ndc": [
+          "0245-5315-11",
+          "0245-5315-15",
+          "0245-5315-89",
+          "0245-5315-01",
+          "0245-5316-11",
+          "0245-5316-15",
+          "0245-5316-89",
+          "0245-5316-01"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Klor-Con, Tablet, Extended Release, 600 mg (NDC 0245-5315-01)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/21/2025",
+      "package_ndc": "62037-710-01",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075604"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "62037-710",
+          "62037-720"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "1801294",
+          "1801298"
+        ],
+        "spl_id": [
+          "01fbdb24-0987-40f6-a920-f36349f6ba61"
+        ],
+        "spl_set_id": [
+          "db002ae3-f54c-40a4-9cb4-e5681bf426e3"
+        ],
+        "package_ndc": [
+          "62037-710-01",
+          "62037-720-01",
+          "62037-720-05",
+          "62037-720-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "11/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 10 meq (NDC 62037-710-01)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/21/2025",
+      "package_ndc": "62037-720-01",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075604"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "62037-720",
+          "62037-710"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "1801294",
+          "1801298"
+        ],
+        "spl_id": [
+          "01fbdb24-0987-40f6-a920-f36349f6ba61"
+        ],
+        "spl_set_id": [
+          "db002ae3-f54c-40a4-9cb4-e5681bf426e3"
+        ],
+        "package_ndc": [
+          "62037-710-01",
+          "62037-720-01",
+          "62037-720-05",
+          "62037-720-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "11/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 20 meq (NDC 62037-720-01)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/21/2025",
+      "package_ndc": "62037-720-10",
+      "generic_name": "Potassium Chloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075604"
+        ],
+        "brand_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "generic_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "62037-720",
+          "62037-710"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CHLORIDE"
+        ],
+        "rxcui": [
+          "1801294",
+          "1801298"
+        ],
+        "spl_id": [
+          "01fbdb24-0987-40f6-a920-f36349f6ba61"
+        ],
+        "spl_set_id": [
+          "db002ae3-f54c-40a4-9cb4-e5681bf426e3"
+        ],
+        "package_ndc": [
+          "62037-710-01",
+          "62037-720-01",
+          "62037-720-05",
+          "62037-720-10"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "update_date": "11/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Chloride, Tablet, Extended Release, 20 meq (NDC 62037-720-10)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

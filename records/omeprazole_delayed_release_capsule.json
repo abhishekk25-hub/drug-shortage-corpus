@@ -1,0 +1,782 @@
+{
+  "drug_name": "Omeprazole Delayed Release Capsule",
+  "clinical_class": "Gastroenterology",
+  "therapeutic_category": [
+    "Gastroenterology"
+  ],
+  "record_count": 10,
+  "distinct_statuses": [
+    "To Be Discontinued"
+  ],
+  "pharm_class_epc": [
+    "Proton Pump Inhibitor [EPC]"
+  ],
+  "pharm_class_pe": [],
+  "substance_name": [
+    "OMEPRAZOLE"
+  ],
+  "marketed_products": [
+    "OMEPRAZOLE [Sandoz Inc.]"
+  ],
+  "openfda_records": [
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2859-31",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2859",
+          "0781-2868"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 10 mg (NDC 0781-2859-31)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2234-10",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA076515"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2234"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "200329"
+        ],
+        "spl_id": [
+          "fe6aa833-89e6-4679-a7b8-6600e92c1bed"
+        ],
+        "spl_set_id": [
+          "5a09ce48-7139-4fc7-9b6e-439459c8e866"
+        ],
+        "package_ndc": [
+          "0781-2234-10",
+          "0781-2234-01",
+          "0781-2234-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 40 mg (NDC 0781-2234-10)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2868-92",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2868",
+          "0781-2859"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 20 mg (NDC 0781-2868-92)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2234-01",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA076515"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2234"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "200329"
+        ],
+        "spl_id": [
+          "fe6aa833-89e6-4679-a7b8-6600e92c1bed"
+        ],
+        "spl_set_id": [
+          "5a09ce48-7139-4fc7-9b6e-439459c8e866"
+        ],
+        "package_ndc": [
+          "0781-2234-10",
+          "0781-2234-01",
+          "0781-2234-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 40 mg (NDC 0781-2234-01)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2868-10",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2868",
+          "0781-2859"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 20 mg (NDC 0781-2868-10)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2868-01",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2868",
+          "0781-2859"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 20 mg (NDC 0781-2868-01)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2868-31",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2868",
+          "0781-2859"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 20 mg (NDC 0781-2868-31)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2234-31",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA076515"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2234"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "200329"
+        ],
+        "spl_id": [
+          "fe6aa833-89e6-4679-a7b8-6600e92c1bed"
+        ],
+        "spl_set_id": [
+          "5a09ce48-7139-4fc7-9b6e-439459c8e866"
+        ],
+        "package_ndc": [
+          "0781-2234-10",
+          "0781-2234-01",
+          "0781-2234-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 40 mg (NDC 0781-2234-31)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2859-01",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2859",
+          "0781-2868"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 10 mg (NDC 0781-2859-01)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/09/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/09/2025",
+      "package_ndc": "0781-2859-10",
+      "generic_name": "Omeprazole Delayed Release Capsule",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA075757"
+        ],
+        "brand_name": [
+          "OMEPRAZOLE"
+        ],
+        "generic_name": [
+          "OMEPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-2859",
+          "0781-2868"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "OMEPRAZOLE"
+        ],
+        "rxcui": [
+          "198051",
+          "199119"
+        ],
+        "spl_id": [
+          "b182f298-e28f-434b-b6f1-ecfac29d495e"
+        ],
+        "spl_set_id": [
+          "516170d4-4913-4577-a2d2-f5c52d1e79c6"
+        ],
+        "package_ndc": [
+          "0781-2859-10",
+          "0781-2859-01",
+          "0781-2859-92",
+          "0781-2859-31",
+          "0781-2868-10",
+          "0781-2868-01",
+          "0781-2868-92",
+          "0781-2868-31"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000182140"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]",
+          "Cytochrome P450 2C19 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "KG60484QX9"
+        ]
+      },
+      "update_date": "10/09/2025",
+      "therapeutic_category": [
+        "Gastroenterology"
+      ],
+      "presentation": "Omeprazole, Delayed Release Capsule, 10 mg (NDC 0781-2859-10)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}
