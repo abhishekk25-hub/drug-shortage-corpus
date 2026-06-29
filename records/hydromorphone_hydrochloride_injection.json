@@ -1,26 +1,6 @@
 {
   "drug_name": "Hydromorphone Hydrochloride Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction"
-  ],
-  "record_count": 26,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "HYDROMORPHONE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "DILAUDID [Fresenius Kabi USA, LLC]",
-    "HYDROMORPHONE HYDROCHLORIDE [Fresenius Kabi USA, LLC]",
-    "HYDROMORPHONE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "HYDROMORPHONE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
-    "HYDROMORPHONE HYDROCHLORIDE [Teva Pharmaceuticals USA, Inc.]",
-    "[Hikma Pharmaceuticals USA, Inc.]"
-  ],
+  "record_file": "records/hydromorphone_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

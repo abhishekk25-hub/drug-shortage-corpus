@@ -1,0 +1,262 @@
+{
+  "drug_name": "Dextrose Monohydrate 70% Injection",
+  "record_file": "records/dextrose_monohydrate_70_injection.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/11/2024",
+      "package_ndc": "0990-7120-07",
+      "generic_name": "Dextrose Monohydrate 70% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA019893"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-7120"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "237656"
+        ],
+        "spl_id": [
+          "90d9a0b7-d5a5-4897-90ae-47679f28dac8"
+        ],
+        "spl_set_id": [
+          "cdf35d11-fbc8-4f8e-85a8-33220312c0b4"
+        ],
+        "package_ndc": [
+          "0990-7120-07"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "DEXTROSE 70% IN PLASTIC CONTAINER, Injection, 70 g/100 mL (NDC 0990-7120-07)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "10/11/2024",
+      "package_ndc": "0338-0719-06",
+      "generic_name": "Dextrose Monohydrate 70% Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Limited Availability",
+      "related_info": "Estimated recovery: July 2026",
+      "openfda": {
+        "application_number": [
+          "NDA020047"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-0719"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "237656"
+        ],
+        "spl_id": [
+          "fa107ac2-32b9-452f-b26c-0a5df79e31ab"
+        ],
+        "spl_set_id": [
+          "0332f34a-7038-47cc-ba59-d55cad6b73ca"
+        ],
+        "package_ndc": [
+          "0338-0719-06"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 70%, Injection, 70 g/100 mL (NDC 0338-0719-06)",
+      "company_name": "Baxter Healthcare",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/11/2024",
+      "package_ndc": "0264-7387-50",
+      "generic_name": "Dextrose Monohydrate 70% Injection",
+      "contact_info": "800-227-2862",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019626"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-7387"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE"
+        ],
+        "rxcui": [
+          "237656"
+        ],
+        "spl_id": [
+          "200c4b9e-283a-4dea-b33a-9bb4936b2b99"
+        ],
+        "spl_set_id": [
+          "8ccb10fe-75a5-440b-8cd4-b11f4e98f7b0"
+        ],
+        "package_ndc": [
+          "0264-7387-50"
+        ],
+        "unii": [
+          "IY9XDZ35W2"
+        ]
+      },
+      "update_date": "06/24/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 70%, Injection, 70 g/100 mL (NDC 0264-7387-50)",
+      "company_name": "B. Braun Medical Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "10/11/2024",
+      "package_ndc": "0990-7918-19",
+      "generic_name": "Dextrose Monohydrate 70% Injection",
+      "contact_info": "1-866-829-9025 or ProductAvailability@icumed.com",
+      "availability": "Available",
+      "related_info": "This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical.",
+      "openfda": {
+        "application_number": [
+          "NDA018561"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE"
+        ],
+        "manufacturer_name": [
+          "ICU Medical Inc."
+        ],
+        "product_ndc": [
+          "0990-7918",
+          "0990-7935",
+          "0990-7936",
+          "0990-7937",
+          "0990-8004"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "237649",
+          "237650",
+          "237656",
+          "242694",
+          "1795518"
+        ],
+        "spl_id": [
+          "98e136db-75df-429c-8d33-03bfae8f511e"
+        ],
+        "spl_set_id": [
+          "b5cb7a5a-bbe8-4217-a82e-da818f7771c9"
+        ],
+        "package_ndc": [
+          "0990-7918-19",
+          "0990-7935-19",
+          "0990-7936-19",
+          "0990-7937-19",
+          "0990-8004-15"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Other",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "DEXTROSE 70% IN PLASTIC CONTAINER, Injection, 70 g/100 mL (NDC 0990-7918-19)",
+      "company_name": "Otsuka ICU Medical LLC",
+      "status": "Current"
+    }
+  ]
+}

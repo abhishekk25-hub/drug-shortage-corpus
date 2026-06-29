@@ -1,0 +1,237 @@
+{
+  "drug_name": "Insulin Aspart Injection",
+  "record_file": "records/insulin_aspart_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-102-15",
+      "generic_name": "Insulin Aspart Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Aspart 3 mL PenFill® cartridge will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA020986"
+        ],
+        "brand_name": [
+          "INSULIN ASPART"
+        ],
+        "generic_name": [
+          "INSULIN ASPART"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-102",
+          "73070-100",
+          "73070-103"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN ASPART"
+        ],
+        "rxcui": [
+          "311040",
+          "1653196",
+          "1653202"
+        ],
+        "spl_id": [
+          "18e1bdfe-0180-4988-9797-5ee4660e3840"
+        ],
+        "spl_set_id": [
+          "bee5b358-c863-420b-be73-ced2e920c499"
+        ],
+        "package_ndc": [
+          "73070-100-11",
+          "73070-102-10",
+          "73070-102-15",
+          "73070-103-10",
+          "73070-103-15"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "D933668QVX"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Aspart, Injection, 3 mL Insulin Aspart PenFill® cartridge (NDC 73070-102-15)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-103-15",
+      "generic_name": "Insulin Aspart Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Aspart 3 mL FlexPen® will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA020986"
+        ],
+        "brand_name": [
+          "INSULIN ASPART"
+        ],
+        "generic_name": [
+          "INSULIN ASPART"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-103",
+          "73070-100",
+          "73070-102"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN ASPART"
+        ],
+        "rxcui": [
+          "311040",
+          "1653196",
+          "1653202"
+        ],
+        "spl_id": [
+          "18e1bdfe-0180-4988-9797-5ee4660e3840"
+        ],
+        "spl_set_id": [
+          "bee5b358-c863-420b-be73-ced2e920c499"
+        ],
+        "package_ndc": [
+          "73070-100-11",
+          "73070-102-10",
+          "73070-102-15",
+          "73070-103-10",
+          "73070-103-15"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "D933668QVX"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Aspart, Injection, 3 mL Insulin Aspart FlexPen® (NDC 73070-103-15)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-100-11",
+      "generic_name": "Insulin Aspart Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Aspart 10 mL vial will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA020986"
+        ],
+        "brand_name": [
+          "INSULIN ASPART"
+        ],
+        "generic_name": [
+          "INSULIN ASPART"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-100",
+          "73070-102",
+          "73070-103"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN ASPART"
+        ],
+        "rxcui": [
+          "311040",
+          "1653196",
+          "1653202"
+        ],
+        "spl_id": [
+          "18e1bdfe-0180-4988-9797-5ee4660e3840"
+        ],
+        "spl_set_id": [
+          "bee5b358-c863-420b-be73-ced2e920c499"
+        ],
+        "package_ndc": [
+          "73070-100-11",
+          "73070-102-10",
+          "73070-102-15",
+          "73070-103-10",
+          "73070-103-15"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "D933668QVX"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Aspart, Injection, 10 mL Insulin Aspart vial (NDC 73070-100-11)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

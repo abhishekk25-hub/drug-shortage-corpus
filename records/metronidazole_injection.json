@@ -1,0 +1,280 @@
+{
+  "drug_name": "Metronidazole Injection",
+  "record_file": "records/metronidazole_injection.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "0409-0152-24",
+      "generic_name": "Metronidazole Injection",
+      "contact_info": "Sagent: 866-625-1618",
+      "availability": "Limited Availability",
+      "related_info": "Labeler: Hospira Inc.",
+      "openfda": {
+        "application_number": [
+          "ANDA206191"
+        ],
+        "brand_name": [
+          "METRONIDAZOLE"
+        ],
+        "generic_name": [
+          "METRONIDAZOLE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-0152"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "METRONIDAZOLE"
+        ],
+        "rxcui": [
+          "311683"
+        ],
+        "spl_id": [
+          "1489f8a8-873f-465f-ac91-980848a8d4a2"
+        ],
+        "spl_set_id": [
+          "49360d6f-c8b3-420e-af75-154cf7b05255"
+        ],
+        "package_ndc": [
+          "0409-0152-01",
+          "0409-0152-24"
+        ],
+        "nui": [
+          "N0000175435",
+          "M0014907"
+        ],
+        "pharm_class_epc": [
+          "Nitroimidazole Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nitroimidazoles [CS]"
+        ],
+        "unii": [
+          "140QMO216E"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Metronidazole in Flexible Container, Injection, 500 mg/100 mL (NDC 0409-0152-24)",
+      "company_name": "InfoRLife SA",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "25021-131-82",
+      "generic_name": "Metronidazole Injection",
+      "contact_info": "Sagent: 866-625-1618",
+      "availability": "Available",
+      "related_info": "Marketed by Sagent Pharmaceuticals",
+      "openfda": {
+        "application_number": [
+          "ANDA206191"
+        ],
+        "brand_name": [
+          "METRONIDAZOLE"
+        ],
+        "generic_name": [
+          "METRONIDAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sagent Pharmaceuticals"
+        ],
+        "product_ndc": [
+          "25021-131"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "METRONIDAZOLE"
+        ],
+        "rxcui": [
+          "311683"
+        ],
+        "spl_id": [
+          "416d01ed-8a1e-4626-bee0-eb1409c2465c"
+        ],
+        "spl_set_id": [
+          "d46870f5-e2b1-46bd-8413-4a0a8bcf3175"
+        ],
+        "package_ndc": [
+          "25021-131-82"
+        ],
+        "nui": [
+          "N0000175435",
+          "M0014907"
+        ],
+        "pharm_class_epc": [
+          "Nitroimidazole Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nitroimidazoles [CS]"
+        ],
+        "unii": [
+          "140QMO216E"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Metronidazole, Injection, 500 mg/100 mL (NDC 25021-131-82)",
+      "company_name": "InfoRLife SA",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "47335-993-01",
+      "generic_name": "Metronidazole Injection",
+      "contact_info": "Distributed by Sun Pharma",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA212435"
+        ],
+        "brand_name": [
+          "METRONIDAZOLE"
+        ],
+        "generic_name": [
+          "METRONIDAZOLE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-993"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "METRONIDAZOLE"
+        ],
+        "rxcui": [
+          "311683"
+        ],
+        "spl_id": [
+          "53cfb044-6f56-f028-e063-6394a90a53f2"
+        ],
+        "spl_set_id": [
+          "7187779a-1f4c-4607-af53-4119e324aad5"
+        ],
+        "package_ndc": [
+          "47335-993-01"
+        ],
+        "nui": [
+          "N0000175435",
+          "M0014907"
+        ],
+        "pharm_class_epc": [
+          "Nitroimidazole Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nitroimidazoles [CS]"
+        ],
+        "unii": [
+          "140QMO216E"
+        ]
+      },
+      "update_date": "06/12/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Metronidazole In Plastic Container, Injection, 500 mg/100 mL (NDC 47335-993-01)",
+      "company_name": "Gland Pharma Limited",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "0338-1055-48",
+      "generic_name": "Metronidazole Injection",
+      "contact_info": "888-229-0001",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA018657"
+        ],
+        "brand_name": [
+          "METRONIDAZOLE"
+        ],
+        "generic_name": [
+          "METRONIDAZOLE"
+        ],
+        "manufacturer_name": [
+          "Baxter Healthcare Corporation"
+        ],
+        "product_ndc": [
+          "0338-1055"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "METRONIDAZOLE"
+        ],
+        "rxcui": [
+          "311683"
+        ],
+        "spl_id": [
+          "7841a410-43a9-4c79-acee-b831b42da8a8"
+        ],
+        "spl_set_id": [
+          "d2112f37-5080-4a19-bcc3-6386b49abe1d"
+        ],
+        "package_ndc": [
+          "0338-1055-48"
+        ],
+        "nui": [
+          "N0000175435",
+          "M0014907"
+        ],
+        "pharm_class_epc": [
+          "Nitroimidazole Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nitroimidazoles [CS]"
+        ],
+        "unii": [
+          "140QMO216E"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Flagyl I.v. Rtu In Plastic Container, Injection, 500 mg/100 mL (NDC 0338-1055-48)",
+      "company_name": "Baxter Healthcare",
+      "status": "Current"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "drug_name": "Amantadine Hydrochloride Capsule",
+  "record_file": "records/amantadine_hydrochloride_capsule.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-1015-00",
+      "generic_name": "Amantadine Hydrochloride Capsule",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA070589"
+        ],
+        "brand_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-1015"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "849389"
+        ],
+        "spl_id": [
+          "398493aa-8a67-10e2-e063-6394a90aef8d"
+        ],
+        "spl_set_id": [
+          "5232b933-1df9-43b4-8ac2-61bfa4855e68"
+        ],
+        "package_ndc": [
+          "0832-1015-00",
+          "0832-1015-50"
+        ],
+        "unii": [
+          "M6Q1EO9TD0"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Antiviral",
+        "Neurology"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Amantadine Hydrochloride, Capsule, 100 mg (NDC 0832-1015-00)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-1015-50",
+      "generic_name": "Amantadine Hydrochloride Capsule",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA070589"
+        ],
+        "brand_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-1015"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "849389"
+        ],
+        "spl_id": [
+          "398493aa-8a67-10e2-e063-6394a90aef8d"
+        ],
+        "spl_set_id": [
+          "5232b933-1df9-43b4-8ac2-61bfa4855e68"
+        ],
+        "package_ndc": [
+          "0832-1015-00",
+          "0832-1015-50"
+        ],
+        "unii": [
+          "M6Q1EO9TD0"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Antiviral",
+        "Neurology"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Amantadine Hydrochloride, Capsule, 100 mg (NDC 0832-1015-50)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

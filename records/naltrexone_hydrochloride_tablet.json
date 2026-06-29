@@ -1,25 +1,6 @@
 {
   "drug_name": "Naltrexone Hydrochloride Tablet",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction"
-  ],
-  "record_count": 15,
-  "distinct_statuses": [
-    "Resolved"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "NALTREXONE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "NALTREXONE HYDROCHLORIDE [Accord Healthcare Inc.]",
-    "NALTREXONE HYDROCHLORIDE [Chartwell Molecular Holdings LLC]",
-    "NALTREXONE HYDROCHLORIDE [Elite Laboratories, Inc.]",
-    "NALTREXONE HYDROCHLORIDE [SpecGx LLC]",
-    "NALTREXONE HYDROCHLORIDE [Sun Pharmaceutical Industries, Inc.]"
-  ],
+  "record_file": "records/naltrexone_hydrochloride_tablet.json",
   "openfda_records": [
     {
       "update_type": "Revised",

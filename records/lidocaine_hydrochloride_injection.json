@@ -1,37 +1,6 @@
 {
   "drug_name": "Lidocaine Hydrochloride Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction",
-    "Anesthesia",
-    "Cardiovascular",
-    "Pediatric"
-  ],
-  "record_count": 63,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
-  ],
-  "marketed_products": [
-    "LIDOCAINE HYDROCHLORIDE AND DEXTROSE [B. Braun Medical Inc.]",
-    "LIDOCAINE HYDROCHLORIDE AND DEXTROSE [Baxter Healthcare]",
-    "LIDOCAINE HYDROCHLORIDE [Amphastar Pharmaceuticals, Inc.]",
-    "LIDOCAINE HYDROCHLORIDE [Eugia US LLC]",
-    "LIDOCAINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "LIDOCAINE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
-    "LIDOCAINE HYDROCHLORIDE [Huons Co., Ltd. (South Korea)]",
-    "LIDOCAINE HYDROCHLORIDE [Spectra Medical Devices, LLC]",
-    "LIDOCAINE [Fresenius Kabi USA, LLC]",
-    "LIDOCAINE [Hikma Pharmaceuticals USA, Inc.]",
-    "XYLOCAINE MPF [Fresenius Kabi USA, LLC]",
-    "XYLOCAINE [Fresenius Kabi USA, LLC]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/lidocaine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

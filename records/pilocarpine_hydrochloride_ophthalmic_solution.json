@@ -1,0 +1,326 @@
+{
+  "drug_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+  "record_file": "records/pilocarpine_hydrochloride_ophthalmic_solution.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "03/24/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/24/2026",
+      "package_ndc": "0074-7098-01",
+      "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+      "contact_info": "800-633-9110",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA214028"
+        ],
+        "brand_name": [
+          "VUITY"
+        ],
+        "generic_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "product_ndc": [
+          "0074-7098"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "OPHTHALMIC"
+        ],
+        "substance_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2584552",
+          "2584557"
+        ],
+        "spl_id": [
+          "ed4cf150-c4b6-4d26-9326-e3a3490de489"
+        ],
+        "spl_set_id": [
+          "8d806897-8a2a-4518-8c68-0ec3b778de50"
+        ],
+        "package_ndc": [
+          "0074-7098-02",
+          "0074-7098-01",
+          "0074-7098-03",
+          "0074-7098-04",
+          "0074-7098-05",
+          "0074-7098-06"
+        ],
+        "unii": [
+          "0WW6D218XJ"
+        ]
+      },
+      "update_date": "03/24/2026",
+      "therapeutic_category": [
+        "Ophthalmology"
+      ],
+      "dosage_form": "Ophthalmic Solution",
+      "presentation": "Vuity, Ophthalmic Solution, 12.5 mg/1 mL (NDC 0074-7098-01)",
+      "company_name": "AbbVie Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/24/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/24/2026",
+      "package_ndc": "0074-7098-03",
+      "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+      "contact_info": "800-633-9110",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA214028"
+        ],
+        "brand_name": [
+          "VUITY"
+        ],
+        "generic_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "product_ndc": [
+          "0074-7098"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "OPHTHALMIC"
+        ],
+        "substance_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2584552",
+          "2584557"
+        ],
+        "spl_id": [
+          "ed4cf150-c4b6-4d26-9326-e3a3490de489"
+        ],
+        "spl_set_id": [
+          "8d806897-8a2a-4518-8c68-0ec3b778de50"
+        ],
+        "package_ndc": [
+          "0074-7098-02",
+          "0074-7098-01",
+          "0074-7098-03",
+          "0074-7098-04",
+          "0074-7098-05",
+          "0074-7098-06"
+        ],
+        "unii": [
+          "0WW6D218XJ"
+        ]
+      },
+      "update_date": "03/24/2026",
+      "therapeutic_category": [
+        "Ophthalmology"
+      ],
+      "dosage_form": "Ophthalmic Solution",
+      "presentation": "Vuity, Ophthalmic Solution, 12.5 mg/1 mL (NDC 0074-7098-03)",
+      "company_name": "AbbVie Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/24/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/24/2026",
+      "package_ndc": "0074-7098-05",
+      "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+      "contact_info": "800-633-9110",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA214028"
+        ],
+        "brand_name": [
+          "VUITY"
+        ],
+        "generic_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "product_ndc": [
+          "0074-7098"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "OPHTHALMIC"
+        ],
+        "substance_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2584552",
+          "2584557"
+        ],
+        "spl_id": [
+          "ed4cf150-c4b6-4d26-9326-e3a3490de489"
+        ],
+        "spl_set_id": [
+          "8d806897-8a2a-4518-8c68-0ec3b778de50"
+        ],
+        "package_ndc": [
+          "0074-7098-02",
+          "0074-7098-01",
+          "0074-7098-03",
+          "0074-7098-04",
+          "0074-7098-05",
+          "0074-7098-06"
+        ],
+        "unii": [
+          "0WW6D218XJ"
+        ]
+      },
+      "update_date": "03/24/2026",
+      "therapeutic_category": [
+        "Ophthalmology"
+      ],
+      "dosage_form": "Ophthalmic Solution",
+      "presentation": "Vuity, Ophthalmic Solution, 12.5 mg/1 mL (NDC 0074-7098-05)",
+      "company_name": "AbbVie Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/24/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/24/2026",
+      "package_ndc": "0074-7098-06",
+      "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+      "contact_info": "800-633-9110",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA214028"
+        ],
+        "brand_name": [
+          "VUITY"
+        ],
+        "generic_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "product_ndc": [
+          "0074-7098"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "OPHTHALMIC"
+        ],
+        "substance_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2584552",
+          "2584557"
+        ],
+        "spl_id": [
+          "ed4cf150-c4b6-4d26-9326-e3a3490de489"
+        ],
+        "spl_set_id": [
+          "8d806897-8a2a-4518-8c68-0ec3b778de50"
+        ],
+        "package_ndc": [
+          "0074-7098-02",
+          "0074-7098-01",
+          "0074-7098-03",
+          "0074-7098-04",
+          "0074-7098-05",
+          "0074-7098-06"
+        ],
+        "unii": [
+          "0WW6D218XJ"
+        ]
+      },
+      "update_date": "03/24/2026",
+      "therapeutic_category": [
+        "Ophthalmology"
+      ],
+      "dosage_form": "Ophthalmic Solution",
+      "presentation": "Vuity, Ophthalmic Solution, 12.5 mg/1 mL (NDC 0074-7098-06)",
+      "company_name": "AbbVie Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/24/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/24/2026",
+      "package_ndc": "0074-7098-04",
+      "generic_name": "Pilocarpine Hydrochloride Ophthalmic Solution",
+      "contact_info": "800-633-9110",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA214028"
+        ],
+        "brand_name": [
+          "VUITY"
+        ],
+        "generic_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "product_ndc": [
+          "0074-7098"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "OPHTHALMIC"
+        ],
+        "substance_name": [
+          "PILOCARPINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2584552",
+          "2584557"
+        ],
+        "spl_id": [
+          "ed4cf150-c4b6-4d26-9326-e3a3490de489"
+        ],
+        "spl_set_id": [
+          "8d806897-8a2a-4518-8c68-0ec3b778de50"
+        ],
+        "package_ndc": [
+          "0074-7098-02",
+          "0074-7098-01",
+          "0074-7098-03",
+          "0074-7098-04",
+          "0074-7098-05",
+          "0074-7098-06"
+        ],
+        "unii": [
+          "0WW6D218XJ"
+        ]
+      },
+      "update_date": "03/24/2026",
+      "therapeutic_category": [
+        "Ophthalmology"
+      ],
+      "dosage_form": "Ophthalmic Solution",
+      "presentation": "Vuity, Ophthalmic Solution, 12.5 mg/1 mL (NDC 0074-7098-04)",
+      "company_name": "AbbVie Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

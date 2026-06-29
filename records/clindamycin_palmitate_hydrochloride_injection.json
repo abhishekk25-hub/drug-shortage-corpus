@@ -1,0 +1,122 @@
+{
+  "drug_name": "Clindamycin Palmitate Hydrochloride Injection",
+  "record_file": "records/clindamycin_palmitate_hydrochloride_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "03/26/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/26/2026",
+      "package_ndc": "53746-468-19",
+      "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
+      "contact_info": "866-525-7270",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA203513"
+        ],
+        "brand_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC)"
+        ],
+        "generic_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals of New York LLC"
+        ],
+        "product_ndc": [
+          "53746-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "562266"
+        ],
+        "spl_id": [
+          "b9016023-7843-48e3-8ff6-2e5a70aa5daf"
+        ],
+        "spl_set_id": [
+          "faf67eb8-1fd7-4b2c-a55b-24ba664c0dce"
+        ],
+        "package_ndc": [
+          "53746-468-19"
+        ],
+        "unii": [
+          "VN9A8JM7M7"
+        ]
+      },
+      "update_date": "03/26/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Clindamycin Palmitate Hydrochloride, Injection, 75 mg/5 mL (NDC 53746-468-19)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/27/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/27/2026",
+      "package_ndc": "53746-468-19",
+      "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
+      "contact_info": "866-525-7270",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA203513"
+        ],
+        "brand_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC)"
+        ],
+        "generic_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Amneal Pharmaceuticals of New York LLC"
+        ],
+        "product_ndc": [
+          "53746-468"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "562266"
+        ],
+        "spl_id": [
+          "b9016023-7843-48e3-8ff6-2e5a70aa5daf"
+        ],
+        "spl_set_id": [
+          "faf67eb8-1fd7-4b2c-a55b-24ba664c0dce"
+        ],
+        "package_ndc": [
+          "53746-468-19"
+        ],
+        "unii": [
+          "VN9A8JM7M7"
+        ]
+      },
+      "update_date": "02/27/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Clindamycin Palmitate Hydrochloride, Injection, 75 mg/5 mL (NDC 53746-468-19)",
+      "company_name": "Amneal Pharmaceuticals",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

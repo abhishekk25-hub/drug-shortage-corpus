@@ -1,0 +1,438 @@
+{
+  "drug_name": "Celecoxib Capsule",
+  "record_file": "records/celecoxib_capsule.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3984-05",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA200562"
+        ],
+        "brand_name": [
+          "CELECOXIB"
+        ],
+        "generic_name": [
+          "CELECOXIB"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3984",
+          "0591-3982",
+          "0591-3983",
+          "0591-3985"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CELECOXIB"
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_id": [
+          "42c5f4e4-5a65-4062-bf0a-b640659bc6f1"
+        ],
+        "spl_set_id": [
+          "05224473-27dc-4f6d-a52a-c40a7af2f2f4"
+        ],
+        "package_ndc": [
+          "0591-3982-60",
+          "0591-3983-01",
+          "0591-3983-05",
+          "0591-3984-01",
+          "0591-3984-05",
+          "0591-3985-60"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 200 mg (NDC 0591-3984-05)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3983-01",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA200562"
+        ],
+        "brand_name": [
+          "CELECOXIB"
+        ],
+        "generic_name": [
+          "CELECOXIB"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3983",
+          "0591-3982",
+          "0591-3984",
+          "0591-3985"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CELECOXIB"
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_id": [
+          "42c5f4e4-5a65-4062-bf0a-b640659bc6f1"
+        ],
+        "spl_set_id": [
+          "05224473-27dc-4f6d-a52a-c40a7af2f2f4"
+        ],
+        "package_ndc": [
+          "0591-3982-60",
+          "0591-3983-01",
+          "0591-3983-05",
+          "0591-3984-01",
+          "0591-3984-05",
+          "0591-3985-60"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 100 mg (NDC 0591-3983-01)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3983-05",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA200562"
+        ],
+        "brand_name": [
+          "CELECOXIB"
+        ],
+        "generic_name": [
+          "CELECOXIB"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3983",
+          "0591-3982",
+          "0591-3984",
+          "0591-3985"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CELECOXIB"
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_id": [
+          "42c5f4e4-5a65-4062-bf0a-b640659bc6f1"
+        ],
+        "spl_set_id": [
+          "05224473-27dc-4f6d-a52a-c40a7af2f2f4"
+        ],
+        "package_ndc": [
+          "0591-3982-60",
+          "0591-3983-01",
+          "0591-3983-05",
+          "0591-3984-01",
+          "0591-3984-05",
+          "0591-3985-60"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 100 mg (NDC 0591-3983-05)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3984-01",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA200562"
+        ],
+        "brand_name": [
+          "CELECOXIB"
+        ],
+        "generic_name": [
+          "CELECOXIB"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3984",
+          "0591-3982",
+          "0591-3983",
+          "0591-3985"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CELECOXIB"
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_id": [
+          "42c5f4e4-5a65-4062-bf0a-b640659bc6f1"
+        ],
+        "spl_set_id": [
+          "05224473-27dc-4f6d-a52a-c40a7af2f2f4"
+        ],
+        "package_ndc": [
+          "0591-3982-60",
+          "0591-3983-01",
+          "0591-3983-05",
+          "0591-3984-01",
+          "0591-3984-05",
+          "0591-3985-60"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 200 mg (NDC 0591-3984-01)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3982-60",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA200562"
+        ],
+        "brand_name": [
+          "CELECOXIB"
+        ],
+        "generic_name": [
+          "CELECOXIB"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3982",
+          "0591-3983",
+          "0591-3984",
+          "0591-3985"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CELECOXIB"
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_id": [
+          "42c5f4e4-5a65-4062-bf0a-b640659bc6f1"
+        ],
+        "spl_set_id": [
+          "05224473-27dc-4f6d-a52a-c40a7af2f2f4"
+        ],
+        "package_ndc": [
+          "0591-3982-60",
+          "0591-3983-01",
+          "0591-3983-05",
+          "0591-3984-01",
+          "0591-3984-05",
+          "0591-3985-60"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 50 mg (NDC 0591-3982-60)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/15/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/15/2025",
+      "package_ndc": "0591-3985-60",
+      "generic_name": "Celecoxib Capsule",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "08/15/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Celecoxib, Capsule, 400 mg (NDC 0591-3985-60)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "drug_name": "Methylphenidate Film, Extended Release",
+  "record_file": "records/methylphenidate_film_extended_release.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/28/2025",
+      "package_ndc": "0574-2430-65",
+      "generic_name": "Methylphenidate Film, Extended Release",
+      "contact_info": "800-455-8070",
+      "availability": "Available",
+      "related_info": "Available. Distributed by Padagis US LLC",
+      "openfda": {
+        "application_number": [
+          "NDA021514"
+        ],
+        "brand_name": [
+          "METHYLPHENIDATE TRANSDERMAL SYSTEM"
+        ],
+        "generic_name": [
+          "METHYLPHENIDATE"
+        ],
+        "manufacturer_name": [
+          "PADAGIS US LLC"
+        ],
+        "product_ndc": [
+          "0574-2430",
+          "0574-2410",
+          "0574-2415",
+          "0574-2420"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TRANSDERMAL"
+        ],
+        "substance_name": [
+          "METHYLPHENIDATE"
+        ],
+        "rxcui": [
+          "753436",
+          "753438",
+          "753440",
+          "753441"
+        ],
+        "spl_id": [
+          "b743ef45-2fc0-4086-8a02-6078e6a09eaa"
+        ],
+        "spl_set_id": [
+          "7bcff873-1fc2-45bc-a8e4-5db4edeb9bfb"
+        ],
+        "package_ndc": [
+          "0574-2410-65",
+          "0574-2415-65",
+          "0574-2420-65",
+          "0574-2430-65"
+        ],
+        "nui": [
+          "N0000175739",
+          "N0000175729"
+        ],
+        "pharm_class_epc": [
+          "Central Nervous System Stimulant [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Central Nervous System Stimulation [PE]"
+        ],
+        "unii": [
+          "207ZZ9QZ49"
+        ]
+      },
+      "update_date": "05/07/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Film, Extended Release",
+      "presentation": "Methylphenidate, Film, Extended Release, 30 mg (NDC 0574-2430-65)",
+      "company_name": "Noven Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/28/2025",
+      "package_ndc": "0574-2415-65",
+      "generic_name": "Methylphenidate Film, Extended Release",
+      "contact_info": "800-455-8070",
+      "availability": "Available",
+      "related_info": "Available. Distributed by Padagis US LLC",
+      "openfda": {
+        "application_number": [
+          "NDA021514"
+        ],
+        "brand_name": [
+          "METHYLPHENIDATE TRANSDERMAL SYSTEM"
+        ],
+        "generic_name": [
+          "METHYLPHENIDATE"
+        ],
+        "manufacturer_name": [
+          "PADAGIS US LLC"
+        ],
+        "product_ndc": [
+          "0574-2415",
+          "0574-2410",
+          "0574-2420",
+          "0574-2430"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TRANSDERMAL"
+        ],
+        "substance_name": [
+          "METHYLPHENIDATE"
+        ],
+        "rxcui": [
+          "753436",
+          "753438",
+          "753440",
+          "753441"
+        ],
+        "spl_id": [
+          "b743ef45-2fc0-4086-8a02-6078e6a09eaa"
+        ],
+        "spl_set_id": [
+          "7bcff873-1fc2-45bc-a8e4-5db4edeb9bfb"
+        ],
+        "package_ndc": [
+          "0574-2410-65",
+          "0574-2415-65",
+          "0574-2420-65",
+          "0574-2430-65"
+        ],
+        "nui": [
+          "N0000175739",
+          "N0000175729"
+        ],
+        "pharm_class_epc": [
+          "Central Nervous System Stimulant [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Central Nervous System Stimulation [PE]"
+        ],
+        "unii": [
+          "207ZZ9QZ49"
+        ]
+      },
+      "update_date": "05/07/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Film, Extended Release",
+      "presentation": "Methylphenidate, Film, Extended Release, 15 mg (NDC 0574-2415-65)",
+      "company_name": "Noven Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/28/2025",
+      "package_ndc": "0574-2410-65",
+      "generic_name": "Methylphenidate Film, Extended Release",
+      "contact_info": "800-455-8070",
+      "availability": "Available",
+      "related_info": "Available. Distributed by Padagis US LLC",
+      "openfda": {
+        "application_number": [
+          "NDA021514"
+        ],
+        "brand_name": [
+          "METHYLPHENIDATE TRANSDERMAL SYSTEM"
+        ],
+        "generic_name": [
+          "METHYLPHENIDATE"
+        ],
+        "manufacturer_name": [
+          "PADAGIS US LLC"
+        ],
+        "product_ndc": [
+          "0574-2410",
+          "0574-2415",
+          "0574-2420",
+          "0574-2430"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TRANSDERMAL"
+        ],
+        "substance_name": [
+          "METHYLPHENIDATE"
+        ],
+        "rxcui": [
+          "753436",
+          "753438",
+          "753440",
+          "753441"
+        ],
+        "spl_id": [
+          "b743ef45-2fc0-4086-8a02-6078e6a09eaa"
+        ],
+        "spl_set_id": [
+          "7bcff873-1fc2-45bc-a8e4-5db4edeb9bfb"
+        ],
+        "package_ndc": [
+          "0574-2410-65",
+          "0574-2415-65",
+          "0574-2420-65",
+          "0574-2430-65"
+        ],
+        "nui": [
+          "N0000175739",
+          "N0000175729"
+        ],
+        "pharm_class_epc": [
+          "Central Nervous System Stimulant [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Central Nervous System Stimulation [PE]"
+        ],
+        "unii": [
+          "207ZZ9QZ49"
+        ]
+      },
+      "update_date": "05/07/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Film, Extended Release",
+      "presentation": "Methylphenidate, Film, Extended Release, 10 mg (NDC 0574-2410-65)",
+      "company_name": "Noven Pharmaceuticals, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "02/28/2025",
+      "package_ndc": "0574-2420-65",
+      "generic_name": "Methylphenidate Film, Extended Release",
+      "contact_info": "800-455-8070",
+      "availability": "Available",
+      "related_info": "Available. Distributed by Padagis US LLC",
+      "openfda": {
+        "application_number": [
+          "NDA021514"
+        ],
+        "brand_name": [
+          "METHYLPHENIDATE TRANSDERMAL SYSTEM"
+        ],
+        "generic_name": [
+          "METHYLPHENIDATE"
+        ],
+        "manufacturer_name": [
+          "PADAGIS US LLC"
+        ],
+        "product_ndc": [
+          "0574-2420",
+          "0574-2410",
+          "0574-2415",
+          "0574-2430"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TRANSDERMAL"
+        ],
+        "substance_name": [
+          "METHYLPHENIDATE"
+        ],
+        "rxcui": [
+          "753436",
+          "753438",
+          "753440",
+          "753441"
+        ],
+        "spl_id": [
+          "b743ef45-2fc0-4086-8a02-6078e6a09eaa"
+        ],
+        "spl_set_id": [
+          "7bcff873-1fc2-45bc-a8e4-5db4edeb9bfb"
+        ],
+        "package_ndc": [
+          "0574-2410-65",
+          "0574-2415-65",
+          "0574-2420-65",
+          "0574-2430-65"
+        ],
+        "nui": [
+          "N0000175739",
+          "N0000175729"
+        ],
+        "pharm_class_epc": [
+          "Central Nervous System Stimulant [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Central Nervous System Stimulation [PE]"
+        ],
+        "unii": [
+          "207ZZ9QZ49"
+        ]
+      },
+      "update_date": "05/07/2026",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Film, Extended Release",
+      "presentation": "Methylphenidate, Film, Extended Release, 20 mg (NDC 0574-2420-65)",
+      "company_name": "Noven Pharmaceuticals, Inc.",
+      "status": "Current"
+    }
+  ]
+}

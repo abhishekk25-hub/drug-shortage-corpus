@@ -1,26 +1,6 @@
 {
   "drug_name": "Methylphenidate Hydrochloride Tablet, Extended Release",
-  "clinical_class": "Psychiatry",
-  "therapeutic_category": [
-    "Psychiatry"
-  ],
-  "record_count": 34,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "METHYLPHENIDATE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "CONCERTA [Janssen Pharmaceuticals]",
-    "METHYLPHENIDATE HYDROCHLORIDE [Lannett Company, Inc.]",
-    "METHYLPHENIDATE HYDROCHLORIDE [Sun Pharmaceutical Industries, Inc.]",
-    "METHYLPHENIDATE HYDROCHLORIDE [Teva Pharmaceuticals USA, Inc.]",
-    "METHYLPHENIDATE HYDROCHLORIDE [Trigen Laboratories, LLC]",
-    "RELEXXII [Vertical Pharmaceuticals, LLC]"
-  ],
+  "record_file": "records/methylphenidate_hydrochloride_tablet_extended_release.json",
   "openfda_records": [
     {
       "update_type": "Revised",

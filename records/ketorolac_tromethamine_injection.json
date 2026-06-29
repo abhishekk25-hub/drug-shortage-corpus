@@ -1,28 +1,6 @@
 {
   "drug_name": "Ketorolac Tromethamine Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction"
-  ],
-  "record_count": 25,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "KETOROLAC TROMETHAMINE"
-  ],
-  "marketed_products": [
-    "KETOROLAC TROMETHAMINE [Alembic Pharmaceuticals]",
-    "KETOROLAC TROMETHAMINE [Baxter Healthcare]",
-    "KETOROLAC TROMETHAMINE [Fresenius Kabi USA, LLC]",
-    "KETOROLAC TROMETHAMINE [Gland Pharma Limited]",
-    "KETOROLAC TROMETHAMINE [Hikma Pharmaceuticals USA, Inc.]",
-    "KETOROLAC TROMETHAMINE [Hospira, Inc., a Pfizer Company]",
-    "KETOROLAC TROMETHAMINE [Sagent Pharmaceuticals]",
-    "[Gland Pharma Limited]"
-  ],
+  "record_file": "records/ketorolac_tromethamine_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

@@ -1,24 +1,6 @@
 {
   "drug_name": "Potassium Chloride Tablet, Extended Release",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism",
-    "Gastroenterology"
-  ],
-  "record_count": 14,
-  "distinct_statuses": [
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "POTASSIUM CHLORIDE"
-  ],
-  "marketed_products": [
-    "KLOR-CON [Upsher-Smith Laboratories, LLC]",
-    "POTASSIUM CHLORIDE [Teva Pharmaceuticals USA, Inc.]",
-    "POTASSIUM CHLORIDE [Upsher-Smith Laboratories, LLC]"
-  ],
+  "record_file": "records/potassium_chloride_tablet_extended_release.json",
   "openfda_records": [
     {
       "discontinued_date": "07/23/2025",

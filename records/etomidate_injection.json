@@ -1,30 +1,6 @@
 {
   "drug_name": "Etomidate Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia"
-  ],
-  "record_count": 18,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "General Anesthetic [EPC]"
-  ],
-  "pharm_class_pe": [
-    "General Anesthesia [PE]"
-  ],
-  "substance_name": [
-    "ETOMIDATE"
-  ],
-  "marketed_products": [
-    "AMIDATE [Hospira, Inc., a Pfizer Company]",
-    "ETOMIDATE [Caplin Steriles, Ltd.]",
-    "ETOMIDATE [Eugia US LLC]",
-    "ETOMIDATE [Gland Pharma Limited]",
-    "ETOMIDATE [Hikma Pharmaceuticals USA, Inc.]",
-    "ETOMIDATE [Mylan Institutional, a Viatris Company]"
-  ],
+  "record_file": "records/etomidate_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

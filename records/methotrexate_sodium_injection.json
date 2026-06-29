@@ -1,26 +1,6 @@
 {
   "drug_name": "Methotrexate Sodium Injection",
-  "clinical_class": "Oncology",
-  "therapeutic_category": [
-    "Oncology",
-    "Rheumatology"
-  ],
-  "record_count": 14,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "METHOTREXATE SODIUM"
-  ],
-  "marketed_products": [
-    "METHOTREXATE [Accord Healthcare Inc.]",
-    "METHOTREXATE [Fresenius Kabi USA, LLC]",
-    "METHOTREXATE [Hikma Pharmaceuticals USA, Inc.]",
-    "METHOTREXATE [Hospira, Inc., a Pfizer Company]",
-    "METHOTREXATE [Teva Pharmaceuticals USA, Inc.]"
-  ],
+  "record_file": "records/methotrexate_sodium_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

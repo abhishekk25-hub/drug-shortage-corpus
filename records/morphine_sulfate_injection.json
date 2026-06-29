@@ -1,30 +1,6 @@
 {
   "drug_name": "Morphine Sulfate Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction"
-  ],
-  "record_count": 27,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "MORPHINE SULFATE"
-  ],
-  "marketed_products": [
-    "DURAMORPH [Hikma Pharmaceuticals USA, Inc.]",
-    "INFUMORPH 200 [Hikma Pharmaceuticals USA, Inc.]",
-    "INFUMORPH 500 [Hikma Pharmaceuticals USA, Inc.]",
-    "MITIGO [Piramal Critical Care Inc.]",
-    "MORPHINE SULFATE [Amphastar Pharmaceuticals, Inc.]",
-    "MORPHINE SULFATE [Fresenius Kabi USA, LLC]",
-    "MORPHINE SULFATE [Hikma Pharmaceuticals USA, Inc.]",
-    "MORPHINE SULFATE [Hospira, Inc., a Pfizer Company]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/morphine_sulfate_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

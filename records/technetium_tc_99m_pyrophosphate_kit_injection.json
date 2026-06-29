@@ -1,0 +1,199 @@
+{
+  "drug_name": "Technetium TC-99M Pyrophosphate Kit Injection",
+  "record_file": "records/technetium_tc_99m_pyrophosphate_kit_injection.json",
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/27/2023",
+      "package_ndc": "69945-094-20",
+      "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection",
+      "contact_info": "888-744-1414",
+      "availability": "Unavailable",
+      "related_info": "Availability via allocation expected mid-July 2026",
+      "openfda": {
+        "application_number": [
+          "NDA017538"
+        ],
+        "brand_name": [
+          "TECHNESCAN PYP"
+        ],
+        "generic_name": [
+          "TECHNETIUM TC 99M PYROPHOSPHATE"
+        ],
+        "manufacturer_name": [
+          "Curium US LLC"
+        ],
+        "product_ndc": [
+          "69945-094"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "SODIUM PYROPHOSPHATE",
+          "STANNOUS CHLORIDE"
+        ],
+        "spl_id": [
+          "45358120-83e7-a04b-e063-6394a90af91e"
+        ],
+        "spl_set_id": [
+          "304b63f4-a32e-4700-805d-5bc9f27e7d6a"
+        ],
+        "package_ndc": [
+          "69945-094-01",
+          "69945-094-20"
+        ],
+        "unii": [
+          "O352864B8Z",
+          "1BQV3749L5"
+        ]
+      },
+      "update_date": "06/18/2026",
+      "therapeutic_category": [
+        "Medical Imaging"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Technescan PYP, Injection, 11.9 mg/10 mL; 3.2 mg/10 mL (NDC 69945-094-20)",
+      "company_name": "Curium US LLC",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/27/2023",
+      "package_ndc": "45567-0060-1",
+      "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection",
+      "contact_info": "800-818-4555",
+      "availability": "Unavailable",
+      "related_info": "New supply anticipated Q2 2026",
+      "openfda": {
+        "application_number": [
+          "NDA019039"
+        ],
+        "brand_name": [
+          "KIT FOR THE PREPARATION OF TECHNETIUM TC99M PYROPHOSPHATE"
+        ],
+        "generic_name": [
+          "TECHNETIUM TC99M PYROPHOSPHATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "45567-0060"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "TECHNETIUM TC-99M PYROPHOSPHATE"
+        ],
+        "spl_id": [
+          "3010b45e-eed1-a5d0-e063-6294a90a40cf"
+        ],
+        "spl_set_id": [
+          "1f0cbd23-2fb3-43b7-b8af-7de246151149"
+        ],
+        "package_ndc": [
+          "45567-0060-1",
+          "45567-0060-2"
+        ],
+        "nui": [
+          "N0000177914",
+          "N0000000205"
+        ],
+        "pharm_class_epc": [
+          "Radioactive Diagnostic Agent [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Radiopharmaceutical Activity [MoA]"
+        ],
+        "unii": [
+          "5L76I61H2B"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Medical Imaging"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "CIS-PYRO, Injection, 12 mg/10 mL (NDC 45567-0060-1)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "12/27/2023",
+      "package_ndc": "45567-0060-2",
+      "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection",
+      "contact_info": "800-818-4555",
+      "availability": "Unavailable",
+      "related_info": "New supply anticipated Q2 2026",
+      "openfda": {
+        "application_number": [
+          "NDA019039"
+        ],
+        "brand_name": [
+          "KIT FOR THE PREPARATION OF TECHNETIUM TC99M PYROPHOSPHATE"
+        ],
+        "generic_name": [
+          "TECHNETIUM TC99M PYROPHOSPHATE"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "45567-0060"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "TECHNETIUM TC-99M PYROPHOSPHATE"
+        ],
+        "spl_id": [
+          "3010b45e-eed1-a5d0-e063-6294a90a40cf"
+        ],
+        "spl_set_id": [
+          "1f0cbd23-2fb3-43b7-b8af-7de246151149"
+        ],
+        "package_ndc": [
+          "45567-0060-1",
+          "45567-0060-2"
+        ],
+        "nui": [
+          "N0000177914",
+          "N0000000205"
+        ],
+        "pharm_class_epc": [
+          "Radioactive Diagnostic Agent [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Radiopharmaceutical Activity [MoA]"
+        ],
+        "unii": [
+          "5L76I61H2B"
+        ]
+      },
+      "update_date": "06/10/2026",
+      "therapeutic_category": [
+        "Medical Imaging"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "CIS-PYRO, Injection, 12 mg/10 mL (NDC 45567-0060-2)",
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    }
+  ]
+}

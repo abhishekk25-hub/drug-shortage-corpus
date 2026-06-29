@@ -1,0 +1,316 @@
+{
+  "drug_name": "Cromolyn Sodium Concentrate",
+  "record_file": "records/cromolyn_sodium_concentrate.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "69784-200-96",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "Distributed by Omnivium Pharmaceuticals LLC (888) 807-9195 or customerservice@omniviumpharma.com",
+      "availability": "Limited Availability",
+      "related_info": "No longer manufactured, some supplies still available in supply chain. Distributed by Woodward Pharma Services LLC (248) 308-1120 Ext 2",
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Cromolyn Sodium, Concentrate, 100 mg/5 mL (NDC 69784-200-96)",
+      "company_name": "Ailex Pharmaceuticals",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "16571-600-96",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "(201) 961-9000 or contact@risingpharma.com",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202583"
+        ],
+        "brand_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "generic_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Rising Pharma Holdings, Inc."
+        ],
+        "product_ndc": [
+          "16571-600"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "rxcui": [
+          "831261"
+        ],
+        "spl_id": [
+          "ca2c72ae-db00-4694-9fd0-d4b6b45f8108"
+        ],
+        "spl_set_id": [
+          "61c9cb85-129e-4490-b5f7-357307fcecbf"
+        ],
+        "package_ndc": [
+          "16571-600-96"
+        ],
+        "unii": [
+          "Q2WXR1I0PK"
+        ]
+      },
+      "update_date": "06/01/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Cromolyn Sodium, Concentrate, 100 mg/5 mL (NDC 16571-600-96)",
+      "company_name": "Rising Pharma Holdings, Inc.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "81665-104-96",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "Distributed by Omnivium Pharmaceuticals LLC (888) 807-9195 or customerservice@omniviumpharma.com",
+      "availability": "Available",
+      "related_info": "Distributed by Omnivium Pharmaceuticals LLC (888) 807-9195",
+      "openfda": {
+        "application_number": [
+          "ANDA209264"
+        ],
+        "brand_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "generic_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Omnivium Pharmaceuticals LLC"
+        ],
+        "product_ndc": [
+          "81665-104"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "rxcui": [
+          "831261"
+        ],
+        "spl_id": [
+          "fd09b0f1-907c-4d4d-a693-9756efd60f20"
+        ],
+        "spl_set_id": [
+          "a742664b-265e-49f9-9744-d04e1fb620ae"
+        ],
+        "package_ndc": [
+          "81665-104-96"
+        ],
+        "unii": [
+          "Q2WXR1I0PK"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Cromolyn Sodium, Concentrate, 100 mg/5 mL (NDC 81665-104-96)",
+      "company_name": "Ailex Pharmaceuticals",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "42571-132-52",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "(908) 484-7410",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA202745"
+        ],
+        "brand_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "generic_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Micro Labs Limited"
+        ],
+        "product_ndc": [
+          "42571-132"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "rxcui": [
+          "831261"
+        ],
+        "spl_id": [
+          "22ffea9c-cd39-22dd-e063-6394a90aae4b"
+        ],
+        "spl_set_id": [
+          "93f80edb-3b38-423e-8cd6-5b5cb4393ec2"
+        ],
+        "package_ndc": [
+          "42571-132-21",
+          "42571-132-52"
+        ],
+        "unii": [
+          "Q2WXR1I0PK"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Cromolyn Sodium, Concentrate, 100 mg/5 mL (NDC 42571-132-52)",
+      "company_name": "Micro Labs LTD",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "0037-0678-96",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "(800) 796-9526",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA020479"
+        ],
+        "brand_name": [
+          "GASTROCROM"
+        ],
+        "generic_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Viatris Specialty LLC"
+        ],
+        "product_ndc": [
+          "0037-0678"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "rxcui": [
+          "831261",
+          "831269"
+        ],
+        "spl_id": [
+          "15aec235-80e7-4d95-b48c-bbca69b4b04d"
+        ],
+        "spl_set_id": [
+          "00623958-a8fe-47d1-a0d2-0aa4e2f7966e"
+        ],
+        "package_ndc": [
+          "0037-0678-08",
+          "0037-0678-96"
+        ],
+        "unii": [
+          "Q2WXR1I0PK"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Gastrocrom, Concentrate, 20 mg/1 mL (NDC 0037-0678-96)",
+      "company_name": "Mylan Specialty, a Viatris Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "11/03/2023",
+      "package_ndc": "76204-025-96",
+      "generic_name": "Cromolyn Sodium Concentrate",
+      "contact_info": "Distributed by Omnivium Pharmaceuticals LLC (888) 807-9195 or customerservice@omniviumpharma.com",
+      "availability": "Limited Availability",
+      "related_info": "No longer manufactured, some supplies still available in supply chain. Distributed by Ritedose Pharmaceuticals, LLC (855) 806 3300",
+      "openfda": {
+        "application_number": [
+          "ANDA209264"
+        ],
+        "brand_name": [
+          "CROMOLYN SODIUM ORAL SOLUTION (CONCENTRATE)"
+        ],
+        "generic_name": [
+          "CROMOLYN SODIUM ORAL SOLUTION (CONCENTRATE)"
+        ],
+        "manufacturer_name": [
+          "Ritedose Pharmaceuticals, LLC"
+        ],
+        "product_ndc": [
+          "76204-025"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CROMOLYN SODIUM"
+        ],
+        "rxcui": [
+          "831261"
+        ],
+        "spl_id": [
+          "459fa806-53ad-d48e-e063-6394a90af72b"
+        ],
+        "spl_set_id": [
+          "d208df15-c823-6e0d-e053-2a95a90ad1be"
+        ],
+        "package_ndc": [
+          "76204-025-08",
+          "76204-025-96"
+        ],
+        "unii": [
+          "Q2WXR1I0PK"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Pulmonary/Allergy"
+      ],
+      "dosage_form": "Concentrate",
+      "presentation": "Cromolyn Sodium, Concentrate, 100 mg/5 mL (NDC 76204-025-96)",
+      "company_name": "Ailex Pharmaceuticals",
+      "shortage_reason": "Other",
+      "status": "Current"
+    }
+  ]
+}

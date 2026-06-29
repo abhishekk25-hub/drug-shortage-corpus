@@ -1,34 +1,6 @@
 {
   "drug_name": "Furosemide Injection",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 30,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [
-    "Loop Diuretic [EPC]"
-  ],
-  "pharm_class_pe": [
-    "Increased Diuresis at Loop of Henle [PE]"
-  ],
-  "substance_name": [
-    "FUROSEMIDE"
-  ],
-  "marketed_products": [
-    "FUROSEMIDE [Accord Healthcare Inc.]",
-    "FUROSEMIDE [Avet Pharmaceuticals, Inc.]",
-    "FUROSEMIDE [Baxter Healthcare]",
-    "FUROSEMIDE [Eugia US LLC]",
-    "FUROSEMIDE [Fresenius Kabi USA, LLC]",
-    "FUROSEMIDE [Gland Pharma Limited]",
-    "FUROSEMIDE [Hospira, Inc., a Pfizer Company]",
-    "FUROSEMIDE [Meitheal Pharmaceuticals, Inc.]",
-    "HYDRALAZINE HYDROCHLORIDE [Meitheal Pharmaceuticals, Inc.]"
-  ],
+  "record_file": "records/furosemide_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

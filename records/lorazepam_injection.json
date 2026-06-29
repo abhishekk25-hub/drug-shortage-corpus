@@ -1,27 +1,6 @@
 {
   "drug_name": "Lorazepam Injection",
-  "clinical_class": "Neurology",
-  "therapeutic_category": [
-    "Neurology"
-  ],
-  "record_count": 11,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "Benzodiazepine [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LORAZEPAM"
-  ],
-  "marketed_products": [
-    "ATIVAN [Hikma Pharmaceuticals USA, Inc.]",
-    "LORAZEPAM [Amphastar Pharmaceuticals, Inc.]",
-    "LORAZEPAM [Fresenius Kabi USA, LLC]",
-    "LORAZEPAM [Hikma Pharmaceuticals USA, Inc.]",
-    "LORAZEPAM [Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/lorazepam_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

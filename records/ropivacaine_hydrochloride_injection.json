@@ -1,26 +1,6 @@
 {
   "drug_name": "Ropivacaine Hydrochloride Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia"
-  ],
-  "record_count": 46,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "ROPIVACAINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "NAROPIN [Fresenius Kabi USA, LLC]",
-    "ROPIVACAINE HYDROCHLORIDE [Caplin Steriles, Ltd.]",
-    "ROPIVACAINE HYDROCHLORIDE [Eugia US LLC]",
-    "ROPIVACAINE HYDROCHLORIDE [Fresenius Kabi USA, LLC]",
-    "ROPIVACAINE HYDROCHLORIDE [InfoRLife SA]",
-    "ROPIVACAINE HYDROCHLORIDE [Somerset Therapeutics, LLC]"
-  ],
+  "record_file": "records/ropivacaine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

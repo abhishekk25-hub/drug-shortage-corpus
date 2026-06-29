@@ -1,0 +1,151 @@
+{
+  "drug_name": "Lincomycin Hydrochloride Injection",
+  "record_file": "records/lincomycin_hydrochloride_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "03/26/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/26/2026",
+      "package_ndc": "39822-0355-6",
+      "generic_name": "Lincomycin Hydrochloride Injection",
+      "contact_info": "866-390-4411",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "update_date": "03/26/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lincomycin Hydrochloride, Injection, 3 grams/10 mL vial x 10 count (NDC 39822-0355-6)",
+      "company_name": "XGen Pharmaceuticals DJB, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "0009-0104-04",
+      "generic_name": "Lincomycin Hydrochloride Injection",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA050317"
+        ],
+        "brand_name": [
+          "LINCOCIN"
+        ],
+        "generic_name": [
+          "LINCOMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Pharmacia & Upjohn Company LLC"
+        ],
+        "product_ndc": [
+          "0009-0104",
+          "0009-0555",
+          "0009-0107"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCONJUNCTIVAL"
+        ],
+        "substance_name": [
+          "LINCOMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "102787",
+          "239212"
+        ],
+        "spl_id": [
+          "7e2f3780-88ee-4971-a4ab-3d6cd972c42c"
+        ],
+        "spl_set_id": [
+          "c01906fa-2c73-4c13-9765-2fd06628d263"
+        ],
+        "package_ndc": [
+          "0009-0555-01",
+          "0009-0104-04",
+          "0009-0107-04"
+        ],
+        "unii": [
+          "M6T05Z2B68"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lincocin, Injection, 2 mL multiple dose vial (NDC 0009-0104-04)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/26/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/26/2026",
+      "package_ndc": "39822-0350-2",
+      "generic_name": "Lincomycin Hydrochloride Injection",
+      "contact_info": "866-390-4411",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA201746"
+        ],
+        "brand_name": [
+          "LINCOMYCIN"
+        ],
+        "generic_name": [
+          "LINCOMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "XGen Pharmaceuticals DJB, Inc."
+        ],
+        "product_ndc": [
+          "39822-0350",
+          "39822-0353"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCONJUNCTIVAL"
+        ],
+        "substance_name": [
+          "LINCOMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "239212"
+        ],
+        "spl_id": [
+          "df369d62-f1a4-1a53-e053-2995a90abbf9"
+        ],
+        "spl_set_id": [
+          "61f4851d-d919-400d-912a-05eb9dca11d4"
+        ],
+        "package_ndc": [
+          "39822-0350-1",
+          "39822-0350-2",
+          "39822-0353-6"
+        ],
+        "unii": [
+          "M6T05Z2B68"
+        ]
+      },
+      "update_date": "03/26/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lincomycin Hydrochloride, Injection, 600 mg/2 mL vial x 10 count (NDC 39822-0350-2)",
+      "company_name": "XGen Pharmaceuticals DJB, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

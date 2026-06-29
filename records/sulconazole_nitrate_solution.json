@@ -1,0 +1,184 @@
+{
+  "drug_name": "Sulconazole Nitrate Solution",
+  "record_file": "records/sulconazole_nitrate_solution.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "05/08/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/08/2026",
+      "package_ndc": "72143-321-30",
+      "generic_name": "Sulconazole Nitrate Solution",
+      "contact_info": "480-434-6670",
+      "related_info": "Discontinuation of the manufacture of the drug. Manufactured for JG Pharma",
+      "openfda": {
+        "application_number": [
+          "NDA018738"
+        ],
+        "brand_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "generic_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "manufacturer_name": [
+          "JG Pharma Inc."
+        ],
+        "product_ndc": [
+          "72143-321"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TOPICAL"
+        ],
+        "substance_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "rxcui": [
+          "313125"
+        ],
+        "spl_id": [
+          "53b9389f-e8ec-e494-e063-6394a90a48bc"
+        ],
+        "spl_set_id": [
+          "cf6f4340-940c-4a61-b675-456e3297d810"
+        ],
+        "package_ndc": [
+          "72143-321-30"
+        ],
+        "unii": [
+          "1T89100D5U"
+        ]
+      },
+      "update_date": "05/08/2026",
+      "therapeutic_category": [
+        "Dermatology"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "Sulconazole Nitrate, Solution, 30 mL (NDC 72143-321-30)",
+      "company_name": "Journey Medical Corporation",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "05/08/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/08/2026",
+      "package_ndc": "69489-721-05",
+      "generic_name": "Sulconazole Nitrate Solution",
+      "contact_info": "480-434-6670",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA018738"
+        ],
+        "brand_name": [
+          "EXELDERM"
+        ],
+        "generic_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "manufacturer_name": [
+          "Journey Medical Corporation"
+        ],
+        "product_ndc": [
+          "69489-721"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TOPICAL"
+        ],
+        "substance_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "rxcui": [
+          "208118",
+          "313125"
+        ],
+        "spl_id": [
+          "53b92932-d626-2d66-e063-6294a90a8f6a"
+        ],
+        "spl_set_id": [
+          "5b73e83e-8d3c-4d96-b4f6-9f854430add8"
+        ],
+        "package_ndc": [
+          "69489-721-30",
+          "69489-721-05"
+        ],
+        "unii": [
+          "1T89100D5U"
+        ]
+      },
+      "update_date": "05/08/2026",
+      "therapeutic_category": [
+        "Dermatology"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "Exelderm, Solution, 1.0% 5 mL (NDC 69489-721-05)",
+      "company_name": "Journey Medical Corporation",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "05/08/2026",
+      "update_type": "New",
+      "initial_posting_date": "05/08/2026",
+      "package_ndc": "69489-721-30",
+      "generic_name": "Sulconazole Nitrate Solution",
+      "contact_info": "480-434-6670",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA018738"
+        ],
+        "brand_name": [
+          "EXELDERM"
+        ],
+        "generic_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "manufacturer_name": [
+          "Journey Medical Corporation"
+        ],
+        "product_ndc": [
+          "69489-721"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "TOPICAL"
+        ],
+        "substance_name": [
+          "SULCONAZOLE NITRATE"
+        ],
+        "rxcui": [
+          "208118",
+          "313125"
+        ],
+        "spl_id": [
+          "53b92932-d626-2d66-e063-6294a90a8f6a"
+        ],
+        "spl_set_id": [
+          "5b73e83e-8d3c-4d96-b4f6-9f854430add8"
+        ],
+        "package_ndc": [
+          "69489-721-30",
+          "69489-721-05"
+        ],
+        "unii": [
+          "1T89100D5U"
+        ]
+      },
+      "update_date": "05/08/2026",
+      "therapeutic_category": [
+        "Dermatology"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "Exelderm, Solution, 1.0% 30 mL (NDC 69489-721-30)",
+      "company_name": "Journey Medical Corporation",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

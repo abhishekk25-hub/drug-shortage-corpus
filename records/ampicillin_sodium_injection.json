@@ -1,0 +1,343 @@
+{
+  "drug_name": "Ampicillin Sodium Injection",
+  "record_file": "records/ampicillin_sodium_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "12/08/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/08/2025",
+      "package_ndc": "0781-9408-95",
+      "generic_name": "Ampicillin Sodium Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of private label only",
+      "openfda": {
+        "application_number": [
+          "ANDA061395"
+        ],
+        "brand_name": [
+          "AMPICILLIN"
+        ],
+        "generic_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-9408",
+          "0781-9401",
+          "0781-9402",
+          "0781-9407",
+          "0781-9404"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "rxcui": [
+          "308207",
+          "1721473",
+          "1721474",
+          "1721475",
+          "1721476"
+        ],
+        "spl_id": [
+          "a3ddae6c-ac4c-425f-82b0-eb388d92bc0e"
+        ],
+        "spl_set_id": [
+          "b371e1a5-1fef-4df2-8940-c4fc02b9e2f0"
+        ],
+        "package_ndc": [
+          "0781-9401-78",
+          "0781-9401-95",
+          "0781-9402-78",
+          "0781-9402-95",
+          "0781-9407-78",
+          "0781-9407-95",
+          "0781-9404-85",
+          "0781-9404-95",
+          "0781-9408-80",
+          "0781-9408-95"
+        ],
+        "unii": [
+          "JFN36L5S8K"
+        ]
+      },
+      "update_date": "12/08/2025",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ampicillin Sodium, Injection, 2 g (NDC 0781-9408-95)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/08/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/08/2025",
+      "package_ndc": "0781-9413-92",
+      "generic_name": "Ampicillin Sodium Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of private label only",
+      "openfda": {
+        "application_number": [
+          "ANDA062738"
+        ],
+        "brand_name": [
+          "AMPICILLIN"
+        ],
+        "generic_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-9413",
+          "0781-9412"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "rxcui": [
+          "1721475",
+          "1721476"
+        ],
+        "spl_id": [
+          "f1afd007-8e8c-40e2-b353-8def35a0ce8b"
+        ],
+        "spl_set_id": [
+          "f77db491-31c4-4a7c-a114-0f3244c97090"
+        ],
+        "package_ndc": [
+          "0781-9412-15",
+          "0781-9412-92",
+          "0781-9413-15",
+          "0781-9413-92"
+        ],
+        "unii": [
+          "JFN36L5S8K"
+        ]
+      },
+      "update_date": "12/08/2025",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ampicillin Sodium, Injection, 2 g (NDC 0781-9413-92)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/08/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/08/2025",
+      "package_ndc": "0781-9409-95",
+      "generic_name": "Ampicillin Sodium Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of private label only",
+      "openfda": {
+        "application_number": [
+          "ANDA061395"
+        ],
+        "brand_name": [
+          "AMPICILLIN"
+        ],
+        "generic_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-9409"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "rxcui": [
+          "789980"
+        ],
+        "spl_id": [
+          "86e9a3cc-bc65-4d4f-916d-98c916588730"
+        ],
+        "spl_set_id": [
+          "5308ddfa-4a5b-4f7b-83ce-9d1b528e050d"
+        ],
+        "package_ndc": [
+          "0781-9409-46",
+          "0781-9409-95"
+        ],
+        "unii": [
+          "JFN36L5S8K"
+        ]
+      },
+      "update_date": "12/08/2025",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ampicillin Sodium, Injection, 10 g (NDC 0781-9409-95)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/08/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/08/2025",
+      "package_ndc": "0781-9412-92",
+      "generic_name": "Ampicillin Sodium Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of private label only",
+      "openfda": {
+        "application_number": [
+          "ANDA062738"
+        ],
+        "brand_name": [
+          "AMPICILLIN"
+        ],
+        "generic_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-9412",
+          "0781-9413"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "rxcui": [
+          "1721475",
+          "1721476"
+        ],
+        "spl_id": [
+          "f1afd007-8e8c-40e2-b353-8def35a0ce8b"
+        ],
+        "spl_set_id": [
+          "f77db491-31c4-4a7c-a114-0f3244c97090"
+        ],
+        "package_ndc": [
+          "0781-9412-15",
+          "0781-9412-92",
+          "0781-9413-15",
+          "0781-9413-92"
+        ],
+        "unii": [
+          "JFN36L5S8K"
+        ]
+      },
+      "update_date": "12/08/2025",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ampicillin Sodium, Injection, 1 g (NDC 0781-9412-92)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/08/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/08/2025",
+      "package_ndc": "0781-9404-95",
+      "generic_name": "Ampicillin Sodium Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of private label only",
+      "openfda": {
+        "application_number": [
+          "ANDA061395"
+        ],
+        "brand_name": [
+          "AMPICILLIN"
+        ],
+        "generic_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-9404",
+          "0781-9401",
+          "0781-9402",
+          "0781-9407",
+          "0781-9408"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "AMPICILLIN SODIUM"
+        ],
+        "rxcui": [
+          "308207",
+          "1721473",
+          "1721474",
+          "1721475",
+          "1721476"
+        ],
+        "spl_id": [
+          "a3ddae6c-ac4c-425f-82b0-eb388d92bc0e"
+        ],
+        "spl_set_id": [
+          "b371e1a5-1fef-4df2-8940-c4fc02b9e2f0"
+        ],
+        "package_ndc": [
+          "0781-9401-78",
+          "0781-9401-95",
+          "0781-9402-78",
+          "0781-9402-95",
+          "0781-9407-78",
+          "0781-9407-95",
+          "0781-9404-85",
+          "0781-9404-95",
+          "0781-9408-80",
+          "0781-9408-95"
+        ],
+        "unii": [
+          "JFN36L5S8K"
+        ]
+      },
+      "update_date": "12/08/2025",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Ampicillin Sodium, Injection, 1 g (NDC 0781-9404-95)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

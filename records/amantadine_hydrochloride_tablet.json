@@ -1,0 +1,192 @@
+{
+  "drug_name": "Amantadine Hydrochloride Tablet",
+  "record_file": "records/amantadine_hydrochloride_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-0111-00",
+      "generic_name": "Amantadine Hydrochloride Tablet",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076186"
+        ],
+        "brand_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-0111"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "849395"
+        ],
+        "spl_id": [
+          "45af44df-1a9b-32b6-e063-6394a90acdaf"
+        ],
+        "spl_set_id": [
+          "63d9d4aa-5f92-45b0-98d0-d6ec38b727cb"
+        ],
+        "package_ndc": [
+          "0832-0111-00",
+          "0832-0111-50",
+          "0832-0111-89",
+          "0832-0111-03"
+        ],
+        "unii": [
+          "M6Q1EO9TD0"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Antiviral",
+        "Neurology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Amantadine Hydrochloride, Tablet, 100 mg (NDC 0832-0111-00)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-0111-50",
+      "generic_name": "Amantadine Hydrochloride Tablet",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076186"
+        ],
+        "brand_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-0111"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "849395"
+        ],
+        "spl_id": [
+          "45af44df-1a9b-32b6-e063-6394a90acdaf"
+        ],
+        "spl_set_id": [
+          "63d9d4aa-5f92-45b0-98d0-d6ec38b727cb"
+        ],
+        "package_ndc": [
+          "0832-0111-00",
+          "0832-0111-50",
+          "0832-0111-89",
+          "0832-0111-03"
+        ],
+        "unii": [
+          "M6Q1EO9TD0"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Antiviral",
+        "Neurology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Amantadine Hydrochloride, Tablet, 100 mg (NDC 0832-0111-50)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/23/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/23/2025",
+      "package_ndc": "0832-0111-03",
+      "generic_name": "Amantadine Hydrochloride Tablet",
+      "contact_info": "763-315-2000",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076186"
+        ],
+        "brand_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Upsher-Smith Laboratories, LLC"
+        ],
+        "product_ndc": [
+          "0832-0111"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMANTADINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "849395"
+        ],
+        "spl_id": [
+          "45af44df-1a9b-32b6-e063-6394a90acdaf"
+        ],
+        "spl_set_id": [
+          "63d9d4aa-5f92-45b0-98d0-d6ec38b727cb"
+        ],
+        "package_ndc": [
+          "0832-0111-00",
+          "0832-0111-50",
+          "0832-0111-89",
+          "0832-0111-03"
+        ],
+        "unii": [
+          "M6Q1EO9TD0"
+        ]
+      },
+      "update_date": "07/23/2025",
+      "therapeutic_category": [
+        "Antiviral",
+        "Neurology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Amantadine Hydrochloride, Tablet, 100 mg (NDC 0832-0111-03)",
+      "company_name": "Upsher-Smith Laboratories, LLC",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

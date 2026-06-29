@@ -1,27 +1,6 @@
 {
   "drug_name": "Dextrose Monohydrate 10% Injection",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism",
-    "Gastroenterology",
-    "Other",
-    "Pediatric"
-  ],
-  "record_count": 13,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "DEXTROSE MONOHYDRATE"
-  ],
-  "marketed_products": [
-    "DEXTROSE [B. Braun Medical Inc.]",
-    "DEXTROSE [Baxter Healthcare]",
-    "DEXTROSE [Fresenius Kabi USA, LLC]",
-    "DEXTROSE [Otsuka ICU Medical LLC]"
-  ],
+  "record_file": "records/dextrose_monohydrate_10_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

@@ -1,26 +1,6 @@
 {
   "drug_name": "Sterile Water Injection",
-  "clinical_class": "Other",
-  "therapeutic_category": [
-    "Other"
-  ],
-  "record_count": 12,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "WATER"
-  ],
-  "marketed_products": [
-    "BACTERIOSTATIC WATER [Hospira, Inc., a Pfizer Company]",
-    "STERILE WATER [Fresenius Kabi USA, LLC]",
-    "STERILE WATER [Hikma Pharmaceuticals USA, Inc.]",
-    "STERILE WATER [Hospira, Inc., a Pfizer Company]",
-    "STERILE WATER [Medefil, Inc.]",
-    "STERILE WATER [Nephron Pharmaceuticals Corporation]"
-  ],
+  "record_file": "records/sterile_water_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

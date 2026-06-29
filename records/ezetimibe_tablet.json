@@ -1,0 +1,216 @@
+{
+  "drug_name": "Ezetimibe Tablet",
+  "record_file": "records/ezetimibe_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "06/27/2025",
+      "update_type": "New",
+      "initial_posting_date": "06/27/2025",
+      "package_ndc": "0591-3713-19",
+      "generic_name": "Ezetimibe Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the product",
+      "openfda": {
+        "application_number": [
+          "ANDA200831"
+        ],
+        "brand_name": [
+          "EZETIMIBE"
+        ],
+        "generic_name": [
+          "EZETIMIBE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3713"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "EZETIMIBE"
+        ],
+        "rxcui": [
+          "349556"
+        ],
+        "spl_id": [
+          "24aaf5ca-08e0-4db8-9734-cf2a606f8e57"
+        ],
+        "spl_set_id": [
+          "f26e7a4e-b3d9-4cf8-baf0-7423d46cd8ba"
+        ],
+        "package_ndc": [
+          "0591-3713-30",
+          "0591-3713-19",
+          "0591-3713-05"
+        ],
+        "nui": [
+          "N0000008553",
+          "N0000175911"
+        ],
+        "pharm_class_pe": [
+          "Decreased Cholesterol Absorption [PE]"
+        ],
+        "pharm_class_epc": [
+          "Dietary Cholesterol Absorption Inhibitor [EPC]"
+        ],
+        "unii": [
+          "EOR26LQQ24"
+        ]
+      },
+      "update_date": "06/27/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Ezetimibe, Tablet, 10 mg (NDC 0591-3713-19)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "06/27/2025",
+      "update_type": "New",
+      "initial_posting_date": "06/27/2025",
+      "package_ndc": "0591-3713-05",
+      "generic_name": "Ezetimibe Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the product",
+      "openfda": {
+        "application_number": [
+          "ANDA200831"
+        ],
+        "brand_name": [
+          "EZETIMIBE"
+        ],
+        "generic_name": [
+          "EZETIMIBE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3713"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "EZETIMIBE"
+        ],
+        "rxcui": [
+          "349556"
+        ],
+        "spl_id": [
+          "24aaf5ca-08e0-4db8-9734-cf2a606f8e57"
+        ],
+        "spl_set_id": [
+          "f26e7a4e-b3d9-4cf8-baf0-7423d46cd8ba"
+        ],
+        "package_ndc": [
+          "0591-3713-30",
+          "0591-3713-19",
+          "0591-3713-05"
+        ],
+        "nui": [
+          "N0000008553",
+          "N0000175911"
+        ],
+        "pharm_class_pe": [
+          "Decreased Cholesterol Absorption [PE]"
+        ],
+        "pharm_class_epc": [
+          "Dietary Cholesterol Absorption Inhibitor [EPC]"
+        ],
+        "unii": [
+          "EOR26LQQ24"
+        ]
+      },
+      "update_date": "06/27/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Ezetimibe, Tablet, 10 mg (NDC 0591-3713-05)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "06/27/2025",
+      "update_type": "New",
+      "initial_posting_date": "06/27/2025",
+      "package_ndc": "0591-3713-30",
+      "generic_name": "Ezetimibe Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the product",
+      "openfda": {
+        "application_number": [
+          "ANDA200831"
+        ],
+        "brand_name": [
+          "EZETIMIBE"
+        ],
+        "generic_name": [
+          "EZETIMIBE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-3713"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "EZETIMIBE"
+        ],
+        "rxcui": [
+          "349556"
+        ],
+        "spl_id": [
+          "24aaf5ca-08e0-4db8-9734-cf2a606f8e57"
+        ],
+        "spl_set_id": [
+          "f26e7a4e-b3d9-4cf8-baf0-7423d46cd8ba"
+        ],
+        "package_ndc": [
+          "0591-3713-30",
+          "0591-3713-19",
+          "0591-3713-05"
+        ],
+        "nui": [
+          "N0000008553",
+          "N0000175911"
+        ],
+        "pharm_class_pe": [
+          "Decreased Cholesterol Absorption [PE]"
+        ],
+        "pharm_class_epc": [
+          "Dietary Cholesterol Absorption Inhibitor [EPC]"
+        ],
+        "unii": [
+          "EOR26LQQ24"
+        ]
+      },
+      "update_date": "06/27/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Ezetimibe, Tablet, 10 mg (NDC 0591-3713-30)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

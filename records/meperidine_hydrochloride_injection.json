@@ -1,21 +1,6 @@
 {
   "drug_name": "Meperidine Hydrochloride Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction"
-  ],
-  "record_count": 10,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [],
-  "marketed_products": [
-    "DEMEROL [Hospira, Inc., a Pfizer Company]",
-    "MEPERIDINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/meperidine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

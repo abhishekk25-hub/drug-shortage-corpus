@@ -1,0 +1,117 @@
+{
+  "drug_name": "Desmopressin Acetate Spray",
+  "record_file": "records/desmopressin_acetate_spray.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/12/2021",
+      "package_ndc": "55566-2500-0",
+      "generic_name": "Desmopressin Acetate Spray",
+      "contact_info": "888-337-7464",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Hematology"
+      ],
+      "dosage_form": "Spray",
+      "presentation": "Ddavp, Spray, .1 ug/1 mL (NDC 55566-2500-0)",
+      "company_name": "Ferring",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/12/2021",
+      "package_ndc": "69918-501-05",
+      "generic_name": "Desmopressin Acetate Spray",
+      "contact_info": "888-337-7464",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Hematology"
+      ],
+      "dosage_form": "Spray",
+      "presentation": "Desmopressin Acetate, Spray, 10 ug/.1 mL (NDC 69918-501-05)",
+      "company_name": "Ferring",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/12/2021",
+      "package_ndc": "60505-0815-0",
+      "generic_name": "Desmopressin Acetate Spray",
+      "contact_info": "800-706-5575",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA076703"
+        ],
+        "brand_name": [
+          "DESMOPRESSIN ACETATE"
+        ],
+        "generic_name": [
+          "DESMOPRESSIN ACETATE"
+        ],
+        "manufacturer_name": [
+          "Apotex Corp."
+        ],
+        "product_ndc": [
+          "60505-0815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "NASAL"
+        ],
+        "substance_name": [
+          "DESMOPRESSIN ACETATE"
+        ],
+        "rxcui": [
+          "849506"
+        ],
+        "spl_id": [
+          "f90935bd-bb23-2f9c-3271-8508e92d45c4"
+        ],
+        "spl_set_id": [
+          "1ac423b8-27a6-4cef-4a82-c50bf81b4f49"
+        ],
+        "package_ndc": [
+          "60505-0815-0"
+        ],
+        "unii": [
+          "XB13HYU18U"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Hematology"
+      ],
+      "dosage_form": "Spray",
+      "presentation": "Desmopressin Acetate (needs No Refrigeration), Spray, 10 ug (NDC 60505-0815-0)",
+      "company_name": "Apotex Corp.",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/12/2021",
+      "package_ndc": "0053-6871-00",
+      "generic_name": "Desmopressin Acetate Spray",
+      "contact_info": "888-337-7464",
+      "availability": "Unavailable",
+      "related_info": "Estimated recovery: TBD",
+      "update_date": "05/01/2026",
+      "therapeutic_category": [
+        "Hematology"
+      ],
+      "dosage_form": "Spray",
+      "presentation": "Stimate, Spray, 1.5 mg/1 mL (NDC 0053-6871-00)",
+      "company_name": "Ferring",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    }
+  ]
+}

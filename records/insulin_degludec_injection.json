@@ -1,0 +1,228 @@
+{
+  "drug_name": "Insulin Degludec Injection",
+  "record_file": "records/insulin_degludec_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-403-15",
+      "generic_name": "Insulin Degludec Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Degludec 3 mL U-100 FlexTouch® will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA203314"
+        ],
+        "brand_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "generic_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-403",
+          "73070-503",
+          "73070-400"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "rxcui": [
+          "1670011",
+          "1670021",
+          "2107520"
+        ],
+        "spl_id": [
+          "6bb8d7a1-4fd3-4c63-8a88-910bbcb3f1ad"
+        ],
+        "spl_set_id": [
+          "c1be283d-4b1d-4996-b2a7-4488dbff3037"
+        ],
+        "package_ndc": [
+          "73070-403-15",
+          "73070-503-15",
+          "73070-400-11"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "54Q18076QB"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Degludec, Injection, 3 mL Insulin Degludec 100 units/mL (U-100) FlexTouch® (NDC 73070-403-15)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-400-11",
+      "generic_name": "Insulin Degludec Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Degludec 10 mL vial will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA203314"
+        ],
+        "brand_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "generic_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-400",
+          "73070-403",
+          "73070-503"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "rxcui": [
+          "1670011",
+          "1670021",
+          "2107520"
+        ],
+        "spl_id": [
+          "6bb8d7a1-4fd3-4c63-8a88-910bbcb3f1ad"
+        ],
+        "spl_set_id": [
+          "c1be283d-4b1d-4996-b2a7-4488dbff3037"
+        ],
+        "package_ndc": [
+          "73070-403-15",
+          "73070-503-15",
+          "73070-400-11"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "54Q18076QB"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Degludec, Injection, 10 mL Insulin Degludec vial (NDC 73070-400-11)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/21/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/21/2025",
+      "package_ndc": "73070-503-15",
+      "generic_name": "Insulin Degludec Injection",
+      "contact_info": "609-987-5800",
+      "related_info": "Unbranded Insulin Degludec 3 mL U-200 FlexTouch® will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025.",
+      "openfda": {
+        "application_number": [
+          "BLA203314"
+        ],
+        "brand_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "generic_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "manufacturer_name": [
+          "Novo Nordisk Pharma, Inc."
+        ],
+        "product_ndc": [
+          "73070-503",
+          "73070-403",
+          "73070-400"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "INSULIN DEGLUDEC"
+        ],
+        "rxcui": [
+          "1670011",
+          "1670021",
+          "2107520"
+        ],
+        "spl_id": [
+          "6bb8d7a1-4fd3-4c63-8a88-910bbcb3f1ad"
+        ],
+        "spl_set_id": [
+          "c1be283d-4b1d-4996-b2a7-4488dbff3037"
+        ],
+        "package_ndc": [
+          "73070-403-15",
+          "73070-503-15",
+          "73070-400-11"
+        ],
+        "nui": [
+          "M0011417",
+          "N0000175453"
+        ],
+        "pharm_class_cs": [
+          "Insulin [CS]"
+        ],
+        "pharm_class_epc": [
+          "Insulin Analog [EPC]"
+        ],
+        "unii": [
+          "54Q18076QB"
+        ]
+      },
+      "update_date": "07/21/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Insulin Degludec, Injection, 3 mL Insulin Degludec 200 units/mL (U-200) FlexTouch® (NDC 73070-503-15)",
+      "company_name": "Novo Nordisk, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "drug_name": "Guanfacine Hydrochloride Tablet, Extended Release",
+  "record_file": "records/guanfacine_hydrochloride_tablet_extended_release.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "11/13/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/13/2025",
+      "package_ndc": "0228-2850-11",
+      "generic_name": "Guanfacine Hydrochloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA200881"
+        ],
+        "brand_name": [
+          "GUANFACINE"
+        ],
+        "generic_name": [
+          "GUANFACINE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0228-2850",
+          "0228-2851",
+          "0228-2853",
+          "0228-2855"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "GUANFACINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "862006",
+          "862013",
+          "862019",
+          "862025"
+        ],
+        "spl_id": [
+          "b9040df2-42e8-404d-9b90-331dd3efc38c"
+        ],
+        "spl_set_id": [
+          "3a171942-37af-430d-8b9d-bb678ca2be4b"
+        ],
+        "package_ndc": [
+          "0228-2850-11",
+          "0228-2851-11",
+          "0228-2853-11",
+          "0228-2855-11"
+        ],
+        "unii": [
+          "PML56A160O"
+        ]
+      },
+      "update_date": "11/13/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Guanfacine Hydrochloride, Tablet, Extended Release, 1 mg (NDC 0228-2850-11)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/13/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/13/2025",
+      "package_ndc": "0228-2853-11",
+      "generic_name": "Guanfacine Hydrochloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA200881"
+        ],
+        "brand_name": [
+          "GUANFACINE"
+        ],
+        "generic_name": [
+          "GUANFACINE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0228-2853",
+          "0228-2850",
+          "0228-2851",
+          "0228-2855"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "GUANFACINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "862006",
+          "862013",
+          "862019",
+          "862025"
+        ],
+        "spl_id": [
+          "b9040df2-42e8-404d-9b90-331dd3efc38c"
+        ],
+        "spl_set_id": [
+          "3a171942-37af-430d-8b9d-bb678ca2be4b"
+        ],
+        "package_ndc": [
+          "0228-2850-11",
+          "0228-2851-11",
+          "0228-2853-11",
+          "0228-2855-11"
+        ],
+        "unii": [
+          "PML56A160O"
+        ]
+      },
+      "update_date": "11/13/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Guanfacine Hydrochloride, Tablet, Extended Release, 3 mg (NDC 0228-2853-11)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/13/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/13/2025",
+      "package_ndc": "0228-2851-11",
+      "generic_name": "Guanfacine Hydrochloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA200881"
+        ],
+        "brand_name": [
+          "GUANFACINE"
+        ],
+        "generic_name": [
+          "GUANFACINE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0228-2851",
+          "0228-2850",
+          "0228-2853",
+          "0228-2855"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "GUANFACINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "862006",
+          "862013",
+          "862019",
+          "862025"
+        ],
+        "spl_id": [
+          "b9040df2-42e8-404d-9b90-331dd3efc38c"
+        ],
+        "spl_set_id": [
+          "3a171942-37af-430d-8b9d-bb678ca2be4b"
+        ],
+        "package_ndc": [
+          "0228-2850-11",
+          "0228-2851-11",
+          "0228-2853-11",
+          "0228-2855-11"
+        ],
+        "unii": [
+          "PML56A160O"
+        ]
+      },
+      "update_date": "11/13/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Guanfacine Hydrochloride, Tablet, Extended Release, 2 mg (NDC 0228-2851-11)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/13/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/13/2025",
+      "package_ndc": "0228-2855-11",
+      "generic_name": "Guanfacine Hydrochloride Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA200881"
+        ],
+        "brand_name": [
+          "GUANFACINE"
+        ],
+        "generic_name": [
+          "GUANFACINE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0228-2855",
+          "0228-2850",
+          "0228-2851",
+          "0228-2853"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "GUANFACINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "862006",
+          "862013",
+          "862019",
+          "862025"
+        ],
+        "spl_id": [
+          "b9040df2-42e8-404d-9b90-331dd3efc38c"
+        ],
+        "spl_set_id": [
+          "3a171942-37af-430d-8b9d-bb678ca2be4b"
+        ],
+        "package_ndc": [
+          "0228-2850-11",
+          "0228-2851-11",
+          "0228-2853-11",
+          "0228-2855-11"
+        ],
+        "unii": [
+          "PML56A160O"
+        ]
+      },
+      "update_date": "11/13/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Guanfacine Hydrochloride, Tablet, Extended Release, 4 mg (NDC 0228-2855-11)",
+      "company_name": "Actavis Pharma, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

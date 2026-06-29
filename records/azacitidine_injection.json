@@ -1,31 +1,6 @@
 {
   "drug_name": "Azacitidine Injection",
-  "clinical_class": "Oncology",
-  "therapeutic_category": [
-    "Oncology"
-  ],
-  "record_count": 9,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "Nucleoside Metabolic Inhibitor [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "AZACITIDINE"
-  ],
-  "marketed_products": [
-    "AZACITIDINE [Accord Healthcare Inc.]",
-    "AZACITIDINE [Armas Pharmaceuticals Inc]",
-    "AZACITIDINE [Dr. Reddy's Laboratories, Inc.]",
-    "AZACITIDINE [Eugia US LLC]",
-    "AZACITIDINE [Fresenius Kabi USA, LLC]",
-    "AZACITIDINE [Hikma Pharmaceuticals USA, Inc.]",
-    "AZACITIDINE [Meitheal Pharmaceuticals, Inc.]",
-    "AZACITIDINE [Teva Pharmaceuticals USA, Inc.]",
-    "VIDAZA [Bristol Myers Squibb Co.]"
-  ],
+  "record_file": "records/azacitidine_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

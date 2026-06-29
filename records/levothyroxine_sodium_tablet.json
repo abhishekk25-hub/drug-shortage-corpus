@@ -1,22 +1,6 @@
 {
   "drug_name": "Levothyroxine Sodium Tablet",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism"
-  ],
-  "record_count": 22,
-  "distinct_statuses": [
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LEVOTHYROXINE SODIUM"
-  ],
-  "marketed_products": [
-    "EUTHYROX [EMD Serono, Inc.]",
-    "[EMD Serono, Inc.]"
-  ],
+  "record_file": "records/levothyroxine_sodium_tablet.json",
   "openfda_records": [
     {
       "discontinued_date": "07/10/2025",

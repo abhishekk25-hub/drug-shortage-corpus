@@ -1,33 +1,6 @@
 {
   "drug_name": "Lisdexamfetamine Dimesylate Capsule",
-  "clinical_class": "Psychiatry",
-  "therapeutic_category": [
-    "Psychiatry"
-  ],
-  "record_count": 90,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LISDEXAMFETAMINE DIMESYLATE"
-  ],
-  "marketed_products": [
-    "LISDEXAMFETAMINE DIMESYLATE [Alvogen]",
-    "LISDEXAMFETAMINE DIMESYLATE [Amneal Pharmaceuticals]",
-    "LISDEXAMFETAMINE DIMESYLATE [Apotex Corp.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Elite Laboratories, Inc.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Hikma Pharmaceuticals USA, Inc.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Lannett Company, Inc.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Mylan Pharmaceuticals Inc., a Viatris Company]",
-    "LISDEXAMFETAMINE DIMESYLATE [Rhodes Pharmaceuticals L.P.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Solco Healthcare US, LLC]",
-    "LISDEXAMFETAMINE DIMESYLATE [SpecGx LLC]",
-    "LISDEXAMFETAMINE DIMESYLATE [Sun Pharmaceutical Industries, Inc.]",
-    "LISDEXAMFETAMINE DIMESYLATE [Teva Pharmaceuticals USA, Inc.]",
-    "VYVANSE [Takeda Pharmaceuticals USA Inc.]"
-  ],
+  "record_file": "records/lisdexamfetamine_dimesylate_capsule.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

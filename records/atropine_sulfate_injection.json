@@ -1,32 +1,6 @@
 {
   "drug_name": "Atropine Sulfate Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia",
-    "Neurology",
-    "Pediatric"
-  ],
-  "record_count": 18,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "ATROPINE SULFATE"
-  ],
-  "marketed_products": [
-    "ATROPINE SULFATE [Accord Healthcare Inc.]",
-    "ATROPINE SULFATE [American Regent, Inc.]",
-    "ATROPINE SULFATE [Amphastar Pharmaceuticals, Inc.]",
-    "ATROPINE SULFATE [Fresenius Kabi USA, LLC]",
-    "ATROPINE SULFATE [Hikma Pharmaceuticals USA, Inc.]",
-    "ATROPINE SULFATE [Hospira, Inc., a Pfizer Company]",
-    "ATROPINE SULFATE [Medefil, Inc.]",
-    "[Accord Healthcare Inc.]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/atropine_sulfate_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

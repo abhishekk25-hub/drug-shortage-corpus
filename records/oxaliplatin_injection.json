@@ -1,0 +1,276 @@
+{
+  "drug_name": "Oxaliplatin Injection",
+  "record_file": "records/oxaliplatin_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "10/20/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/20/2025",
+      "package_ndc": "0781-3315-70",
+      "generic_name": "Oxaliplatin Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA078817"
+        ],
+        "brand_name": [
+          "OXALIPLATIN"
+        ],
+        "generic_name": [
+          "OXALIPLATIN"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-3315",
+          "0781-3317"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "OXALIPLATIN"
+        ],
+        "rxcui": [
+          "1736776",
+          "1736781"
+        ],
+        "spl_id": [
+          "f3766495-fce3-461c-8c95-e890f5e3383f"
+        ],
+        "spl_set_id": [
+          "ab162009-6f84-4d56-ab56-5e84409ec814"
+        ],
+        "package_ndc": [
+          "0781-3315-70",
+          "0781-3317-80"
+        ],
+        "nui": [
+          "N0000175413",
+          "N0000175073"
+        ],
+        "pharm_class_epc": [
+          "Platinum-based Drug [EPC]"
+        ],
+        "unii": [
+          "04ZR38536J"
+        ]
+      },
+      "update_date": "10/20/2025",
+      "therapeutic_category": [
+        "Oncology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Oxaliplatin, Injection, 5 mg/1 mL (NDC 0781-3315-70)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "10/20/2025",
+      "update_type": "New",
+      "initial_posting_date": "10/20/2025",
+      "package_ndc": "0781-3317-80",
+      "generic_name": "Oxaliplatin Injection",
+      "contact_info": "800-525-8747",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA078817"
+        ],
+        "brand_name": [
+          "OXALIPLATIN"
+        ],
+        "generic_name": [
+          "OXALIPLATIN"
+        ],
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "product_ndc": [
+          "0781-3317",
+          "0781-3315"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "OXALIPLATIN"
+        ],
+        "rxcui": [
+          "1736776",
+          "1736781"
+        ],
+        "spl_id": [
+          "f3766495-fce3-461c-8c95-e890f5e3383f"
+        ],
+        "spl_set_id": [
+          "ab162009-6f84-4d56-ab56-5e84409ec814"
+        ],
+        "package_ndc": [
+          "0781-3315-70",
+          "0781-3317-80"
+        ],
+        "nui": [
+          "N0000175413",
+          "N0000175073"
+        ],
+        "pharm_class_epc": [
+          "Platinum-based Drug [EPC]"
+        ],
+        "unii": [
+          "04ZR38536J"
+        ]
+      },
+      "update_date": "10/20/2025",
+      "therapeutic_category": [
+        "Oncology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Oxaliplatin, Injection, 5 mg/1 mL (NDC 0781-3317-80)",
+      "company_name": "Sandoz Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "63323-750-20",
+      "generic_name": "Oxaliplatin Injection",
+      "contact_info": "847-550-2300",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA078811"
+        ],
+        "brand_name": [
+          "OXALIPLATIN"
+        ],
+        "generic_name": [
+          "OXALIPLATIN"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-750"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "OXALIPLATIN"
+        ],
+        "rxcui": [
+          "1736776",
+          "1736781"
+        ],
+        "spl_id": [
+          "504bf43e-4c28-4375-a6f4-285b2357f7f7"
+        ],
+        "spl_set_id": [
+          "e12e2850-4980-48de-af58-15e559fb921f"
+        ],
+        "package_ndc": [
+          "63323-750-10",
+          "63323-750-20"
+        ],
+        "nui": [
+          "N0000175413",
+          "N0000175073"
+        ],
+        "pharm_class_epc": [
+          "Platinum-based Drug [EPC]"
+        ],
+        "unii": [
+          "04ZR38536J"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Oncology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Oxaliplatin, Injection, 5 mg/mL (NDC 63323-750-20)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "63323-750-10",
+      "generic_name": "Oxaliplatin Injection",
+      "contact_info": "847-550-2300",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA078811"
+        ],
+        "brand_name": [
+          "OXALIPLATIN"
+        ],
+        "generic_name": [
+          "OXALIPLATIN"
+        ],
+        "manufacturer_name": [
+          "Fresenius Kabi USA, LLC"
+        ],
+        "product_ndc": [
+          "63323-750"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "OXALIPLATIN"
+        ],
+        "rxcui": [
+          "1736776",
+          "1736781"
+        ],
+        "spl_id": [
+          "504bf43e-4c28-4375-a6f4-285b2357f7f7"
+        ],
+        "spl_set_id": [
+          "e12e2850-4980-48de-af58-15e559fb921f"
+        ],
+        "package_ndc": [
+          "63323-750-10",
+          "63323-750-20"
+        ],
+        "nui": [
+          "N0000175413",
+          "N0000175073"
+        ],
+        "pharm_class_epc": [
+          "Platinum-based Drug [EPC]"
+        ],
+        "unii": [
+          "04ZR38536J"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Oncology"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Oxaliplatin, Injection, 5 mg/mL (NDC 63323-750-10)",
+      "company_name": "Fresenius Kabi USA, LLC",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

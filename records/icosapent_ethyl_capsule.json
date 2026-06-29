@@ -1,0 +1,41 @@
+{
+  "drug_name": "Icosapent Ethyl Capsule",
+  "record_file": "records/icosapent_ethyl_capsule.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "04/01/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/01/2026",
+      "package_ndc": "60429-005-12",
+      "generic_name": "Icosapent Ethyl Capsule",
+      "contact_info": "800-706-5575",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {},
+      "update_date": "04/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Icosapent Ethyl, Capsule, 1 g (NDC 60429-005-12)",
+      "company_name": "Apotex Corp.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "04/01/2026",
+      "update_type": "New",
+      "initial_posting_date": "04/01/2026",
+      "package_ndc": "61474-9711-1",
+      "generic_name": "Icosapent Ethyl Capsule",
+      "contact_info": "800-706-5575",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "04/01/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Icosapent Ethyl, Capsule, 1 g (NDC 61474-9711-1)",
+      "company_name": "Apotex Corp.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "drug_name": "Clindamycin Hydrochloride Capsule",
+  "record_file": "records/clindamycin_hydrochloride_capsule.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "0009-0331-02",
+      "generic_name": "Clindamycin Hydrochloride Capsule",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA050162"
+        ],
+        "brand_name": [
+          "CLEOCIN HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Pharmacia & Upjohn Company LLC"
+        ],
+        "product_ndc": [
+          "0009-0331",
+          "0009-0225",
+          "0009-0395"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "197518",
+          "284215",
+          "309329",
+          "748746",
+          "748748",
+          "748750"
+        ],
+        "spl_id": [
+          "51cea3cd-28cf-455e-ba27-5a0d8e052858"
+        ],
+        "spl_set_id": [
+          "df9a2a41-b132-4f43-8940-b2d773b1369a"
+        ],
+        "package_ndc": [
+          "0009-0331-02",
+          "0009-0225-02",
+          "0009-0395-14"
+        ],
+        "unii": [
+          "T20OQ1YN1W"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Cleocin Hydrochloride, Capsule, 75 mg (NDC 0009-0331-02)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "0009-0225-02",
+      "generic_name": "Clindamycin Hydrochloride Capsule",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA050162"
+        ],
+        "brand_name": [
+          "CLEOCIN HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Pharmacia & Upjohn Company LLC"
+        ],
+        "product_ndc": [
+          "0009-0225",
+          "0009-0331",
+          "0009-0395"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "197518",
+          "284215",
+          "309329",
+          "748746",
+          "748748",
+          "748750"
+        ],
+        "spl_id": [
+          "51cea3cd-28cf-455e-ba27-5a0d8e052858"
+        ],
+        "spl_set_id": [
+          "df9a2a41-b132-4f43-8940-b2d773b1369a"
+        ],
+        "package_ndc": [
+          "0009-0331-02",
+          "0009-0225-02",
+          "0009-0395-14"
+        ],
+        "unii": [
+          "T20OQ1YN1W"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Cleocin Hydrochloride, Capsule, 150 mg (NDC 0009-0225-02)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "02/25/2026",
+      "update_type": "New",
+      "initial_posting_date": "02/25/2026",
+      "package_ndc": "0009-0395-14",
+      "generic_name": "Clindamycin Hydrochloride Capsule",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "NDA050162"
+        ],
+        "brand_name": [
+          "CLEOCIN HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Pharmacia & Upjohn Company LLC"
+        ],
+        "product_ndc": [
+          "0009-0395",
+          "0009-0331",
+          "0009-0225"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "CLINDAMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "197518",
+          "284215",
+          "309329",
+          "748746",
+          "748748",
+          "748750"
+        ],
+        "spl_id": [
+          "51cea3cd-28cf-455e-ba27-5a0d8e052858"
+        ],
+        "spl_set_id": [
+          "df9a2a41-b132-4f43-8940-b2d773b1369a"
+        ],
+        "package_ndc": [
+          "0009-0331-02",
+          "0009-0225-02",
+          "0009-0395-14"
+        ],
+        "unii": [
+          "T20OQ1YN1W"
+        ]
+      },
+      "update_date": "02/25/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Cleocin Hydrochloride, Capsule, 300 mg (NDC 0009-0395-14)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

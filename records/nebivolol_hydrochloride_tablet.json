@@ -1,19 +1,6 @@
 {
   "drug_name": "Nebivolol Hydrochloride Tablet",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 16,
-  "distinct_statuses": [
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [],
-  "marketed_products": [
-    "[Torrent Pharmaceuticals Limited]"
-  ],
+  "record_file": "records/nebivolol_hydrochloride_tablet.json",
   "openfda_records": [
     {
       "discontinued_date": "03/25/2026",

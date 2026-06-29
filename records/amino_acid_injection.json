@@ -1,48 +1,6 @@
 {
   "drug_name": "Amino Acid Injection",
-  "clinical_class": "Gastroenterology",
-  "therapeutic_category": [
-    "Gastroenterology"
-  ],
-  "record_count": 16,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "Amino Acid [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "ALANINE",
-    "ARGININE",
-    "ASPARTIC ACID",
-    "CYSTEINE HYDROCHLORIDE",
-    "GLUTAMIC ACID",
-    "GLYCINE",
-    "HISTIDINE",
-    "ISOLEUCINE",
-    "LEUCINE",
-    "LYSINE ACETATE",
-    "METHIONINE",
-    "PHENYLALANINE",
-    "PROLINE",
-    "SERINE",
-    "TAURINE",
-    "THREONINE",
-    "TRYPTOPHAN",
-    "TYROSINE",
-    "VALINE"
-  ],
-  "marketed_products": [
-    "AMINOSYN II [Otsuka ICU Medical LLC]",
-    "AMINOSYN-PF [Otsuka ICU Medical LLC]",
-    "CLINISOL [Baxter Healthcare]",
-    "PLENAMINE [B. Braun Medical Inc.]",
-    "PREMASOL - SULFITE-FREE (AMINO ACID) [Baxter Healthcare]",
-    "PROSOL [Baxter Healthcare]",
-    "TRAVASOL [Baxter Healthcare]",
-    "TROPHAMINE [B. Braun Medical Inc.]"
-  ],
+  "record_file": "records/amino_acid_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

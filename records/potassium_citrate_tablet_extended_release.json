@@ -1,0 +1,198 @@
+{
+  "drug_name": "Potassium Citrate Tablet, Extended Release",
+  "record_file": "records/potassium_citrate_tablet_extended_release.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/17/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/17/2025",
+      "package_ndc": "0591-2682-01",
+      "generic_name": "Potassium Citrate Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue.",
+      "openfda": {
+        "application_number": [
+          "ANDA209758"
+        ],
+        "brand_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "generic_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-2682",
+          "0591-2729",
+          "0591-2742"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "rxcui": [
+          "199376",
+          "199381",
+          "898490"
+        ],
+        "spl_id": [
+          "309b143e-7142-4a21-859e-715ba61e82f7"
+        ],
+        "spl_set_id": [
+          "ac173781-486b-461c-97ae-8b5c69e20792"
+        ],
+        "package_ndc": [
+          "0591-2682-01",
+          "0591-2729-01",
+          "0591-2742-01"
+        ],
+        "unii": [
+          "EE90ONI6FF"
+        ]
+      },
+      "update_date": "07/17/2025",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Citrate, Tablet, Extended Release, 5 meq (NDC 0591-2682-01)",
+      "company_name": "Watson Pharma Private Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/17/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/17/2025",
+      "package_ndc": "0591-2742-01",
+      "generic_name": "Potassium Citrate Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue.",
+      "openfda": {
+        "application_number": [
+          "ANDA209758"
+        ],
+        "brand_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "generic_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-2742",
+          "0591-2682",
+          "0591-2729"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "rxcui": [
+          "199376",
+          "199381",
+          "898490"
+        ],
+        "spl_id": [
+          "309b143e-7142-4a21-859e-715ba61e82f7"
+        ],
+        "spl_set_id": [
+          "ac173781-486b-461c-97ae-8b5c69e20792"
+        ],
+        "package_ndc": [
+          "0591-2682-01",
+          "0591-2729-01",
+          "0591-2742-01"
+        ],
+        "unii": [
+          "EE90ONI6FF"
+        ]
+      },
+      "update_date": "07/17/2025",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Citrate, Tablet, Extended Release, 15 meq (NDC 0591-2742-01)",
+      "company_name": "Watson Pharma Private Limited",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/17/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/17/2025",
+      "package_ndc": "0591-2729-01",
+      "generic_name": "Potassium Citrate Tablet, Extended Release",
+      "contact_info": "800-545-8800",
+      "related_info": "A business decision was made to discontinue.",
+      "openfda": {
+        "application_number": [
+          "ANDA209758"
+        ],
+        "brand_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "generic_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "manufacturer_name": [
+          "Actavis Pharma, Inc."
+        ],
+        "product_ndc": [
+          "0591-2729",
+          "0591-2682",
+          "0591-2742"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "POTASSIUM CITRATE"
+        ],
+        "rxcui": [
+          "199376",
+          "199381",
+          "898490"
+        ],
+        "spl_id": [
+          "309b143e-7142-4a21-859e-715ba61e82f7"
+        ],
+        "spl_set_id": [
+          "ac173781-486b-461c-97ae-8b5c69e20792"
+        ],
+        "package_ndc": [
+          "0591-2682-01",
+          "0591-2729-01",
+          "0591-2742-01"
+        ],
+        "unii": [
+          "EE90ONI6FF"
+        ]
+      },
+      "update_date": "07/17/2025",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Potassium Citrate, Tablet, Extended Release, 10 meq (NDC 0591-2729-01)",
+      "company_name": "Watson Pharma Private Limited",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

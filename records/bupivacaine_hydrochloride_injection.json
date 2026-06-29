@@ -1,33 +1,6 @@
 {
   "drug_name": "Bupivacaine Hydrochloride Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction",
-    "Anesthesia"
-  ],
-  "record_count": 50,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "BUPIVACAINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "BUPIVACAINE HYDROCHLORIDE [Eugia US LLC]",
-    "BUPIVACAINE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
-    "BUPIVACAINE HYDROCHLORIDE [Huons Co., Ltd]",
-    "BUPIVACAINE HYDROCHLORIDE [Kindos Pharmaceuticals Co. Ltd.]",
-    "BUPIVACAINE HYDROCHLORIDE [Somerset Therapeutics, LLC]",
-    "BUPIVACAINE SPINAL [Hospira, Inc., a Pfizer Company]",
-    "MARCAINE SPINAL [Hospira, Inc., a Pfizer Company]",
-    "MARCAINE [Hospira, Inc., a Pfizer Company]",
-    "SENSORCAINE MPF [Fresenius Kabi USA, LLC]",
-    "SENSORCAINE [Fresenius Kabi USA, LLC]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/bupivacaine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

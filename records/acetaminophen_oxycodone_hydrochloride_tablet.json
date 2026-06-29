@@ -1,0 +1,393 @@
+{
+  "drug_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+  "record_file": "records/acetaminophen_oxycodone_hydrochloride_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "60951-700-70",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA040330"
+        ],
+        "brand_name": [
+          "ENDOCET"
+        ],
+        "generic_name": [
+          "OXYCODONE AND ACETAMINOPHEN"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "60951-700",
+          "60951-602",
+          "60951-712",
+          "60951-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ACETAMINOPHEN",
+          "OXYCODONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1049214",
+          "1049216",
+          "1049221",
+          "1049223",
+          "1049225",
+          "1049227",
+          "1049635",
+          "1487288"
+        ],
+        "spl_id": [
+          "a8475489-982f-4080-9565-7948155d9abb"
+        ],
+        "spl_set_id": [
+          "944d3e60-7eee-11de-a413-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "60951-602-70",
+          "60951-602-85",
+          "60951-700-70",
+          "60951-712-70",
+          "60951-701-70"
+        ],
+        "unii": [
+          "C1ENJ2TE6C",
+          "362O9ITL9D"
+        ]
+      },
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 7.5 mg (NDC 60951-700-70)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "63481-627-70",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 2.5 mg (NDC 63481-627-70)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "60951-712-70",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA040330"
+        ],
+        "brand_name": [
+          "ENDOCET"
+        ],
+        "generic_name": [
+          "OXYCODONE AND ACETAMINOPHEN"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "60951-712",
+          "60951-602",
+          "60951-700",
+          "60951-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ACETAMINOPHEN",
+          "OXYCODONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1049214",
+          "1049216",
+          "1049221",
+          "1049223",
+          "1049225",
+          "1049227",
+          "1049635",
+          "1487288"
+        ],
+        "spl_id": [
+          "a8475489-982f-4080-9565-7948155d9abb"
+        ],
+        "spl_set_id": [
+          "944d3e60-7eee-11de-a413-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "60951-602-70",
+          "60951-602-85",
+          "60951-700-70",
+          "60951-712-70",
+          "60951-701-70"
+        ],
+        "unii": [
+          "C1ENJ2TE6C",
+          "362O9ITL9D"
+        ]
+      },
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 10 mg (NDC 60951-712-70)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "60951-602-70",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA040330"
+        ],
+        "brand_name": [
+          "ENDOCET"
+        ],
+        "generic_name": [
+          "OXYCODONE AND ACETAMINOPHEN"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "60951-602",
+          "60951-700",
+          "60951-712",
+          "60951-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ACETAMINOPHEN",
+          "OXYCODONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1049214",
+          "1049216",
+          "1049221",
+          "1049223",
+          "1049225",
+          "1049227",
+          "1049635",
+          "1487288"
+        ],
+        "spl_id": [
+          "a8475489-982f-4080-9565-7948155d9abb"
+        ],
+        "spl_set_id": [
+          "944d3e60-7eee-11de-a413-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "60951-602-70",
+          "60951-602-85",
+          "60951-700-70",
+          "60951-712-70",
+          "60951-701-70"
+        ],
+        "unii": [
+          "C1ENJ2TE6C",
+          "362O9ITL9D"
+        ]
+      },
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 5 mg (NDC 60951-602-70)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "60951-602-85",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA040330"
+        ],
+        "brand_name": [
+          "ENDOCET"
+        ],
+        "generic_name": [
+          "OXYCODONE AND ACETAMINOPHEN"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "60951-602",
+          "60951-700",
+          "60951-712",
+          "60951-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ACETAMINOPHEN",
+          "OXYCODONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1049214",
+          "1049216",
+          "1049221",
+          "1049223",
+          "1049225",
+          "1049227",
+          "1049635",
+          "1487288"
+        ],
+        "spl_id": [
+          "a8475489-982f-4080-9565-7948155d9abb"
+        ],
+        "spl_set_id": [
+          "944d3e60-7eee-11de-a413-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "60951-602-70",
+          "60951-602-85",
+          "60951-700-70",
+          "60951-712-70",
+          "60951-701-70"
+        ],
+        "unii": [
+          "C1ENJ2TE6C",
+          "362O9ITL9D"
+        ]
+      },
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 5 mg (NDC 60951-602-85)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/03/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/03/2025",
+      "package_ndc": "60951-701-70",
+      "generic_name": "Acetaminophen; Oxycodone Hydrochloride Tablet",
+      "contact_info": "800-828-9393",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA040330"
+        ],
+        "brand_name": [
+          "ENDOCET"
+        ],
+        "generic_name": [
+          "OXYCODONE AND ACETAMINOPHEN"
+        ],
+        "manufacturer_name": [
+          "Par Health USA, LLC"
+        ],
+        "product_ndc": [
+          "60951-701",
+          "60951-602",
+          "60951-700",
+          "60951-712"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ACETAMINOPHEN",
+          "OXYCODONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1049214",
+          "1049216",
+          "1049221",
+          "1049223",
+          "1049225",
+          "1049227",
+          "1049635",
+          "1487288"
+        ],
+        "spl_id": [
+          "a8475489-982f-4080-9565-7948155d9abb"
+        ],
+        "spl_set_id": [
+          "944d3e60-7eee-11de-a413-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "60951-602-70",
+          "60951-602-85",
+          "60951-700-70",
+          "60951-712-70",
+          "60951-701-70"
+        ],
+        "unii": [
+          "C1ENJ2TE6C",
+          "362O9ITL9D"
+        ]
+      },
+      "update_date": "11/03/2025",
+      "therapeutic_category": [
+        "Analgesia/Addiction"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Acetaminophen; Oxycodone Hydrochloride, Tablet, 325 mg; 2.5 mg (NDC 60951-701-70)",
+      "company_name": "Endo Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

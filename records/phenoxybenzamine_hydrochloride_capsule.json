@@ -1,0 +1,57 @@
+{
+  "drug_name": "Phenoxybenzamine Hydrochloride Capsule",
+  "record_file": "records/phenoxybenzamine_hydrochloride_capsule.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "12/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/01/2025",
+      "package_ndc": "66993-066-02",
+      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
+      "contact_info": "847-283-7921",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 66993-066-02)",
+      "company_name": "Advanz Pharma (US) Corp.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/01/2025",
+      "package_ndc": "59212-001-02",
+      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
+      "contact_info": "847-283-7921",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 59212-001-02)",
+      "company_name": "Advanz Pharma (US) Corp.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/01/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/01/2025",
+      "package_ndc": "59212-001-01",
+      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
+      "contact_info": "847-283-7921",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/01/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 59212-001-01)",
+      "company_name": "Advanz Pharma (US) Corp.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

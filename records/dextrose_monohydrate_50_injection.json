@@ -1,0 +1,235 @@
+{
+  "drug_name": "Dextrose Monohydrate 50% Injection",
+  "record_file": "records/dextrose_monohydrate_50_injection.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "0409-7517-16",
+      "generic_name": "Dextrose Monohydrate 50% Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019445"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-7517",
+          "0409-6648"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "727517",
+          "1795514"
+        ],
+        "spl_id": [
+          "2f05a8f1-4651-405c-a66b-8e96a46c1db8"
+        ],
+        "spl_set_id": [
+          "4ed365da-4e62-4329-c1b9-c197ab4fb6e1"
+        ],
+        "package_ndc": [
+          "0409-7517-66",
+          "0409-7517-16",
+          "0409-6648-16",
+          "0409-6648-02"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 50%, Injection, 25 g/50 mL (NDC 0409-7517-16)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "76329-3302-1",
+      "generic_name": "Dextrose Monohydrate 50% Injection",
+      "contact_info": "800-423-4136",
+      "availability": "Limited Availability",
+      "related_info": "Avaiable on allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA203451"
+        ],
+        "brand_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "International Medication Systems, Limited"
+        ],
+        "product_ndc": [
+          "76329-3302"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "727517"
+        ],
+        "spl_id": [
+          "45b366a9-6c0c-4643-9951-4ff880b29c83"
+        ],
+        "spl_set_id": [
+          "fcc7ac79-cd70-4f03-a4de-f051f9ca1f7d"
+        ],
+        "package_ndc": [
+          "76329-3302-1"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/16/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 50%, Injection, 25 g/50 mL (NDC 76329-3302-1)",
+      "company_name": "Amphastar Pharmaceuticals, Inc.",
+      "shortage_reason": "Demand increase for the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "0409-4902-34",
+      "generic_name": "Dextrose Monohydrate 50% Injection",
+      "related_info_link": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextrose%20Monohydrate%2050per%20Injection&st=d",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 50%, Injection, 25 g/50 mL (NDC 0409-4902-34)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/13/2022",
+      "package_ndc": "0409-6648-02",
+      "generic_name": "Dextrose Monohydrate 50% Injection",
+      "contact_info": "844-646-4398",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "NDA019445"
+        ],
+        "brand_name": [
+          "DEXTROSE"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "manufacturer_name": [
+          "Hospira, Inc."
+        ],
+        "product_ndc": [
+          "0409-6648",
+          "0409-7517"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "DEXTROSE MONOHYDRATE"
+        ],
+        "rxcui": [
+          "727517",
+          "1795514"
+        ],
+        "spl_id": [
+          "2f05a8f1-4651-405c-a66b-8e96a46c1db8"
+        ],
+        "spl_set_id": [
+          "4ed365da-4e62-4329-c1b9-c197ab4fb6e1"
+        ],
+        "package_ndc": [
+          "0409-7517-66",
+          "0409-7517-16",
+          "0409-6648-16",
+          "0409-6648-02"
+        ],
+        "unii": [
+          "LX22YL083G"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 50%, Injection, 25 g/50 mL (NDC 0409-6648-02)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "Current"
+    },
+    {
+      "discontinued_date": "11/07/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/07/2025",
+      "package_ndc": "0409-4902-34",
+      "generic_name": "Dextrose Monohydrate 50% Injection",
+      "contact_info": "844-646-4398",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "11/07/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism",
+        "Gastroenterology",
+        "Pediatric"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Dextrose Monohydrate 50%, Injection, 50% Dextrose Injection 0.5 g/mL; ABBOJECT® Glass Syringe (NDC 0409-4902-34)",
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

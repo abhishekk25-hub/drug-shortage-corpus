@@ -1,0 +1,513 @@
+{
+  "drug_name": "Peritoneal Dialysis Solution",
+  "record_file": "records/peritoneal_dialysis_solution.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "46163-212-94",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care de Mexico, S.A. de C.V."
+        ],
+        "product_ndc": [
+          "46163-212",
+          "46163-209",
+          "46163-206"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "444fd7c1-1ed5-25c7-e063-6394a90a3bfe"
+        ],
+        "spl_set_id": [
+          "a98facd6-9daa-4d37-8209-63a0599dbfaa"
+        ],
+        "package_ndc": [
+          "46163-209-92",
+          "46163-209-94",
+          "46163-209-95",
+          "46163-212-95",
+          "46163-212-92",
+          "46163-212-94",
+          "46163-206-92",
+          "46163-206-94",
+          "46163-206-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 4.25% Low Mg/Low Ca 2.5L/3L, 5/cs (NDC 46163-212-94)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "49230-209-94",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care Renal Therapies Group, LLC"
+        ],
+        "product_ndc": [
+          "49230-209",
+          "49230-206",
+          "49230-212"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "44506bb0-e5f3-2a05-e063-6294a90ab2c9",
+          "43cd31e0-97ed-1eeb-e063-6294a90a0b3d"
+        ],
+        "spl_set_id": [
+          "bbc5b820-4973-11e2-a192-0002a5d5c51b",
+          "c29bdfa0-4976-11e2-939b-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "49230-206-20",
+          "49230-206-30",
+          "49230-206-32",
+          "49230-206-50",
+          "49230-206-60",
+          "49230-206-62",
+          "49230-206-52",
+          "49230-209-23",
+          "49230-209-30",
+          "49230-209-32",
+          "49230-209-50",
+          "49230-209-60",
+          "49230-209-62",
+          "49230-209-52",
+          "49230-212-23",
+          "49230-212-30",
+          "49230-212-32",
+          "49230-212-50",
+          "49230-212-60",
+          "49230-212-62",
+          "49230-212-52",
+          "49230-206-92",
+          "49230-206-94",
+          "49230-206-95",
+          "49230-209-92",
+          "49230-209-94",
+          "49230-209-95",
+          "49230-212-92",
+          "49230-212-94",
+          "49230-212-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 2.5% Low Mg/Low Ca 2.5L/3L, 5/cs (NDC 49230-209-94)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "49230-206-94",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care Renal Therapies Group, LLC"
+        ],
+        "product_ndc": [
+          "49230-206",
+          "49230-209",
+          "49230-212"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "44506bb0-e5f3-2a05-e063-6294a90ab2c9",
+          "43cd31e0-97ed-1eeb-e063-6294a90a0b3d"
+        ],
+        "spl_set_id": [
+          "bbc5b820-4973-11e2-a192-0002a5d5c51b",
+          "c29bdfa0-4976-11e2-939b-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "49230-206-20",
+          "49230-206-30",
+          "49230-206-32",
+          "49230-206-50",
+          "49230-206-60",
+          "49230-206-62",
+          "49230-206-52",
+          "49230-209-23",
+          "49230-209-30",
+          "49230-209-32",
+          "49230-209-50",
+          "49230-209-60",
+          "49230-209-62",
+          "49230-209-52",
+          "49230-212-23",
+          "49230-212-30",
+          "49230-212-32",
+          "49230-212-50",
+          "49230-212-60",
+          "49230-212-62",
+          "49230-212-52",
+          "49230-206-92",
+          "49230-206-94",
+          "49230-206-95",
+          "49230-209-92",
+          "49230-209-94",
+          "49230-209-95",
+          "49230-212-92",
+          "49230-212-94",
+          "49230-212-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 1.5% Low Mg/Low Ca 2.5L/3L, 5/cs (NDC 49230-206-94)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "49230-209-92",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care Renal Therapies Group, LLC"
+        ],
+        "product_ndc": [
+          "49230-209",
+          "49230-206",
+          "49230-212"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "44506bb0-e5f3-2a05-e063-6294a90ab2c9",
+          "43cd31e0-97ed-1eeb-e063-6294a90a0b3d"
+        ],
+        "spl_set_id": [
+          "bbc5b820-4973-11e2-a192-0002a5d5c51b",
+          "c29bdfa0-4976-11e2-939b-0002a5d5c51b"
+        ],
+        "package_ndc": [
+          "49230-206-20",
+          "49230-206-30",
+          "49230-206-32",
+          "49230-206-50",
+          "49230-206-60",
+          "49230-206-62",
+          "49230-206-52",
+          "49230-209-23",
+          "49230-209-30",
+          "49230-209-32",
+          "49230-209-50",
+          "49230-209-60",
+          "49230-209-62",
+          "49230-209-52",
+          "49230-212-23",
+          "49230-212-30",
+          "49230-212-32",
+          "49230-212-50",
+          "49230-212-60",
+          "49230-212-62",
+          "49230-212-52",
+          "49230-206-92",
+          "49230-206-94",
+          "49230-206-95",
+          "49230-209-92",
+          "49230-209-94",
+          "49230-209-95",
+          "49230-212-92",
+          "49230-212-94",
+          "49230-212-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 2.5% Low Mg/Low Ca 2L, 5/cs (NDC 49230-209-92)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "46163-212-92",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care de Mexico, S.A. de C.V."
+        ],
+        "product_ndc": [
+          "46163-212",
+          "46163-209",
+          "46163-206"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "444fd7c1-1ed5-25c7-e063-6394a90a3bfe"
+        ],
+        "spl_set_id": [
+          "a98facd6-9daa-4d37-8209-63a0599dbfaa"
+        ],
+        "package_ndc": [
+          "46163-209-92",
+          "46163-209-94",
+          "46163-209-95",
+          "46163-212-95",
+          "46163-212-92",
+          "46163-212-94",
+          "46163-206-92",
+          "46163-206-94",
+          "46163-206-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 4.25% Low Mg/Low Ca 2L, 5/cs (NDC 46163-212-92)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "03/10/2026",
+      "update_type": "New",
+      "initial_posting_date": "03/10/2026",
+      "package_ndc": "46163-206-92",
+      "generic_name": "Peritoneal Dialysis Solution",
+      "contact_info": "800-323-5188",
+      "related_info": "The NDC codes are being discontinued, to be replaced with NDC labeler code #46163.",
+      "openfda": {
+        "application_number": [
+          "NDA020171"
+        ],
+        "brand_name": [
+          "DELFLEX"
+        ],
+        "generic_name": [
+          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Fresenius Medical Care de Mexico, S.A. de C.V."
+        ],
+        "product_ndc": [
+          "46163-206",
+          "46163-209",
+          "46163-212"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAPERITONEAL"
+        ],
+        "substance_name": [
+          "CALCIUM CHLORIDE",
+          "DEXTROSE MONOHYDRATE",
+          "MAGNESIUM CHLORIDE",
+          "SODIUM CHLORIDE",
+          "SODIUM LACTATE"
+        ],
+        "spl_id": [
+          "444fd7c1-1ed5-25c7-e063-6394a90a3bfe"
+        ],
+        "spl_set_id": [
+          "a98facd6-9daa-4d37-8209-63a0599dbfaa"
+        ],
+        "package_ndc": [
+          "46163-209-92",
+          "46163-209-94",
+          "46163-209-95",
+          "46163-212-95",
+          "46163-212-92",
+          "46163-212-94",
+          "46163-206-92",
+          "46163-206-94",
+          "46163-206-95"
+        ],
+        "unii": [
+          "LX22YL083G",
+          "TU7HW0W0QT",
+          "M4I0D6VV5M",
+          "02F3473H9O",
+          "451W47IQ8X"
+        ]
+      },
+      "update_date": "03/10/2026",
+      "therapeutic_category": [
+        "Renal"
+      ],
+      "dosage_form": "Solution",
+      "presentation": "DELFLEX® w/Dextrose, Solution, 1.5% Low Mg/Low Ca 2L, 5/cs (NDC 46163-206-92)",
+      "company_name": "Fresenius Medical Care North America",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

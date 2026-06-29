@@ -1,0 +1,278 @@
+{
+  "drug_name": "Penicillin G Benzathine Injection",
+  "record_file": "records/penicillin_g_benzathine_injection.json",
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/26/2023",
+      "package_ndc": "84383-110-01",
+      "generic_name": "Penicillin G Benzathine Injection",
+      "related_info_link": "https://www.fda.gov/media/192256/download",
+      "contact_info": "Mark Cuban Cost Plus Drug Company: 682-428-8081",
+      "availability": "Available",
+      "openfda": {
+        "brand_name": [
+          "LENTOCILIN"
+        ],
+        "generic_name": [
+          "PENICILLIN G BENZATHIN"
+        ],
+        "manufacturer_name": [
+          "LABORATRIOS ATRAL, S.A."
+        ],
+        "product_ndc": [
+          "84383-110"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "rxcui": [
+          "2671687",
+          "2684991"
+        ],
+        "spl_id": [
+          "1a4e5124-618c-ce44-e063-6394a90a43e3"
+        ],
+        "spl_set_id": [
+          "1a4e5124-618b-ce44-e063-6394a90a43e3"
+        ],
+        "package_ndc": [
+          "84383-110-01"
+        ],
+        "unii": [
+          "RIT82F58GK"
+        ]
+      },
+      "update_date": "04/30/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Lentocilin, Injection, 1200000 U/4 mL (NDC 84383-110-01)",
+      "company_name": "Laboratorios Atral",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/26/2023",
+      "package_ndc": "60793-700-10",
+      "generic_name": "Penicillin G Benzathine Injection",
+      "related_info_link": "https://www.fda.gov/media/190713/download",
+      "contact_info": "844-646-4398",
+      "availability": "Unavailable",
+      "related_info": "Next Delivery: October 2027; Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA050141"
+        ],
+        "brand_name": [
+          "BICILLIN L-A"
+        ],
+        "generic_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "manufacturer_name": [
+          "Pfizer Laboratories Div Pfizer Inc"
+        ],
+        "product_ndc": [
+          "60793-700",
+          "60793-701",
+          "60793-702"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "rxcui": [
+          "731564",
+          "731566",
+          "731567",
+          "731568",
+          "731570",
+          "731571"
+        ],
+        "spl_id": [
+          "4b3694af-9d77-487f-8838-b75aec6636da"
+        ],
+        "spl_set_id": [
+          "012d46f1-d0a0-4676-a879-cd320297ab16"
+        ],
+        "package_ndc": [
+          "60793-700-01",
+          "60793-700-10",
+          "60793-701-02",
+          "60793-701-10",
+          "60793-702-04",
+          "60793-702-10"
+        ],
+        "unii": [
+          "RIT82F58GK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bicillin L-A, Injection, 600000 [iU]/1 mL (NDC 60793-700-10)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/26/2023",
+      "package_ndc": "60793-701-10",
+      "generic_name": "Penicillin G Benzathine Injection",
+      "related_info_link": "https://www.fda.gov/media/190713/download",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA050141"
+        ],
+        "brand_name": [
+          "BICILLIN L-A"
+        ],
+        "generic_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "manufacturer_name": [
+          "Pfizer Laboratories Div Pfizer Inc"
+        ],
+        "product_ndc": [
+          "60793-701",
+          "60793-700",
+          "60793-702"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "rxcui": [
+          "731564",
+          "731566",
+          "731567",
+          "731568",
+          "731570",
+          "731571"
+        ],
+        "spl_id": [
+          "4b3694af-9d77-487f-8838-b75aec6636da"
+        ],
+        "spl_set_id": [
+          "012d46f1-d0a0-4676-a879-cd320297ab16"
+        ],
+        "package_ndc": [
+          "60793-700-01",
+          "60793-700-10",
+          "60793-701-02",
+          "60793-701-10",
+          "60793-702-04",
+          "60793-702-10"
+        ],
+        "unii": [
+          "RIT82F58GK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bicillin L-A, Injection, 1200000 [iU]/2 mL (NDC 60793-701-10)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    },
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "04/26/2023",
+      "package_ndc": "60793-702-10",
+      "generic_name": "Penicillin G Benzathine Injection",
+      "related_info_link": "https://www.fda.gov/media/190713/download",
+      "contact_info": "844-646-4398",
+      "availability": "Limited Availability",
+      "related_info": "Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "openfda": {
+        "application_number": [
+          "NDA050141"
+        ],
+        "brand_name": [
+          "BICILLIN L-A"
+        ],
+        "generic_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "manufacturer_name": [
+          "Pfizer Laboratories Div Pfizer Inc"
+        ],
+        "product_ndc": [
+          "60793-702",
+          "60793-700",
+          "60793-701"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR"
+        ],
+        "substance_name": [
+          "PENICILLIN G BENZATHINE"
+        ],
+        "rxcui": [
+          "731564",
+          "731566",
+          "731567",
+          "731568",
+          "731570",
+          "731571"
+        ],
+        "spl_id": [
+          "4b3694af-9d77-487f-8838-b75aec6636da"
+        ],
+        "spl_set_id": [
+          "012d46f1-d0a0-4676-a879-cd320297ab16"
+        ],
+        "package_ndc": [
+          "60793-700-01",
+          "60793-700-10",
+          "60793-701-02",
+          "60793-701-10",
+          "60793-702-04",
+          "60793-702-10"
+        ],
+        "unii": [
+          "RIT82F58GK"
+        ]
+      },
+      "update_date": "06/09/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Bicillin L-A, Injection, 2400000 [iU]/4 mL (NDC 60793-702-10)",
+      "company_name": "Pfizer Inc.",
+      "shortage_reason": "Other",
+      "status": "Current"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "drug_name": "Riluzole Oral Suspension",
+  "record_file": "records/riluzole_oral_suspension.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/26/2024",
+      "package_ndc": "70726-0303-1",
+      "generic_name": "Riluzole Oral Suspension",
+      "contact_info": "610-937-6172",
+      "availability": "Unavailable",
+      "related_info": "Next release not available at this time; Shortage per Manufacturer: Product manufacturing interrupted due to testing",
+      "openfda": {
+        "application_number": [
+          "NDA209080"
+        ],
+        "brand_name": [
+          "TIGLUTIK"
+        ],
+        "generic_name": [
+          "RILUZOLE"
+        ],
+        "manufacturer_name": [
+          "EDW PHARMA, INC"
+        ],
+        "product_ndc": [
+          "70726-0303"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RILUZOLE"
+        ],
+        "rxcui": [
+          "2058147",
+          "2059266"
+        ],
+        "spl_id": [
+          "4746e22f-8ca7-9149-e063-6294a90aea8d"
+        ],
+        "spl_set_id": [
+          "75d68f19-4208-109e-e053-2991aa0ac857"
+        ],
+        "package_ndc": [
+          "70726-0303-2",
+          "70726-0303-1"
+        ],
+        "nui": [
+          "N0000175740",
+          "M0483511"
+        ],
+        "pharm_class_epc": [
+          "Benzothiazole [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Benzothiazoles [CS]"
+        ],
+        "unii": [
+          "7LJ087RS6F"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Neurology"
+      ],
+      "dosage_form": "Oral Suspension",
+      "presentation": "Tiglutik, Oral Suspension, 50 mg/10 mL (NDC 70726-0303-1)",
+      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
+      "shortage_reason": "Requirements related to complying with good manufacturing practices",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/26/2024",
+      "package_ndc": "70726-0306-1",
+      "generic_name": "Riluzole Oral Suspension",
+      "related_info_link": "https://www.fda.gov/media/185612/download?attachment",
+      "contact_info": "610-937-6172",
+      "availability": "Available",
+      "openfda": {
+        "brand_name": [
+          "TEGLUTIK"
+        ],
+        "generic_name": [
+          "RILUZOLE"
+        ],
+        "manufacturer_name": [
+          "EDW PHARMA"
+        ],
+        "product_ndc": [
+          "70726-0306"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RILUZOLE"
+        ],
+        "rxcui": [
+          "2058147",
+          "2675565"
+        ],
+        "spl_id": [
+          "4746bb53-bb35-7aa0-e063-6394a90a647b"
+        ],
+        "spl_set_id": [
+          "1a3aeb59-d589-8d12-e063-6394a90a0a3a"
+        ],
+        "package_ndc": [
+          "70726-0306-1"
+        ],
+        "nui": [
+          "N0000175740",
+          "M0483511"
+        ],
+        "pharm_class_epc": [
+          "Benzothiazole [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Benzothiazoles [CS]"
+        ],
+        "unii": [
+          "7LJ087RS6F"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Neurology"
+      ],
+      "dosage_form": "Oral Suspension",
+      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0306-1)",
+      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/26/2024",
+      "package_ndc": "70726-0304-1",
+      "generic_name": "Riluzole Oral Suspension",
+      "related_info_link": "https://www.fda.gov/media/185611/download?attachment",
+      "contact_info": "610-937-6172",
+      "availability": "Available",
+      "openfda": {
+        "brand_name": [
+          "TEGLUTIK"
+        ],
+        "generic_name": [
+          "RILUZOLE"
+        ],
+        "manufacturer_name": [
+          "EDW PHARMA, INC"
+        ],
+        "product_ndc": [
+          "70726-0304"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RILUZOLE"
+        ],
+        "rxcui": [
+          "2058147",
+          "2675565"
+        ],
+        "spl_id": [
+          "4746bd79-5116-423c-e063-6394a90a17e1"
+        ],
+        "spl_set_id": [
+          "0f2b5cfc-a23d-699a-e063-6394a90a67d1"
+        ],
+        "package_ndc": [
+          "70726-0304-1"
+        ],
+        "nui": [
+          "N0000175740",
+          "M0483511"
+        ],
+        "pharm_class_epc": [
+          "Benzothiazole [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Benzothiazoles [CS]"
+        ],
+        "unii": [
+          "7LJ087RS6F"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Neurology"
+      ],
+      "dosage_form": "Oral Suspension",
+      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0304-1)",
+      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "01/26/2024",
+      "package_ndc": "70726-0305-1",
+      "generic_name": "Riluzole Oral Suspension",
+      "related_info_link": "https://www.fda.gov/media/177206/download",
+      "contact_info": "610-937-6172",
+      "availability": "Available",
+      "openfda": {
+        "brand_name": [
+          "TEGLUTIK"
+        ],
+        "generic_name": [
+          "RILUZOLE"
+        ],
+        "manufacturer_name": [
+          "EDW PHARMA"
+        ],
+        "product_ndc": [
+          "70726-0305"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RILUZOLE"
+        ],
+        "rxcui": [
+          "2058147",
+          "2675565"
+        ],
+        "spl_id": [
+          "4746c4d8-402a-0390-e063-6294a90a7fc2"
+        ],
+        "spl_set_id": [
+          "125fdd37-02f7-a610-e063-6294a90a009d"
+        ],
+        "package_ndc": [
+          "70726-0305-1"
+        ],
+        "nui": [
+          "N0000175740",
+          "M0483511"
+        ],
+        "pharm_class_epc": [
+          "Benzothiazole [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Benzothiazoles [CS]"
+        ],
+        "unii": [
+          "7LJ087RS6F"
+        ]
+      },
+      "update_date": "06/15/2026",
+      "therapeutic_category": [
+        "Neurology"
+      ],
+      "dosage_form": "Oral Suspension",
+      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0305-1)",
+      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
+      "status": "Current"
+    }
+  ]
+}

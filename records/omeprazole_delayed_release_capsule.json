@@ -1,23 +1,6 @@
 {
   "drug_name": "Omeprazole Delayed Release Capsule",
-  "clinical_class": "Gastroenterology",
-  "therapeutic_category": [
-    "Gastroenterology"
-  ],
-  "record_count": 10,
-  "distinct_statuses": [
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [
-    "Proton Pump Inhibitor [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "OMEPRAZOLE"
-  ],
-  "marketed_products": [
-    "OMEPRAZOLE [Sandoz Inc.]"
-  ],
+  "record_file": "records/omeprazole_delayed_release_capsule.json",
   "openfda_records": [
     {
       "discontinued_date": "10/09/2025",

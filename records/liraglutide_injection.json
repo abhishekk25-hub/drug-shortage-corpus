@@ -1,29 +1,6 @@
 {
   "drug_name": "Liraglutide Injection",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism"
-  ],
-  "record_count": 10,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [
-    "GLP-1 Receptor Agonist [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LIRAGLUTIDE"
-  ],
-  "marketed_products": [
-    "LIRAGLUTIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "LIRAGLUTIDE [Meitheal Pharmaceuticals, Inc.]",
-    "LIRAGLUTIDE [Novo Nordisk, Inc.]",
-    "LIRAGLUTIDE [Teva Pharmaceuticals USA, Inc.]",
-    "SAXENDA [Novo Nordisk, Inc.]",
-    "VICTOZA [Novo Nordisk, Inc.]"
-  ],
+  "record_file": "records/liraglutide_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

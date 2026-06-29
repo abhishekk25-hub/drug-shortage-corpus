@@ -1,25 +1,6 @@
 {
   "drug_name": "Sterile Water Irrigant",
-  "clinical_class": "Gastroenterology",
-  "therapeutic_category": [
-    "Gastroenterology",
-    "Other",
-    "Pediatric"
-  ],
-  "record_count": 9,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "WATER"
-  ],
-  "marketed_products": [
-    "STERILE WATER [B. Braun Medical Inc.]",
-    "STERILE WATER [Baxter Healthcare]",
-    "[Otsuka ICU Medical LLC]"
-  ],
+  "record_file": "records/sterile_water_irrigant.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

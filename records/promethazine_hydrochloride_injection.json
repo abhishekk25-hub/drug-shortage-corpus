@@ -1,27 +1,6 @@
 {
   "drug_name": "Promethazine Hydrochloride Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction",
-    "Gastroenterology",
-    "Other",
-    "Pediatric",
-    "Pulmonary/Allergy"
-  ],
-  "record_count": 10,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "PROMETHAZINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "PHENERGAN [Hikma Pharmaceuticals USA, Inc.]",
-    "PROMETHAZINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "PROMETHAZINE HYDROCHLORIDE [XGen Pharmaceuticals DJB, Inc.]"
-  ],
+  "record_file": "records/promethazine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

@@ -1,0 +1,57 @@
+{
+  "drug_name": "Doxercalciferol Injection",
+  "record_file": "records/doxercalciferol_injection.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "12/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/10/2025",
+      "package_ndc": "58468-0127-1",
+      "generic_name": "Doxercalciferol Injection",
+      "contact_info": "800-633-1610",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Hectorol, Injection, 4 mcg/2 mL injection 50 multiple-dose vials (NDC 58468-0127-1)",
+      "company_name": "Sanofi-Aventis U.S. LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/10/2025",
+      "package_ndc": "58468-0126-1",
+      "generic_name": "Doxercalciferol Injection",
+      "contact_info": "800-633-1610",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Hectorol, Injection, 2 mcg/mL injection 50 single-dose vials (NDC 58468-0126-1)",
+      "company_name": "Sanofi-Aventis U.S. LLC",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "12/10/2025",
+      "update_type": "New",
+      "initial_posting_date": "12/10/2025",
+      "package_ndc": "58468-0123-1",
+      "generic_name": "Doxercalciferol Injection",
+      "contact_info": "800-633-1610",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "12/10/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Injection",
+      "presentation": "Hectorol, Injection, 4 mcg/2 mL injection 50 single-dose vials (NDC 58468-0123-1)",
+      "company_name": "Sanofi-Aventis U.S. LLC",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

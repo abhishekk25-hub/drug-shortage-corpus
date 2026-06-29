@@ -1,26 +1,6 @@
 {
   "drug_name": "Dopamine Hydrochloride Injection",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 12,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "DOPAMINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "DOPAMINE HYDROCHLORIDE AND DEXTROSE [Baxter Healthcare]",
-    "DOPAMINE HYDROCHLORIDE IN DEXTROSE [Hospira, Inc., a Pfizer Company]",
-    "DOPAMINE HYDROCHLORIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "DOPAMINE HYDROCHLORIDE [Hospira, Inc., a Pfizer Company]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/dopamine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

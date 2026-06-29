@@ -1,25 +1,6 @@
 {
   "drug_name": "Fentanyl Citrate Injection",
-  "clinical_class": "Analgesia/Addiction",
-  "therapeutic_category": [
-    "Analgesia/Addiction",
-    "Pediatric"
-  ],
-  "record_count": 19,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "FENTANYL CITRATE"
-  ],
-  "marketed_products": [
-    "FENTANYL CITRATE [Fresenius Kabi USA, LLC]",
-    "FENTANYL CITRATE [Hikma Pharmaceuticals USA, Inc.]",
-    "FENTANYL CITRATE [Hospira, Inc., a Pfizer Company]",
-    "[Hikma Pharmaceuticals USA, Inc.]"
-  ],
+  "record_file": "records/fentanyl_citrate_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

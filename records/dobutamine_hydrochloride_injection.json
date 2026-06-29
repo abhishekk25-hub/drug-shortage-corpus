@@ -1,28 +1,6 @@
 {
   "drug_name": "Dobutamine Hydrochloride Injection",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular",
-    "Pediatric",
-    "Renal"
-  ],
-  "record_count": 11,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "DOBUTAMINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "DOBUTAMINE HYDROCHLORIDE IN DEXTROSE [Baxter Healthcare]",
-    "DOBUTAMINE [Hainan Poly Pharm. Co., Ltd.]",
-    "DOBUTAMINE [Hospira, Inc., a Pfizer Company]",
-    "DOBUTAMINE [Pfizer Inc.]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/dobutamine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

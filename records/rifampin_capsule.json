@@ -1,0 +1,683 @@
+{
+  "drug_name": "Rifampin Capsule",
+  "record_file": "records/rifampin_capsule.json",
+  "openfda_records": [
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-799-05",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-799",
+          "42806-801"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 42806-799-05)",
+      "company_name": "Epic Pharma, LLC",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "68180-659-07",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "866-587-4617",
+      "availability": "Limited Availability",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA090034"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-659",
+          "68180-658"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "5ed1edac-e11e-4f87-b390-e770a69a9b37"
+        ],
+        "spl_set_id": [
+          "b56004f0-f23d-47f6-80c7-39884fccbccc"
+        ],
+        "package_ndc": [
+          "68180-658-06",
+          "68180-658-01",
+          "68180-659-06",
+          "68180-659-07",
+          "68180-659-01"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 68180-659-07)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "68180-658-06",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "866-587-4617",
+      "availability": "Limited Availability",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA090034"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-658",
+          "68180-659"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "5ed1edac-e11e-4f87-b390-e770a69a9b37"
+        ],
+        "spl_set_id": [
+          "b56004f0-f23d-47f6-80c7-39884fccbccc"
+        ],
+        "package_ndc": [
+          "68180-658-06",
+          "68180-658-01",
+          "68180-659-06",
+          "68180-659-07",
+          "68180-659-01"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 150 mg (NDC 68180-658-06)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-799-60",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-799",
+          "42806-801"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 42806-799-60)",
+      "company_name": "Epic Pharma, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "68180-659-06",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "866-587-4617",
+      "availability": "Limited Availability",
+      "related_info": "On allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA090034"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "Lupin Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "68180-659",
+          "68180-658"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "5ed1edac-e11e-4f87-b390-e770a69a9b37"
+        ],
+        "spl_set_id": [
+          "b56004f0-f23d-47f6-80c7-39884fccbccc"
+        ],
+        "package_ndc": [
+          "68180-658-06",
+          "68180-658-01",
+          "68180-659-06",
+          "68180-659-07",
+          "68180-659-01"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/23/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 68180-659-06)",
+      "company_name": "Lupin Pharmaceuticals, Inc.",
+      "shortage_reason": "Shortage of an active ingredient",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-801-01",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-801",
+          "42806-799"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 150 mg (NDC 42806-801-01)",
+      "company_name": "Epic Pharma, LLC",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-801-30",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Available",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-801",
+          "42806-799"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 150 mg (NDC 42806-801-30)",
+      "company_name": "Epic Pharma, LLC",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-799-30",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-799",
+          "42806-801"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 42806-799-30)",
+      "company_name": "Epic Pharma, LLC",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "12/22/2021",
+      "package_ndc": "42806-799-01",
+      "generic_name": "Rifampin Capsule",
+      "contact_info": "(718) 276-8600 ext. 3",
+      "availability": "Unavailable",
+      "related_info": "Discontinuation of the manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA064150"
+        ],
+        "brand_name": [
+          "RIFAMPIN"
+        ],
+        "generic_name": [
+          "RIFAMPIN"
+        ],
+        "manufacturer_name": [
+          "EPIC PHARMA, LLC"
+        ],
+        "product_ndc": [
+          "42806-799",
+          "42806-801"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "RIFAMPIN"
+        ],
+        "rxcui": [
+          "198201",
+          "198202"
+        ],
+        "spl_id": [
+          "a4ac02e8-68ac-4e79-8ca5-0939dd002c87"
+        ],
+        "spl_set_id": [
+          "0391f1e1-70d4-4b15-8b58-055bb6a385b8"
+        ],
+        "package_ndc": [
+          "42806-801-30",
+          "42806-801-01",
+          "42806-799-30",
+          "42806-799-60",
+          "42806-799-01",
+          "42806-799-05"
+        ],
+        "nui": [
+          "N0000175500",
+          "M0019113"
+        ],
+        "pharm_class_epc": [
+          "Rifamycin Antibacterial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Rifamycins [CS]"
+        ],
+        "unii": [
+          "VJT6J7R4TR"
+        ]
+      },
+      "update_date": "06/17/2026",
+      "therapeutic_category": [
+        "Anti-Infective"
+      ],
+      "dosage_form": "Capsule",
+      "presentation": "Rifampin, Capsule, 300 mg (NDC 42806-799-01)",
+      "company_name": "Epic Pharma, LLC",
+      "shortage_reason": "Discontinuation of the manufacture of the drug",
+      "status": "Current"
+    }
+  ]
+}

@@ -1,27 +1,6 @@
 {
   "drug_name": "Sodium Acetate Injection",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism",
-    "Gastroenterology",
-    "Pediatric",
-    "Total Parenteral Nutrition"
-  ],
-  "record_count": 13,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "SODIUM ACETATE ANHYDROUS"
-  ],
-  "marketed_products": [
-    "SODIUM ACETATE [Fresenius Kabi USA, LLC]",
-    "SODIUM ACETATE [Hikma Pharmaceuticals USA, Inc.]",
-    "SODIUM ACETATE [Hospira, Inc., a Pfizer Company]",
-    "SODIUM ACETATE [Milla Pharmaceuticals]"
-  ],
+  "record_file": "records/sodium_acetate_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

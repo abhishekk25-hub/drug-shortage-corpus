@@ -1,29 +1,6 @@
 {
   "drug_name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia",
-    "Pediatric"
-  ],
-  "record_count": 22,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "alpha-Adrenergic Agonist [EPC]",
-    "beta-Adrenergic Agonist [EPC]",
-    "Catecholamine [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "EPINEPHRINE",
-    "LIDOCAINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
-    "XYLOCAINE MPF [Fresenius Kabi USA, LLC]",
-    "XYLOCAINE [Fresenius Kabi USA, LLC]"
-  ],
+  "record_file": "records/epinephrine_bitartrate_lidocaine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

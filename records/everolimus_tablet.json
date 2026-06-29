@@ -1,29 +1,6 @@
 {
   "drug_name": "Everolimus Tablet",
-  "clinical_class": "Transplant",
-  "therapeutic_category": [
-    "Transplant"
-  ],
-  "record_count": 11,
-  "distinct_statuses": [
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [
-    "Kinase Inhibitor [EPC]",
-    "mTOR Inhibitor Immunosuppressant [EPC]"
-  ],
-  "pharm_class_pe": [
-    "Decreased Immunologic Activity [PE]"
-  ],
-  "substance_name": [
-    "EVEROLIMUS"
-  ],
-  "marketed_products": [
-    "EVEROLIMUS [Endo Pharmaceuticals, Inc.]",
-    "EVEROLIMUS [Teva Pharmaceuticals USA, Inc.]",
-    "[Endo Pharmaceuticals, Inc.]",
-    "[Mylan Pharmaceuticals Inc., a Viatris Company]"
-  ],
+  "record_file": "records/everolimus_tablet.json",
   "openfda_records": [
     {
       "discontinued_date": "03/02/2026",

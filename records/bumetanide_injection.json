@@ -1,29 +1,6 @@
 {
   "drug_name": "Bumetanide Injection",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 12,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "Loop Diuretic [EPC]"
-  ],
-  "pharm_class_pe": [
-    "Increased Diuresis at Loop of Henle [PE]"
-  ],
-  "substance_name": [
-    "BUMETANIDE"
-  ],
-  "marketed_products": [
-    "BUMETANIDE [Fresenius Kabi USA, LLC]",
-    "BUMETANIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "BUMETANIDE [MSN Laboratories Private Limited]",
-    "BUMETANIDE [Mullan Pharmaceutical Inc.]",
-    "BUMETANIDE [Sagent Pharmaceuticals]"
-  ],
+  "record_file": "records/bumetanide_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

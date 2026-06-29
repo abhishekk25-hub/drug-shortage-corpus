@@ -1,23 +1,6 @@
 {
   "drug_name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
-  "clinical_class": "Psychiatry",
-  "therapeutic_category": [
-    "Psychiatry"
-  ],
-  "record_count": 18,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "LISDEXAMFETAMINE DIMESYLATE"
-  ],
-  "marketed_products": [
-    "LISDEXAMFETAMINE DIMESYLATE [Novadoz Pharmaceuticals LLC]",
-    "LISDEXAMFETAMINE DIMESYLATE [Sun Pharmaceutical Industries, Inc.]",
-    "VYVANSE [Takeda Pharmaceuticals USA Inc.]"
-  ],
+  "record_file": "records/lisdexamfetamine_dimesylate_tablet_chewable.json",
   "openfda_records": [
     {
       "update_type": "Revised",

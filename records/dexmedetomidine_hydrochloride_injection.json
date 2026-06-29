@@ -1,43 +1,6 @@
 {
   "drug_name": "Dexmedetomidine Hydrochloride Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia"
-  ],
-  "record_count": 57,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "DEXMEDETOMIDINE HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "DEXMEDETOMIDINE HCL [Hikma Pharmaceuticals USA, Inc.]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE [Baxter Healthcare]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE [Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Amneal Pharmaceuticals]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Azurity Pharmaceuticals, Inc]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Baxter Healthcare]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Eugia US LLC]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Fresenius Kabi USA, LLC]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Gland Pharma Limited]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Mylan Institutional, a Viatris Company]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Par Health, USA LLC]",
-    "DEXMEDETOMIDINE HYDROCHLORIDE [Slayback Pharma]",
-    "DEXMEDETOMIDINE IN DEXTROSE [HQ Specialty Pharma]",
-    "DEXMEDETOMIDINE [Accord Healthcare Inc.]",
-    "DEXMEDETOMIDINE [Eugia US LLC]",
-    "DEXMEDETOMIDINE [Gland Pharma Limited]",
-    "DEXMEDETOMIDINE [HQ Specialty Pharma]",
-    "DEXMEDETOMIDINE [Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)]",
-    "DEXMEDETOMIDINE [Meitheal Pharmaceuticals, Inc.]",
-    "DEXMEDETOMIDINE [Mylan Institutional, a Viatris Company]",
-    "PRECEDEX [Pfizer Inc.]",
-    "[Accord Healthcare Inc.]"
-  ],
+  "record_file": "records/dexmedetomidine_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

@@ -1,25 +1,6 @@
 {
   "drug_name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia"
-  ],
-  "record_count": 20,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "BUPIVACAINE HYDROCHLORIDE",
-    "EPINEPHRINE BITARTRATE"
-  ],
-  "marketed_products": [
-    "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
-    "MARCAINE WITH EPINEPHRINE [Hospira, Inc., a Pfizer Company]",
-    "SENSORCAINE MPF [Fresenius Kabi USA, LLC]",
-    "SENSORCAINE [Fresenius Kabi USA, LLC]"
-  ],
+  "record_file": "records/bupivacaine_hydrochloride_epinephrine_bitartrate_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

@@ -1,0 +1,388 @@
+{
+  "drug_name": "Desipramine Hydrochloride Tablet",
+  "record_file": "records/desipramine_hydrochloride_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-580-01",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA207433"
+        ],
+        "brand_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-580",
+          "23155-578",
+          "23155-579",
+          "23155-581",
+          "23155-582",
+          "23155-583"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1099288",
+          "1099292",
+          "1099296",
+          "1099300",
+          "1099304",
+          "1099316"
+        ],
+        "spl_id": [
+          "49984729-ddde-44ed-927b-8a4ba65cefa0"
+        ],
+        "spl_set_id": [
+          "ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0"
+        ],
+        "package_ndc": [
+          "23155-578-01",
+          "23155-579-01",
+          "23155-580-01",
+          "23155-581-01",
+          "23155-582-01",
+          "23155-583-25"
+        ],
+        "unii": [
+          "1Y58DO4MY1"
+        ]
+      },
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 50 mg (NDC 23155-580-01)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-581-01",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA207433"
+        ],
+        "brand_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-581",
+          "23155-578",
+          "23155-579",
+          "23155-580",
+          "23155-582",
+          "23155-583"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1099288",
+          "1099292",
+          "1099296",
+          "1099300",
+          "1099304",
+          "1099316"
+        ],
+        "spl_id": [
+          "49984729-ddde-44ed-927b-8a4ba65cefa0"
+        ],
+        "spl_set_id": [
+          "ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0"
+        ],
+        "package_ndc": [
+          "23155-578-01",
+          "23155-579-01",
+          "23155-580-01",
+          "23155-581-01",
+          "23155-582-01",
+          "23155-583-25"
+        ],
+        "unii": [
+          "1Y58DO4MY1"
+        ]
+      },
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 75 mg (NDC 23155-581-01)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-582-01",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA207433"
+        ],
+        "brand_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-582",
+          "23155-578",
+          "23155-579",
+          "23155-580",
+          "23155-581",
+          "23155-583"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1099288",
+          "1099292",
+          "1099296",
+          "1099300",
+          "1099304",
+          "1099316"
+        ],
+        "spl_id": [
+          "49984729-ddde-44ed-927b-8a4ba65cefa0"
+        ],
+        "spl_set_id": [
+          "ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0"
+        ],
+        "package_ndc": [
+          "23155-578-01",
+          "23155-579-01",
+          "23155-580-01",
+          "23155-581-01",
+          "23155-582-01",
+          "23155-583-25"
+        ],
+        "unii": [
+          "1Y58DO4MY1"
+        ]
+      },
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 100 mg (NDC 23155-582-01)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-578-01",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA207433"
+        ],
+        "brand_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-578",
+          "23155-579",
+          "23155-580",
+          "23155-581",
+          "23155-582",
+          "23155-583"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1099288",
+          "1099292",
+          "1099296",
+          "1099300",
+          "1099304",
+          "1099316"
+        ],
+        "spl_id": [
+          "49984729-ddde-44ed-927b-8a4ba65cefa0"
+        ],
+        "spl_set_id": [
+          "ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0"
+        ],
+        "package_ndc": [
+          "23155-578-01",
+          "23155-579-01",
+          "23155-580-01",
+          "23155-581-01",
+          "23155-582-01",
+          "23155-583-25"
+        ],
+        "unii": [
+          "1Y58DO4MY1"
+        ]
+      },
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 10 mg (NDC 23155-578-01)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-583-25",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 150 mg (NDC 23155-583-25)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/12/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/12/2025",
+      "package_ndc": "23155-579-01",
+      "generic_name": "Desipramine Hydrochloride Tablet",
+      "contact_info": "855-228-9470",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "openfda": {
+        "application_number": [
+          "ANDA207433"
+        ],
+        "brand_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "23155-579",
+          "23155-578",
+          "23155-580",
+          "23155-581",
+          "23155-582",
+          "23155-583"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DESIPRAMINE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "1099288",
+          "1099292",
+          "1099296",
+          "1099300",
+          "1099304",
+          "1099316"
+        ],
+        "spl_id": [
+          "49984729-ddde-44ed-927b-8a4ba65cefa0"
+        ],
+        "spl_set_id": [
+          "ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0"
+        ],
+        "package_ndc": [
+          "23155-578-01",
+          "23155-579-01",
+          "23155-580-01",
+          "23155-581-01",
+          "23155-582-01",
+          "23155-583-25"
+        ],
+        "unii": [
+          "1Y58DO4MY1"
+        ]
+      },
+      "update_date": "08/12/2025",
+      "therapeutic_category": [
+        "Psychiatry"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Desipramine Hydrochloride, Tablet, 25 mg (NDC 23155-579-01)",
+      "company_name": "Avet Pharmaceuticals, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

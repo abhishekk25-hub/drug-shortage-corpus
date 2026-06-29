@@ -1,27 +1,6 @@
 {
   "drug_name": "Midazolam Hydrochloride Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia",
-    "Neurology"
-  ],
-  "record_count": 26,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "MIDAZOLAM HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "MIDAZOLAM HYDROCHLORIDE [Avet Pharmaceuticals, Inc.]",
-    "MIDAZOLAM IN SODIUM CHLORIDE [WG Critical Care]",
-    "MIDAZOLAM [Fresenius Kabi USA, LLC]",
-    "MIDAZOLAM [Gland Pharma Limited]",
-    "MIDAZOLAM [Hikma Pharmaceuticals USA, Inc.]",
-    "MIDAZOLAM [Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/midazolam_hydrochloride_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

@@ -1,0 +1,279 @@
+{
+  "drug_name": "Furosemide Oral Solution",
+  "record_file": "records/furosemide_oral_solution.json",
+  "openfda_records": [
+    {
+      "update_type": "Revised",
+      "initial_posting_date": "03/31/2026",
+      "package_ndc": "0054-3294-46",
+      "generic_name": "Furosemide Oral Solution",
+      "contact_info": "800-631-2174",
+      "availability": "Limited Availability",
+      "related_info": "Available on allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA070434"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0054-3294",
+          "0054-4297",
+          "0054-8297",
+          "0054-4299",
+          "0054-8299",
+          "0054-4301",
+          "0054-8301",
+          "0054-3298"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "197730",
+          "197731",
+          "197732",
+          "310429",
+          "313988"
+        ],
+        "spl_id": [
+          "bc62ddda-7639-4090-99f0-7dd4d13518f3"
+        ],
+        "spl_set_id": [
+          "9e493331-dddd-496e-abf8-61747fb67aba"
+        ],
+        "package_ndc": [
+          "0054-4297-31",
+          "0054-4297-25",
+          "0054-8297-25",
+          "0054-4299-31",
+          "0054-4299-25",
+          "0054-8299-25",
+          "0054-4301-29",
+          "0054-4301-25",
+          "0054-8301-25",
+          "0054-3298-63",
+          "0054-3294-50",
+          "0054-3294-46"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Oral Solution",
+      "presentation": "Furosemide, Oral Solution, 10 mg/1 mL (NDC 0054-3294-46)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Shortage of an inactive ingredient component",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/31/2026",
+      "package_ndc": "0054-3298-63",
+      "generic_name": "Furosemide Oral Solution",
+      "contact_info": "800-631-2174",
+      "availability": "Limited Availability",
+      "related_info": "Available on allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA070433"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0054-3298",
+          "0054-4297",
+          "0054-8297",
+          "0054-4299",
+          "0054-8299",
+          "0054-4301",
+          "0054-8301",
+          "0054-3294"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "197730",
+          "197731",
+          "197732",
+          "310429",
+          "313988"
+        ],
+        "spl_id": [
+          "bc62ddda-7639-4090-99f0-7dd4d13518f3"
+        ],
+        "spl_set_id": [
+          "9e493331-dddd-496e-abf8-61747fb67aba"
+        ],
+        "package_ndc": [
+          "0054-4297-31",
+          "0054-4297-25",
+          "0054-8297-25",
+          "0054-4299-31",
+          "0054-4299-25",
+          "0054-8299-25",
+          "0054-4301-29",
+          "0054-4301-25",
+          "0054-8301-25",
+          "0054-3298-63",
+          "0054-3294-50",
+          "0054-3294-46"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Oral Solution",
+      "presentation": "Furosemide, Oral Solution, 40 mg/5 mL (NDC 0054-3298-63)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Shortage of an inactive ingredient component",
+      "status": "Current"
+    },
+    {
+      "update_type": "Reverified",
+      "initial_posting_date": "03/31/2026",
+      "package_ndc": "0054-3294-50",
+      "generic_name": "Furosemide Oral Solution",
+      "contact_info": "800-631-2174",
+      "availability": "Limited Availability",
+      "related_info": "Available on allocation",
+      "openfda": {
+        "application_number": [
+          "ANDA070434"
+        ],
+        "brand_name": [
+          "FUROSEMIDE"
+        ],
+        "generic_name": [
+          "FUROSEMIDE"
+        ],
+        "manufacturer_name": [
+          "Hikma Pharmaceuticals USA Inc."
+        ],
+        "product_ndc": [
+          "0054-3294",
+          "0054-4297",
+          "0054-8297",
+          "0054-4299",
+          "0054-8299",
+          "0054-4301",
+          "0054-8301",
+          "0054-3298"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FUROSEMIDE"
+        ],
+        "rxcui": [
+          "197730",
+          "197731",
+          "197732",
+          "310429",
+          "313988"
+        ],
+        "spl_id": [
+          "bc62ddda-7639-4090-99f0-7dd4d13518f3"
+        ],
+        "spl_set_id": [
+          "9e493331-dddd-496e-abf8-61747fb67aba"
+        ],
+        "package_ndc": [
+          "0054-4297-31",
+          "0054-4297-25",
+          "0054-8297-25",
+          "0054-4299-31",
+          "0054-4299-25",
+          "0054-8299-25",
+          "0054-4301-29",
+          "0054-4301-25",
+          "0054-8301-25",
+          "0054-3298-63",
+          "0054-3294-50",
+          "0054-3294-46"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "7LXU5N7ZO5"
+        ]
+      },
+      "update_date": "06/25/2026",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Oral Solution",
+      "presentation": "Furosemide, Oral Solution, 10 mg/1 mL (NDC 0054-3294-50)",
+      "company_name": "Hikma Pharmaceuticals USA, Inc.",
+      "shortage_reason": "Shortage of an inactive ingredient component",
+      "status": "Current"
+    }
+  ]
+}

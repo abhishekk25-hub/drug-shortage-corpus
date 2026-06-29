@@ -1,0 +1,314 @@
+{
+  "drug_name": "Valsartan Tablet",
+  "record_file": "records/valsartan_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "11/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/19/2025",
+      "package_ndc": "0378-5807-93",
+      "generic_name": "Valsartan Tablet",
+      "contact_info": "800-796-9526",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA090866"
+        ],
+        "brand_name": [
+          "VALSARTAN"
+        ],
+        "generic_name": [
+          "VALSARTAN"
+        ],
+        "manufacturer_name": [
+          "Mylan Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "0378-5807",
+          "0378-5813",
+          "0378-5814",
+          "0378-5815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "VALSARTAN"
+        ],
+        "rxcui": [
+          "349199",
+          "349200",
+          "349201",
+          "349483"
+        ],
+        "spl_id": [
+          "a5384d58-48c7-494a-a8a8-c296b316bd91"
+        ],
+        "spl_set_id": [
+          "73e01dc6-7dd4-421a-a4f6-137e75f69f9a"
+        ],
+        "package_ndc": [
+          "0378-5807-93",
+          "0378-5813-77",
+          "0378-5814-77",
+          "0378-5815-77"
+        ],
+        "nui": [
+          "N0000000070",
+          "N0000175561"
+        ],
+        "pharm_class_moa": [
+          "Angiotensin 2 Receptor Antagonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "Angiotensin 2 Receptor Blocker [EPC]"
+        ],
+        "unii": [
+          "80M03YXJ7I"
+        ]
+      },
+      "update_date": "11/19/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Valsartan, Tablet, 40 mg (NDC 0378-5807-93)",
+      "company_name": "Mylan Pharmaceuticals Inc., a Viatris Company",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/19/2025",
+      "package_ndc": "0378-5813-77",
+      "generic_name": "Valsartan Tablet",
+      "contact_info": "800-796-9526",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA090866"
+        ],
+        "brand_name": [
+          "VALSARTAN"
+        ],
+        "generic_name": [
+          "VALSARTAN"
+        ],
+        "manufacturer_name": [
+          "Mylan Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "0378-5813",
+          "0378-5807",
+          "0378-5814",
+          "0378-5815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "VALSARTAN"
+        ],
+        "rxcui": [
+          "349199",
+          "349200",
+          "349201",
+          "349483"
+        ],
+        "spl_id": [
+          "a5384d58-48c7-494a-a8a8-c296b316bd91"
+        ],
+        "spl_set_id": [
+          "73e01dc6-7dd4-421a-a4f6-137e75f69f9a"
+        ],
+        "package_ndc": [
+          "0378-5807-93",
+          "0378-5813-77",
+          "0378-5814-77",
+          "0378-5815-77"
+        ],
+        "nui": [
+          "N0000000070",
+          "N0000175561"
+        ],
+        "pharm_class_moa": [
+          "Angiotensin 2 Receptor Antagonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "Angiotensin 2 Receptor Blocker [EPC]"
+        ],
+        "unii": [
+          "80M03YXJ7I"
+        ]
+      },
+      "update_date": "11/19/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Valsartan, Tablet, 80 mg (NDC 0378-5813-77)",
+      "company_name": "Mylan Pharmaceuticals Inc., a Viatris Company",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/19/2025",
+      "package_ndc": "0378-5814-77",
+      "generic_name": "Valsartan Tablet",
+      "contact_info": "800-796-9526",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA090866"
+        ],
+        "brand_name": [
+          "VALSARTAN"
+        ],
+        "generic_name": [
+          "VALSARTAN"
+        ],
+        "manufacturer_name": [
+          "Mylan Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "0378-5814",
+          "0378-5807",
+          "0378-5813",
+          "0378-5815"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "VALSARTAN"
+        ],
+        "rxcui": [
+          "349199",
+          "349200",
+          "349201",
+          "349483"
+        ],
+        "spl_id": [
+          "a5384d58-48c7-494a-a8a8-c296b316bd91"
+        ],
+        "spl_set_id": [
+          "73e01dc6-7dd4-421a-a4f6-137e75f69f9a"
+        ],
+        "package_ndc": [
+          "0378-5807-93",
+          "0378-5813-77",
+          "0378-5814-77",
+          "0378-5815-77"
+        ],
+        "nui": [
+          "N0000000070",
+          "N0000175561"
+        ],
+        "pharm_class_moa": [
+          "Angiotensin 2 Receptor Antagonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "Angiotensin 2 Receptor Blocker [EPC]"
+        ],
+        "unii": [
+          "80M03YXJ7I"
+        ]
+      },
+      "update_date": "11/19/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Valsartan, Tablet, 160 mg (NDC 0378-5814-77)",
+      "company_name": "Mylan Pharmaceuticals Inc., a Viatris Company",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "11/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "11/19/2025",
+      "package_ndc": "0378-5815-77",
+      "generic_name": "Valsartan Tablet",
+      "contact_info": "800-796-9526",
+      "related_info": "A business decision was made to discontinue manufacture of the drug.",
+      "openfda": {
+        "application_number": [
+          "ANDA090866"
+        ],
+        "brand_name": [
+          "VALSARTAN"
+        ],
+        "generic_name": [
+          "VALSARTAN"
+        ],
+        "manufacturer_name": [
+          "Mylan Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "0378-5815",
+          "0378-5807",
+          "0378-5813",
+          "0378-5814"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "VALSARTAN"
+        ],
+        "rxcui": [
+          "349199",
+          "349200",
+          "349201",
+          "349483"
+        ],
+        "spl_id": [
+          "a5384d58-48c7-494a-a8a8-c296b316bd91"
+        ],
+        "spl_set_id": [
+          "73e01dc6-7dd4-421a-a4f6-137e75f69f9a"
+        ],
+        "package_ndc": [
+          "0378-5807-93",
+          "0378-5813-77",
+          "0378-5814-77",
+          "0378-5815-77"
+        ],
+        "nui": [
+          "N0000000070",
+          "N0000175561"
+        ],
+        "pharm_class_moa": [
+          "Angiotensin 2 Receptor Antagonists [MoA]"
+        ],
+        "pharm_class_epc": [
+          "Angiotensin 2 Receptor Blocker [EPC]"
+        ],
+        "unii": [
+          "80M03YXJ7I"
+        ]
+      },
+      "update_date": "11/19/2025",
+      "therapeutic_category": [
+        "Cardiovascular"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Valsartan, Tablet, 320 mg (NDC 0378-5815-77)",
+      "company_name": "Mylan Pharmaceuticals Inc., a Viatris Company",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

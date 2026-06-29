@@ -1,27 +1,6 @@
 {
   "drug_name": "Quinapril Hydrochloride Tablet",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 24,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "QUINAPRIL HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "QUINAPRIL [Aurobindo Pharma USA]",
-    "QUINAPRIL [Chartwell Molecular Holdings LLC]",
-    "QUINAPRIL [Lupin Pharmaceuticals, Inc.]",
-    "QUINAPRIL [Solco Healthcare US, LLC]",
-    "[Lupin Pharmaceuticals, Inc.]",
-    "[Pfizer Inc.]"
-  ],
+  "record_file": "records/quinapril_hydrochloride_tablet.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

@@ -1,28 +1,6 @@
 {
   "drug_name": "Quinapril/Hydrochlorothiazide Tablet",
-  "clinical_class": "Cardiovascular",
-  "therapeutic_category": [
-    "Cardiovascular"
-  ],
-  "record_count": 9,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [
-    "Thiazide Diuretic [EPC]"
-  ],
-  "pharm_class_pe": [
-    "Increased Diuresis [PE]"
-  ],
-  "substance_name": [
-    "HYDROCHLOROTHIAZIDE",
-    "QUINAPRIL HYDROCHLORIDE"
-  ],
-  "marketed_products": [
-    "QUINAPRIL AND HYDROCHLOROTHIAZIDE [Chartwell Molecular Holdings LLC]",
-    "QUINAPRIL HYDROCHLORIDE/HYDROCHLOROTHIAZIDE [Aurobindo Pharma USA]",
-    "[Pfizer Inc.]"
-  ],
+  "record_file": "records/quinapril_hydrochlorothiazide_tablet.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

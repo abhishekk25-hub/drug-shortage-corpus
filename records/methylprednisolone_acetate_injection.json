@@ -1,25 +1,6 @@
 {
   "drug_name": "Methylprednisolone Acetate Injection",
-  "clinical_class": "Rheumatology",
-  "therapeutic_category": [
-    "Rheumatology"
-  ],
-  "record_count": 23,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "METHYLPREDNISOLONE ACETATE"
-  ],
-  "marketed_products": [
-    "DEPO-MEDROL [Pfizer Inc.]",
-    "METHYLPREDNISOLONE ACETATE [Amneal Pharmaceuticals]",
-    "METHYLPREDNISOLONE ACETATE [Eugia US LLC]",
-    "METHYLPREDNISOLONE ACETATE [Par Health, USA LLC]",
-    "METHYLPREDNISOLONE ACETATE [Sagent Pharmaceuticals]"
-  ],
+  "record_file": "records/methylprednisolone_acetate_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

@@ -1,29 +1,6 @@
 {
   "drug_name": "Sodium Bicarbonate Injection",
-  "clinical_class": "Endocrinology/Metabolism",
-  "therapeutic_category": [
-    "Endocrinology/Metabolism",
-    "Gastroenterology",
-    "Pediatric"
-  ],
-  "record_count": 19,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "SODIUM BICARBONATE"
-  ],
-  "marketed_products": [
-    "SODIUM BICARBONATE [Amphastar Pharmaceuticals, Inc.]",
-    "SODIUM BICARBONATE [Exela Pharma Sciences, LLC]",
-    "SODIUM BICARBONATE [Fresenius Kabi USA, LLC]",
-    "SODIUM BICARBONATE [Hospira, Inc., a Pfizer Company]",
-    "SODIUM BICARBONATE [Long Grove Pharmaceuticals LLC]",
-    "[Hospira, Inc., a Pfizer Company]"
-  ],
+  "record_file": "records/sodium_bicarbonate_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",

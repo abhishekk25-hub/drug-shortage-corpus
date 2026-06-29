@@ -1,0 +1,74 @@
+{
+  "drug_name": "Esterified Estrogens Tablet",
+  "record_file": "records/esterified_estrogens_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "07/29/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/29/2025",
+      "package_ndc": "61570-075-50",
+      "generic_name": "Esterified Estrogens Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/29/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Menest, Tablet, 2.5 mg (NDC 61570-075-50)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/29/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/29/2025",
+      "package_ndc": "61570-073-01",
+      "generic_name": "Esterified Estrogens Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/29/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Menest, Tablet, .625 mg (NDC 61570-073-01)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/29/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/29/2025",
+      "package_ndc": "61570-072-01",
+      "generic_name": "Esterified Estrogens Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/29/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Menest, Tablet, .3 mg (NDC 61570-072-01)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "07/29/2025",
+      "update_type": "New",
+      "initial_posting_date": "07/29/2025",
+      "package_ndc": "61570-074-01",
+      "generic_name": "Esterified Estrogens Tablet",
+      "contact_info": "800-533-4535",
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "update_date": "07/29/2025",
+      "therapeutic_category": [
+        "Endocrinology/Metabolism"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Menest, Tablet, 1.25 mg (NDC 61570-074-01)",
+      "company_name": "Pfizer Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

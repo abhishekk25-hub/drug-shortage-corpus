@@ -1,34 +1,6 @@
 {
   "drug_name": "Dexamethasone Sodium Phosphate Injection",
-  "clinical_class": "Dermatology",
-  "therapeutic_category": [
-    "Dermatology",
-    "Endocrinology/Metabolism",
-    "Gastroenterology",
-    "Hematology",
-    "Neurology",
-    "Oncology",
-    "Ophthalmology",
-    "Other",
-    "Pulmonary/Allergy",
-    "Rheumatology"
-  ],
-  "record_count": 18,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "DEXAMETHASONE SODIUM PHOSPHATE"
-  ],
-  "marketed_products": [
-    "DEXAMETHASONE SODIUM PHOSPHATE [Eugia US LLC]",
-    "DEXAMETHASONE SODIUM PHOSPHATE [Fresenius Kabi USA, LLC]",
-    "DEXAMETHASONE SODIUM PHOSPHATE [Hikma Pharmaceuticals USA, Inc.]",
-    "DEXAMETHASONE SODIUM PHOSPHATE [Mylan Institutional, a Viatris Company]",
-    "DEXAMETHASONE SODIUM PHOSPHATE [Somerset Therapeutics, LLC]"
-  ],
+  "record_file": "records/dexamethasone_sodium_phosphate_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

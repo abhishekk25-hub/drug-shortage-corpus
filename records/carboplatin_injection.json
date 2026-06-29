@@ -1,32 +1,6 @@
 {
   "drug_name": "Carboplatin Injection",
-  "clinical_class": "Oncology",
-  "therapeutic_category": [
-    "Oncology"
-  ],
-  "record_count": 35,
-  "distinct_statuses": [
-    "Current",
-    "To Be Discontinued"
-  ],
-  "pharm_class_epc": [
-    "Platinum-based Drug [EPC]"
-  ],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "CARBOPLATIN"
-  ],
-  "marketed_products": [
-    "CARBOPLATIN [Accord Healthcare Inc.]",
-    "CARBOPLATIN [Eugia US LLC]",
-    "CARBOPLATIN [Fresenius Kabi USA, LLC]",
-    "CARBOPLATIN [Gland Pharma Limited]",
-    "CARBOPLATIN [Hospira, Inc., a Pfizer Company]",
-    "CARBOPLATIN [Teva Pharmaceuticals USA, Inc.]",
-    "CARBOPLATIN [Teyro Labs]",
-    "KYXATA [Avyxa Pharma, LLC]",
-    "[Ingenus Pharmaceuticals LLC]"
-  ],
+  "record_file": "records/carboplatin_injection.json",
   "openfda_records": [
     {
       "update_type": "Revised",

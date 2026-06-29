@@ -1,0 +1,216 @@
+{
+  "drug_name": "Finasteride Tablet",
+  "record_file": "records/finasteride_tablet.json",
+  "openfda_records": [
+    {
+      "discontinued_date": "08/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/19/2025",
+      "package_ndc": "0093-7355-05",
+      "generic_name": "Finasteride Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076511"
+        ],
+        "brand_name": [
+          "FINASTERIDE"
+        ],
+        "generic_name": [
+          "FINASTERIDE"
+        ],
+        "manufacturer_name": [
+          "Teva Pharmaceuticals USA, Inc."
+        ],
+        "product_ndc": [
+          "0093-7355"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FINASTERIDE"
+        ],
+        "rxcui": [
+          "310346"
+        ],
+        "spl_id": [
+          "c5126a52-1e69-447d-800f-ba863246b7d7"
+        ],
+        "spl_set_id": [
+          "77589cc3-c440-4695-800c-82a0e5128a6c"
+        ],
+        "package_ndc": [
+          "0093-7355-56",
+          "0093-7355-98",
+          "0093-7355-05"
+        ],
+        "nui": [
+          "N0000175836",
+          "N0000000126"
+        ],
+        "pharm_class_epc": [
+          "5-alpha Reductase Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "5-alpha Reductase Inhibitors [MoA]"
+        ],
+        "unii": [
+          "57GNO57U7G"
+        ]
+      },
+      "update_date": "08/19/2025",
+      "therapeutic_category": [
+        "Urology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Finasteride, Tablet, 5 mg (NDC 0093-7355-05)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/19/2025",
+      "package_ndc": "0093-7355-56",
+      "generic_name": "Finasteride Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076511"
+        ],
+        "brand_name": [
+          "FINASTERIDE"
+        ],
+        "generic_name": [
+          "FINASTERIDE"
+        ],
+        "manufacturer_name": [
+          "Teva Pharmaceuticals USA, Inc."
+        ],
+        "product_ndc": [
+          "0093-7355"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FINASTERIDE"
+        ],
+        "rxcui": [
+          "310346"
+        ],
+        "spl_id": [
+          "c5126a52-1e69-447d-800f-ba863246b7d7"
+        ],
+        "spl_set_id": [
+          "77589cc3-c440-4695-800c-82a0e5128a6c"
+        ],
+        "package_ndc": [
+          "0093-7355-56",
+          "0093-7355-98",
+          "0093-7355-05"
+        ],
+        "nui": [
+          "N0000175836",
+          "N0000000126"
+        ],
+        "pharm_class_epc": [
+          "5-alpha Reductase Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "5-alpha Reductase Inhibitors [MoA]"
+        ],
+        "unii": [
+          "57GNO57U7G"
+        ]
+      },
+      "update_date": "08/19/2025",
+      "therapeutic_category": [
+        "Urology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Finasteride, Tablet, 5 mg (NDC 0093-7355-56)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    },
+    {
+      "discontinued_date": "08/19/2025",
+      "update_type": "New",
+      "initial_posting_date": "08/19/2025",
+      "package_ndc": "0093-7355-98",
+      "generic_name": "Finasteride Tablet",
+      "contact_info": "800-545-8800",
+      "related_info": "Discontinuation of the manufacture of the drug product",
+      "openfda": {
+        "application_number": [
+          "ANDA076511"
+        ],
+        "brand_name": [
+          "FINASTERIDE"
+        ],
+        "generic_name": [
+          "FINASTERIDE"
+        ],
+        "manufacturer_name": [
+          "Teva Pharmaceuticals USA, Inc."
+        ],
+        "product_ndc": [
+          "0093-7355"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "FINASTERIDE"
+        ],
+        "rxcui": [
+          "310346"
+        ],
+        "spl_id": [
+          "c5126a52-1e69-447d-800f-ba863246b7d7"
+        ],
+        "spl_set_id": [
+          "77589cc3-c440-4695-800c-82a0e5128a6c"
+        ],
+        "package_ndc": [
+          "0093-7355-56",
+          "0093-7355-98",
+          "0093-7355-05"
+        ],
+        "nui": [
+          "N0000175836",
+          "N0000000126"
+        ],
+        "pharm_class_epc": [
+          "5-alpha Reductase Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "5-alpha Reductase Inhibitors [MoA]"
+        ],
+        "unii": [
+          "57GNO57U7G"
+        ]
+      },
+      "update_date": "08/19/2025",
+      "therapeutic_category": [
+        "Urology"
+      ],
+      "dosage_form": "Tablet",
+      "presentation": "Finasteride, Tablet, 5 mg (NDC 0093-7355-98)",
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "status": "To Be Discontinued"
+    }
+  ]
+}

@@ -1,31 +1,6 @@
 {
   "drug_name": "Rocuronium Bromide Injection",
-  "clinical_class": "Anesthesia",
-  "therapeutic_category": [
-    "Anesthesia"
-  ],
-  "record_count": 26,
-  "distinct_statuses": [
-    "Current"
-  ],
-  "pharm_class_epc": [],
-  "pharm_class_pe": [],
-  "substance_name": [
-    "ROCURONIUM BROMIDE"
-  ],
-  "marketed_products": [
-    "ROCURONIUM BROMIDE [Baxter Healthcare]",
-    "ROCURONIUM BROMIDE [Eugia US LLC]",
-    "ROCURONIUM BROMIDE [Hikma Pharmaceuticals USA, Inc.]",
-    "ROCURONIUM BROMIDE [Hospira, Inc., a Pfizer Company]",
-    "ROCURONIUM BROMIDE [Meitheal Pharmaceuticals, Inc.]",
-    "ROCURONIUM BROMIDE [Mylan Institutional, a Viatris Company]",
-    "ROCURONIUM BROMIDE [Sagent Pharmaceuticals]",
-    "ROCURONIUM BROMIDE [Sandoz Inc.]",
-    "ROCURONIUM BROMIDE [XGen Pharmaceuticals DJB, Inc.]",
-    "ROCURONIUM [Fresenius Kabi USA, LLC]",
-    "ROCURONIUM [Piramal Critical Care Inc.]"
-  ],
+  "record_file": "records/rocuronium_bromide_injection.json",
   "openfda_records": [
     {
       "update_type": "Reverified",
